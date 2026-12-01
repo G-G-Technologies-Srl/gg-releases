@@ -6,6 +6,48 @@
   "schema": 1,
   "app": "titanium-profiles",
   "name": "Titanium Profiles",
+  "version": "0.4.0",
+  "build": "0.4.0",
+  "published": "2026-12-01T12:23:08Z",
+  "tag": "titanium-profiles-v0.4.0",
+  "team": "VL2V35Z2H7",
+  "notes": "- A native macOS interface: the title bar is overlaid on the window, the traffic lights sit in a sidebar of the system's material, and each section has a toolbar with its title, its state and its actions. The colors of macOS in both themes, the accent chosen in System Settings, and the type size of a Mac app.\n- Profiles live in the sidebar, each with its state and a page laid out like System Settings: today's and the last 7 days' usage, start with the app, global shortcut, folders, MCP copy and removal, and Edit… for name, icon, color and notes. A right click opens its menu, a double click starts it or brings it to the front, dragging reorders. The dashboard lists every profile in a table, with the Claude Desktop windows no profile manages below.\n- Native menus: context menus are real macOS menus, and the menu bar gains Profile (New ⌘N, Start or Show ⌘O, Edit ⌘I, Duplicate ⌘D, Close, Restart, MCP copy, Start all, Close all and more) and View (sidebar, sections ⌘1–⌘4, Refresh ⌘R).\n- Settings open in a window of their own (⌘,), with the tabs in its toolbar.\n- macOS controls throughout: capsule buttons, segmented controls, pop-up buttons, switches, sheets that come down from the toolbar and alerts for errors. Statistics, Log and Diagnostics are laid out as in Mac apps, and the first start is a welcome in the middle of the window.\n- On Windows the app keeps its title bar and the same structure, with solid toolbar items and smaller corners.\n- Fixed: the G&G Technologies logo opens the maker's site instead of showing an error.",
+  "page": "https://github.com/G-G-Technologies-Srl/gg-releases/releases/tag/titanium-profiles-v0.4.0",
+  "assets": [
+    {
+      "platform": "macos-arm64",
+      "kind": "dmg",
+      "signed": true,
+      "file": "TitaniumProfiles-0.4.0-macos-arm64.dmg",
+      "url": "https://github.com/G-G-Technologies-Srl/gg-releases/releases/download/titanium-profiles-v0.4.0/TitaniumProfiles-0.4.0-macos-arm64.dmg",
+      "size": 5174078,
+      "sha256": "3d40680b2ac0e92921139320dd1d2161fb67ba0dbe96f1f49f8099352003c1a7"
+    },
+    {
+      "platform": "windows-arm64",
+      "kind": "exe",
+      "signed": false,
+      "file": "TitaniumProfiles-0.4.0-windows-arm64.exe",
+      "url": "https://github.com/G-G-Technologies-Srl/gg-releases/releases/download/titanium-profiles-v0.4.0/TitaniumProfiles-0.4.0-windows-arm64.exe",
+      "size": 3812048,
+      "sha256": "cf2f8e1ffd410315004547af3923d24c0dde5d966f372eccdfb68664ec85273e"
+    },
+    {
+      "platform": "windows-x64",
+      "kind": "exe",
+      "signed": false,
+      "file": "TitaniumProfiles-0.4.0-windows-x64.exe",
+      "url": "https://github.com/G-G-Technologies-Srl/gg-releases/releases/download/titanium-profiles-v0.4.0/TitaniumProfiles-0.4.0-windows-x64.exe",
+      "size": 4427285,
+      "sha256": "94f111c13b6bd931eaa25f93d8879a8149171356d5b4eab7eee4cef628e67334"
+    }
+  ]
+}
+,
+{
+  "schema": 1,
+  "app": "titanium-profiles",
+  "name": "Titanium Profiles",
   "version": "0.3.0",
   "build": "0.3.0",
   "published": "2026-11-27T13:35:13Z",
