@@ -6,6 +6,48 @@
   "schema": 1,
   "app": "titanium-profiles",
   "name": "Titanium Profiles",
+  "version": "0.4.1",
+  "build": "0.4.1",
+  "published": "2026-12-01T14:18:00Z",
+  "tag": "titanium-profiles-v0.4.1",
+  "team": "VL2V35Z2H7",
+  "notes": "- A gear for the settings at the foot of the sidebar on macOS, beside the version: Settings are one click away, no longer only in the application menu (⌘,) and the tray. Windows keeps Settings as the last tool of the sidebar.",
+  "page": "https://github.com/G-G-Technologies-Srl/gg-releases/releases/tag/titanium-profiles-v0.4.1",
+  "assets": [
+    {
+      "platform": "macos-arm64",
+      "kind": "dmg",
+      "signed": true,
+      "file": "TitaniumProfiles-0.4.1-macos-arm64.dmg",
+      "url": "https://github.com/G-G-Technologies-Srl/gg-releases/releases/download/titanium-profiles-v0.4.1/TitaniumProfiles-0.4.1-macos-arm64.dmg",
+      "size": 5172542,
+      "sha256": "90b2564841b6e66666038bc925af6135a73837015c0fe8d993310681885ad23d"
+    },
+    {
+      "platform": "windows-arm64",
+      "kind": "exe",
+      "signed": false,
+      "file": "TitaniumProfiles-0.4.1-windows-arm64.exe",
+      "url": "https://github.com/G-G-Technologies-Srl/gg-releases/releases/download/titanium-profiles-v0.4.1/TitaniumProfiles-0.4.1-windows-arm64.exe",
+      "size": 3814305,
+      "sha256": "989a69318853e559b64ac778d7fad51b9c270c61ce7a3fabf79a4b7904c76405"
+    },
+    {
+      "platform": "windows-x64",
+      "kind": "exe",
+      "signed": false,
+      "file": "TitaniumProfiles-0.4.1-windows-x64.exe",
+      "url": "https://github.com/G-G-Technologies-Srl/gg-releases/releases/download/titanium-profiles-v0.4.1/TitaniumProfiles-0.4.1-windows-x64.exe",
+      "size": 4424924,
+      "sha256": "88a5363c8f15f4c6150b9de8053fe293859bd396f476a55f2b5ed26079785426"
+    }
+  ]
+}
+,
+{
+  "schema": 1,
+  "app": "titanium-profiles",
+  "name": "Titanium Profiles",
   "version": "0.4.0",
   "build": "0.4.0",
   "published": "2026-12-01T12:23:08Z",
