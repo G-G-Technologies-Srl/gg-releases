@@ -6,6 +6,48 @@
   "schema": 1,
   "app": "titanium-profiles",
   "name": "Titanium Profiles",
+  "version": "0.5.0",
+  "build": "0.5.0",
+  "published": "2026-12-02T16:55:54Z",
+  "tag": "titanium-profiles-v0.5.0",
+  "team": "VL2V35Z2H7",
+  "notes": "- The Windows installer now installs the command line too: titanium-profiles.exe, for the same architecture as the app, in the app's folder, which is added to your PATH so a new terminal finds it. Uninstalling removes both and leaves your data where it is.\n- How much of the plan's usage limits each profile has used: the 5-hour and the weekly window, on the profile's page and as a column of the dashboard, as percentages, with when the reading was taken and when a reached limit resets. Read from Claude Desktop's own files and the Claude Code transcripts on your computer, without network or credentials.\n- When Claude Code was last used, for a profile that has not used it today, on its page and in the dashboard's Today column.\n- Diagnostics say when a running profile has no Claude Code folder of its own, so its usage would be counted on another profile.",
+  "page": "https://github.com/G-G-Technologies-Srl/gg-releases/releases/tag/titanium-profiles-v0.5.0",
+  "assets": [
+    {
+      "platform": "macos-arm64",
+      "kind": "dmg",
+      "signed": true,
+      "file": "TitaniumProfiles-0.5.0-macos-arm64.dmg",
+      "url": "https://github.com/G-G-Technologies-Srl/gg-releases/releases/download/titanium-profiles-v0.5.0/TitaniumProfiles-0.5.0-macos-arm64.dmg",
+      "size": 5221798,
+      "sha256": "00cdd1cd3ce5f42dedd35afef424c253edc9e504be1348c9ec25c56f2c24d47d"
+    },
+    {
+      "platform": "windows-arm64",
+      "kind": "exe",
+      "signed": false,
+      "file": "TitaniumProfiles-0.5.0-windows-arm64.exe",
+      "url": "https://github.com/G-G-Technologies-Srl/gg-releases/releases/download/titanium-profiles-v0.5.0/TitaniumProfiles-0.5.0-windows-arm64.exe",
+      "size": 4573339,
+      "sha256": "fdec9c5f3eab6bc5daf594a208f7e1c783cfd953fc981f45c1235fb1b01e78fd"
+    },
+    {
+      "platform": "windows-x64",
+      "kind": "exe",
+      "signed": false,
+      "file": "TitaniumProfiles-0.5.0-windows-x64.exe",
+      "url": "https://github.com/G-G-Technologies-Srl/gg-releases/releases/download/titanium-profiles-v0.5.0/TitaniumProfiles-0.5.0-windows-x64.exe",
+      "size": 5417364,
+      "sha256": "c6cc58e66f0a31948887d274c2d3e136003712bf257daa7da72142d0096b3b3e"
+    }
+  ]
+}
+,
+{
+  "schema": 1,
+  "app": "titanium-profiles",
+  "name": "Titanium Profiles",
   "version": "0.4.1",
   "build": "0.4.1",
   "published": "2026-12-01T14:18:00Z",
