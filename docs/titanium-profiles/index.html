@@ -48,8 +48,8 @@
       "applicationCategory": "UtilitiesApplication",
       "image": "https://ggtechnologies.sm/gg-releases/titanium-profiles/card-en.png",
       "screenshot": ["https://ggtechnologies.sm/gg-releases/titanium-profiles/shots/dashboard-en-dark.webp", "https://ggtechnologies.sm/gg-releases/titanium-profiles/shots/profiles-en-dark.webp", "https://ggtechnologies.sm/gg-releases/titanium-profiles/shots/mcp-copy-en-dark.webp", "https://ggtechnologies.sm/gg-releases/titanium-profiles/shots/stats-en-dark.webp"],
-      "softwareVersion": "0.5.0",
-      "dateModified": "2026-12-02",
+      "softwareVersion": "0.6.0",
+      "dateModified": "2026-12-03",
       "isAccessibleForFree": true,
       "offers": { "@type": "Offer", "price": "0", "priceCurrency": "EUR", "description": "Free, including future versions." },
       "isPartOf": { "@id": "https://ggtechnologies.sm/gg-releases/#suite" },
@@ -400,6 +400,8 @@
         <li><strong>A Claude Code folder for each profile</strong>A profile can have its own Claude Code folder, so the sessions started from it keep their own settings and history.</li>
         <li><strong>One dashboard for all profiles</strong>A dashboard shows the live state of each profile, which you can start, bring to the front, close or restart from there. Each profile also has a global shortcut, and a menu in the menu bar or the tray lists them all.</li>
         <li><strong>Copying MCP servers between profiles</strong>The app copies the MCP servers of one profile into another: it shows what will be copied, hides secrets and keeps a backup.</li>
+        <li><strong>Skills and customizations of each profile</strong>The page of each profile lists its skills, marking those that run scripts or pre-approve tools, and its other customizations: CLAUDE.md, rules, agents, commands, hooks, plugins and MCP servers. Skills can be added from a folder or an archive after a preview, copied from another profile, or removed.</li>
+        <li><strong>How much of the plan each profile has used</strong>The app shows how much of its plan’s 5-hour and weekly limits each profile has used, and when a reached limit resets, from the files of Claude Desktop and Claude Code on the computer.</li>
         <li><strong>Usage, logs and diagnostics</strong>The app shows the Claude Code usage of each profile, for today and for the week, with its cost estimated at Anthropic's API list prices, and the logs as they are written; a diagnostics report is ready to copy for support.</li>
         <li><strong>Keyboard and screen reader use</strong>Everything works from the keyboard and with a screen reader; light and dark themes meet WCAG AA contrast.</li>
       </ul>
@@ -412,14 +414,14 @@
       <p class="lead">The app itself draws these screenshots, with sample profiles and data.</p>
       <div class="shots shots-even">
         <figure class="shot">
-          <a class="shot-dark" href="shots/dashboard-en-dark.webp"><img src="shots/dashboard-en-dark.webp" width="1600" height="1650" decoding="async" alt="The dashboard: four profiles with their state (one running, one starting, two stopped), Claude Code usage for today and the last seven days, a warning to check and the latest sessions."></a>
-          <a class="shot-light" href="shots/dashboard-en-light.webp"><img src="shots/dashboard-en-light.webp" width="1600" height="1650" loading="lazy" decoding="async" alt="The dashboard: four profiles with their state (one running, one starting, two stopped), Claude Code usage for today and the last seven days, a warning to check and the latest sessions."></a>
-          <figcaption>The dashboard shows every profile with its state, and what Claude Code has cost today and this week.</figcaption>
+          <a class="shot-dark" href="shots/dashboard-en-dark.webp"><img src="shots/dashboard-en-dark.webp" width="1600" height="1650" decoding="async" alt="The dashboard: four profiles with their state (one running, one starting, two stopped), how much of their plan’s 5-hour and weekly limits they have used (one has reached its 5-hour limit), Claude Code usage for today and the last seven days, a warning to check and the latest sessions."></a>
+          <a class="shot-light" href="shots/dashboard-en-light.webp"><img src="shots/dashboard-en-light.webp" width="1600" height="1650" loading="lazy" decoding="async" alt="The dashboard: four profiles with their state (one running, one starting, two stopped), how much of their plan’s 5-hour and weekly limits they have used (one has reached its 5-hour limit), Claude Code usage for today and the last seven days, a warning to check and the latest sessions."></a>
+          <figcaption>The dashboard shows every profile with its state, how much of its plan’s limits it has used, and what Claude Code has cost today and this week.</figcaption>
         </figure>
         <figure class="shot">
-          <a class="shot-dark" href="shots/profiles-en-dark.webp"><img src="shots/profiles-en-dark.webp" width="1600" height="1490" loading="lazy" decoding="async" alt="The page of a running profile, chosen in the sidebar: its Claude Code usage for today and the last seven days, starting with the app, its global shortcut, and its Claude Desktop and Claude Code folders."></a>
-          <a class="shot-light" href="shots/profiles-en-light.webp"><img src="shots/profiles-en-light.webp" width="1600" height="1490" loading="lazy" decoding="async" alt="The page of a running profile, chosen in the sidebar: its Claude Code usage for today and the last seven days, starting with the app, its global shortcut, and its Claude Desktop and Claude Code folders."></a>
-          <figcaption>Each profile has its own name, colour, shortcut and folders.</figcaption>
+          <a class="shot-dark" href="shots/profiles-en-dark.webp"><img src="shots/profiles-en-dark.webp" width="1600" height="1300" loading="lazy" decoding="async" alt="The page of a running profile, chosen in the sidebar: how much of its plan’s 5-hour and weekly limits it has used, its Claude Code usage for today and the last seven days, its skills: three in its Claude Code folder, one pre-approving tools and one running scripts, those of the Claude account, and the menu to add more; and, in one line, its other customizations."></a>
+          <a class="shot-light" href="shots/profiles-en-light.webp"><img src="shots/profiles-en-light.webp" width="1600" height="1300" loading="lazy" decoding="async" alt="The page of a running profile, chosen in the sidebar: how much of its plan’s 5-hour and weekly limits it has used, its Claude Code usage for today and the last seven days, its skills: three in its Claude Code folder, one pre-approving tools and one running scripts, those of the Claude account, and the menu to add more; and, in one line, its other customizations."></a>
+          <figcaption>The page of each profile shows how much of its plan it has used, its skills and its customizations.</figcaption>
         </figure>
         <figure class="shot">
           <a class="shot-dark" href="shots/mcp-copy-en-dark.webp"><img src="shots/mcp-copy-en-dark.webp" width="1600" height="1490" loading="lazy" decoding="async" alt="Copying MCP servers from one profile to another: the source profile, a warning about secrets, and three servers to copy, with their tokens hidden and the one already present marked."></a>

@@ -48,8 +48,8 @@
       "applicationCategory": "UtilitiesApplication",
       "image": "https://ggtechnologies.sm/gg-releases/titanium-profiles/card-it.png",
       "screenshot": ["https://ggtechnologies.sm/gg-releases/titanium-profiles/shots/dashboard-it-dark.webp", "https://ggtechnologies.sm/gg-releases/titanium-profiles/shots/profiles-it-dark.webp", "https://ggtechnologies.sm/gg-releases/titanium-profiles/shots/mcp-copy-it-dark.webp", "https://ggtechnologies.sm/gg-releases/titanium-profiles/shots/stats-it-dark.webp"],
-      "softwareVersion": "0.5.0",
-      "dateModified": "2026-12-02",
+      "softwareVersion": "0.6.0",
+      "dateModified": "2026-12-03",
       "isAccessibleForFree": true,
       "offers": { "@type": "Offer", "price": "0", "priceCurrency": "EUR", "description": "Gratuita, anche nelle versioni future." },
       "isPartOf": { "@id": "https://ggtechnologies.sm/gg-releases/it/#suite" },
@@ -400,6 +400,8 @@
         <li><strong>Una cartella di Claude Code per ogni profilo</strong>Un profilo può avere la propria cartella di Claude Code, così le sessioni avviate da lì tengono impostazioni e cronologia proprie.</li>
         <li><strong>Una dashboard per tutti i profili</strong>Una dashboard mostra lo stato di ogni profilo in tempo reale, e da lì si può avviare, portare in primo piano, chiudere o riavviare. Ogni profilo ha anche una scorciatoia globale, e un menu nella barra dei menu o nell'area di notifica li elenca tutti.</li>
         <li><strong>La copia dei server MCP fra profili</strong>L'app copia i server MCP di un profilo in un altro: mostra che cosa verrà copiato, nasconde i segreti e tiene una copia di sicurezza.</li>
+        <li><strong>Skill e personalizzazioni di ogni profilo</strong>La pagina di ogni profilo elenca le sue skill, segnalando quelle che eseguono script o pre-approvano strumenti, e le altre personalizzazioni: CLAUDE.md, regole, agenti, comandi, hook, plugin e server MCP. Le skill si aggiungono da una cartella o da un archivio dopo un'anteprima, si copiano da un altro profilo o si tolgono.</li>
+        <li><strong>Quanto ogni profilo ha usato del piano</strong>L'app mostra quanto ogni profilo ha usato dei limiti di 5 ore e settimanale del suo piano, e quando un limite raggiunto si azzera, dai file di Claude Desktop e Claude Code sul computer.</li>
         <li><strong>Consumi, log e diagnostica</strong>L'app mostra i consumi di Claude Code di ogni profilo, di oggi e della settimana, con il costo stimato ai prezzi di listino delle API di Anthropic, e i log mentre vengono scritti; un rapporto di diagnostica è pronto da copiare per l'assistenza.</li>
         <li><strong>L'uso da tastiera e con un lettore di schermo</strong>Tutto funziona da tastiera e con un lettore di schermo; i temi chiaro e scuro rispettano il contrasto WCAG AA.</li>
       </ul>
@@ -412,14 +414,14 @@
       <p class="lead">Le schermate sono disegnate dall'app stessa, con profili e dati di esempio.</p>
       <div class="shots shots-even">
         <figure class="shot">
-          <a class="shot-dark" href="../../titanium-profiles/shots/dashboard-it-dark.webp"><img src="../../titanium-profiles/shots/dashboard-it-dark.webp" width="1600" height="1650" decoding="async" alt="La panoramica: quattro profili con il loro stato (uno in esecuzione, uno in avvio, due fermi), i consumi di Claude Code di oggi e degli ultimi sette giorni, un avviso da controllare e le ultime sessioni."></a>
-          <a class="shot-light" href="../../titanium-profiles/shots/dashboard-it-light.webp"><img src="../../titanium-profiles/shots/dashboard-it-light.webp" width="1600" height="1650" loading="lazy" decoding="async" alt="La panoramica: quattro profili con il loro stato (uno in esecuzione, uno in avvio, due fermi), i consumi di Claude Code di oggi e degli ultimi sette giorni, un avviso da controllare e le ultime sessioni."></a>
-          <figcaption>La panoramica mostra ogni profilo con il suo stato, e quanto è costato Claude Code oggi e nella settimana.</figcaption>
+          <a class="shot-dark" href="../../titanium-profiles/shots/dashboard-it-dark.webp"><img src="../../titanium-profiles/shots/dashboard-it-dark.webp" width="1600" height="1650" decoding="async" alt="La panoramica: quattro profili con il loro stato (uno in esecuzione, uno in avvio, due fermi), quanto hanno usato dei limiti di 5 ore e settimanale del piano (uno ha raggiunto il limite di 5 ore), i consumi di Claude Code di oggi e degli ultimi sette giorni, un avviso da controllare e le ultime sessioni."></a>
+          <a class="shot-light" href="../../titanium-profiles/shots/dashboard-it-light.webp"><img src="../../titanium-profiles/shots/dashboard-it-light.webp" width="1600" height="1650" loading="lazy" decoding="async" alt="La panoramica: quattro profili con il loro stato (uno in esecuzione, uno in avvio, due fermi), quanto hanno usato dei limiti di 5 ore e settimanale del piano (uno ha raggiunto il limite di 5 ore), i consumi di Claude Code di oggi e degli ultimi sette giorni, un avviso da controllare e le ultime sessioni."></a>
+          <figcaption>La panoramica mostra ogni profilo con il suo stato, quanto ha usato dei limiti del piano e quanto è costato Claude Code oggi e nella settimana.</figcaption>
         </figure>
         <figure class="shot">
-          <a class="shot-dark" href="../../titanium-profiles/shots/profiles-it-dark.webp"><img src="../../titanium-profiles/shots/profiles-it-dark.webp" width="1600" height="1490" loading="lazy" decoding="async" alt="La pagina di un profilo in esecuzione, scelto nella barra laterale: i consumi di Claude Code di oggi e degli ultimi sette giorni, l'avvio insieme all'app, la scorciatoia globale e le sue cartelle di Claude Desktop e Claude Code."></a>
-          <a class="shot-light" href="../../titanium-profiles/shots/profiles-it-light.webp"><img src="../../titanium-profiles/shots/profiles-it-light.webp" width="1600" height="1490" loading="lazy" decoding="async" alt="La pagina di un profilo in esecuzione, scelto nella barra laterale: i consumi di Claude Code di oggi e degli ultimi sette giorni, l'avvio insieme all'app, la scorciatoia globale e le sue cartelle di Claude Desktop e Claude Code."></a>
-          <figcaption>Ogni profilo ha il proprio nome, colore, scorciatoia e cartelle.</figcaption>
+          <a class="shot-dark" href="../../titanium-profiles/shots/profiles-it-dark.webp"><img src="../../titanium-profiles/shots/profiles-it-dark.webp" width="1600" height="1300" loading="lazy" decoding="async" alt="La pagina di un profilo in esecuzione, scelto nella barra laterale: quanto ha usato dei limiti di 5 ore e settimanale del piano, i consumi di Claude Code di oggi e degli ultimi sette giorni, le sue skill: tre nella sua cartella Claude Code, una con strumenti pre-approvati e una che esegue script, quelle dell'account Claude e il menu per aggiungerne altre; e, in una riga, le altre personalizzazioni."></a>
+          <a class="shot-light" href="../../titanium-profiles/shots/profiles-it-light.webp"><img src="../../titanium-profiles/shots/profiles-it-light.webp" width="1600" height="1300" loading="lazy" decoding="async" alt="La pagina di un profilo in esecuzione, scelto nella barra laterale: quanto ha usato dei limiti di 5 ore e settimanale del piano, i consumi di Claude Code di oggi e degli ultimi sette giorni, le sue skill: tre nella sua cartella Claude Code, una con strumenti pre-approvati e una che esegue script, quelle dell'account Claude e il menu per aggiungerne altre; e, in una riga, le altre personalizzazioni."></a>
+          <figcaption>La pagina di ogni profilo mostra quanto ha usato del piano, le sue skill e le sue personalizzazioni.</figcaption>
         </figure>
         <figure class="shot">
           <a class="shot-dark" href="../../titanium-profiles/shots/mcp-copy-it-dark.webp"><img src="../../titanium-profiles/shots/mcp-copy-it-dark.webp" width="1600" height="1490" loading="lazy" decoding="async" alt="La copia dei server MCP da un profilo a un altro: il profilo di origine, un avviso sui segreti e tre server da copiare, con i token nascosti e quello già presente segnalato."></a>

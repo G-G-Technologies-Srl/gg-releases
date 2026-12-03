@@ -2,40 +2,40 @@
   "schema": 1,
   "app": "titanium-profiles",
   "name": "Titanium Profiles",
-  "version": "0.5.0",
-  "build": "0.5.0",
-  "published": "2026-12-02T16:55:54Z",
-  "tag": "titanium-profiles-v0.5.0",
+  "version": "0.6.0",
+  "build": "0.6.0",
+  "published": "2026-12-03T20:49:48Z",
+  "tag": "titanium-profiles-v0.6.0",
   "team": "VL2V35Z2H7",
-  "notes": "- The Windows installer now installs the command line too: titanium-profiles.exe, for the same architecture as the app, in the app's folder, which is added to your PATH so a new terminal finds it. Uninstalling removes both and leaves your data where it is.\n- How much of the plan's usage limits each profile has used: the 5-hour and the weekly window, on the profile's page and as a column of the dashboard, as percentages, with when the reading was taken and when a reached limit resets. Read from Claude Desktop's own files and the Claude Code transcripts on your computer, without network or credentials.\n- When Claude Code was last used, for a profile that has not used it today, on its page and in the dashboard's Today column.\n- Diagnostics say when a running profile has no Claude Code folder of its own, so its usage would be counted on another profile.",
-  "page": "https://github.com/G-G-Technologies-Srl/gg-releases/releases/tag/titanium-profiles-v0.5.0",
+  "notes": "- The skills of each profile, on its page: those in the profile's Claude Code folder, each with what deserves a look (it runs scripts, has pre-approved tools, runs only when asked, is a link) and a sheet with its description, scripts, tools and files; the skills and plugins of the Claude account that Claude Desktop lists for the profile; and the skills in ~/.agents/skills, which other agents read but Claude Code does not.\n- The customizations of each profile in one line, with a sheet for each: CLAUDE.md, rules, agents, commands, output styles, hooks, the status line, plugins, and Claude Desktop's MCP servers and extensions. A Claude Code folder shared with other profiles says so.\n- Skills added from a folder or from a .zip, .skill or .tar.gz file after a preview of what they hold, copied from another profile or from ~/.agents/skills, and moved to the Trash. Only the profile's skills folder is written, and only when you click. The app downloads nothing: for a skill in a repository it gives you the command to run in a terminal.\n- Claude Code settings and Claude Desktop configuration files saved by Windows PowerShell 5.1, with a byte order mark, are now read instead of being reported unreadable.",
+  "page": "https://github.com/G-G-Technologies-Srl/gg-releases/releases/tag/titanium-profiles-v0.6.0",
   "assets": [
     {
       "platform": "macos-arm64",
       "kind": "dmg",
       "signed": true,
-      "file": "TitaniumProfiles-0.5.0-macos-arm64.dmg",
-      "url": "https://github.com/G-G-Technologies-Srl/gg-releases/releases/download/titanium-profiles-v0.5.0/TitaniumProfiles-0.5.0-macos-arm64.dmg",
-      "size": 5221798,
-      "sha256": "00cdd1cd3ce5f42dedd35afef424c253edc9e504be1348c9ec25c56f2c24d47d"
+      "file": "TitaniumProfiles-0.6.0-macos-arm64.dmg",
+      "url": "https://github.com/G-G-Technologies-Srl/gg-releases/releases/download/titanium-profiles-v0.6.0/TitaniumProfiles-0.6.0-macos-arm64.dmg",
+      "size": 5445724,
+      "sha256": "423ac504191f89f20c93b8be4f2d4232e9def86178d8b6d30e0105a055fb91a5"
     },
     {
       "platform": "windows-arm64",
       "kind": "exe",
       "signed": false,
-      "file": "TitaniumProfiles-0.5.0-windows-arm64.exe",
-      "url": "https://github.com/G-G-Technologies-Srl/gg-releases/releases/download/titanium-profiles-v0.5.0/TitaniumProfiles-0.5.0-windows-arm64.exe",
-      "size": 4573339,
-      "sha256": "fdec9c5f3eab6bc5daf594a208f7e1c783cfd953fc981f45c1235fb1b01e78fd"
+      "file": "TitaniumProfiles-0.6.0-windows-arm64.exe",
+      "url": "https://github.com/G-G-Technologies-Srl/gg-releases/releases/download/titanium-profiles-v0.6.0/TitaniumProfiles-0.6.0-windows-arm64.exe",
+      "size": 4741883,
+      "sha256": "bfd7b6e58c9c46ee2e7f0f68d4c42e25e2e06ebed5dd258acc7d798ba732b806"
     },
     {
       "platform": "windows-x64",
       "kind": "exe",
       "signed": false,
-      "file": "TitaniumProfiles-0.5.0-windows-x64.exe",
-      "url": "https://github.com/G-G-Technologies-Srl/gg-releases/releases/download/titanium-profiles-v0.5.0/TitaniumProfiles-0.5.0-windows-x64.exe",
-      "size": 5417364,
-      "sha256": "c6cc58e66f0a31948887d274c2d3e136003712bf257daa7da72142d0096b3b3e"
+      "file": "TitaniumProfiles-0.6.0-windows-x64.exe",
+      "url": "https://github.com/G-G-Technologies-Srl/gg-releases/releases/download/titanium-profiles-v0.6.0/TitaniumProfiles-0.6.0-windows-x64.exe",
+      "size": 6200012,
+      "sha256": "f6fcc278092ab7374e7c74e9ea55a95cee5b4ac57a830ee364e7d610ec516ed3"
     }
   ]
 }
