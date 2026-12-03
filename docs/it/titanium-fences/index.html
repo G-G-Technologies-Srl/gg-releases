@@ -528,14 +528,35 @@
     if (/Linux/.test(agent) && !/Android/.test(agent)) return "linux";
     return "";
   }
-  // best(assets, wanted): the file for a system ("macos") or a platform ("macos-arm64").
-  // For a system: the universal build first, then Apple silicon or x64, then any.
-  function best(assets, wanted) {
+  // processor(): a promise of "arm" or "x86" when the browser says it, otherwise "".
+  // Only Chromium browsers say it (navigator.userAgentData): Windows on ARM writes
+  // "Win64; x64" in the user agent too, and Safari writes "Intel" on Apple silicon.
+  function processor() {
+    var data = navigator.userAgentData;
+    if (!data || typeof data.getHighEntropyValues !== "function") return Promise.resolve("");
+    var asked;
+    try {
+      asked = data.getHighEntropyValues(["architecture"]).then(function (values) {
+        var cpu = values && values.architecture;
+        return cpu === "arm" || cpu === "x86" ? cpu : "";
+      }, function () { return ""; });
+    } catch (e) {
+      return Promise.resolve("");
+    }
+    var late = new Promise(function (done) { setTimeout(function () { done(""); }, 500); });
+    return Promise.race([asked, late]);
+  }
+  // best(assets, wanted, cpu): the file for a system ("macos") or a platform ("macos-arm64").
+  // For a system: the universal build first, then the one for this processor, then any.
+  // cpu is what processor() says; when it is "", a Mac is taken for Apple silicon and a PC
+  // for x64, which Windows 11 on ARM runs too, emulated, while an ARM64 file never runs on x64.
+  function best(assets, wanted, cpu) {
     if (!wanted) return null;
     var exact = assets.filter(function (asset) { return asset.platform === wanted; })[0];
     if (exact) return exact;
     var same = assets.filter(function (asset) { return systemOf(asset.platform) === wanted; });
-    var order = ["-universal", "-arm64", "-x64"];
+    var arm = cpu ? cpu === "arm" : wanted === "macos";
+    var order = ["-universal", arm ? "-arm64" : "-x64", arm ? "-x64" : "-arm64"];
     for (var i = 0; i < order.length; i++) {
       for (var j = 0; j < same.length; j++) {
         if (String(same[j].platform).indexOf(wanted + order[i]) === 0) return same[j];
@@ -617,7 +638,7 @@
       "Non è stato possibile leggere l'ultima versione. Si può riprovare tra qualche istante.");
     panel.appendChild(text);
   }
-  function show(latest) {
+  function show(latest, cpu) {
     var assets = (latest.assets || []).filter(function (asset) { return here(asset.url); });
     if (!latest.version || !assets.length) { fail(); return; }
     // The systems of the card, written in the page, give way to what the release says.
@@ -632,7 +653,7 @@
     // The download panel: the file for this computer first, then the others.
     panel.textContent = "";
     var system = mine();
-    var own = best(assets, system);
+    var own = best(assets, system, cpu);
     var list = el("div", "downloads");
     if (own) list.appendChild(button(own, true));
     var rest = assets.filter(function (asset) { return asset !== own; });
@@ -665,7 +686,7 @@
     // or ?download alone for this computer's system.
     var asked = /[?&]download(?:=([a-z0-9-]*))?(&|$)/.exec(location.search);
     if (asked) {
-      var wanted = best(assets, asked[1] || system);
+      var wanted = best(assets, asked[1] || system, cpu);
       var starting = document.getElementById("starting");
       if (wanted) {
         both(starting,
@@ -729,9 +750,10 @@
       starting.classList.add("show");
     }
   }
-  json(DATA + "latest.json").then(function (latest) {
+  Promise.all([json(DATA + "latest.json"), processor()]).then(function (got) {
+    var latest = got[0];
     if (!latest) { unreleased(); return; }
-    show(latest);
+    show(latest, got[1]);
     return json(DATA + "releases.json").then(function (all) { history(all, latest); });
   }).catch(fail);
   document.getElementById("themeToggle").addEventListener("click", function () {

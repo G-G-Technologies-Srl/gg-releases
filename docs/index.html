@@ -495,6 +495,43 @@
     var label = arch ? system + " · " + arch : system;
     return parts.length > 2 ? label + " · " + parts.slice(2).join(" ") : label;
   }
+  function systemOf(platform) { return String(platform || "").split("-")[0]; }
+  // processor(): a promise of "arm" or "x86" when the browser says it, otherwise "".
+  // Only Chromium browsers say it (navigator.userAgentData): Windows on ARM writes
+  // "Win64; x64" in the user agent too, and Safari writes "Intel" on Apple silicon.
+  function processor() {
+    var data = navigator.userAgentData;
+    if (!data || typeof data.getHighEntropyValues !== "function") return Promise.resolve("");
+    var asked;
+    try {
+      asked = data.getHighEntropyValues(["architecture"]).then(function (values) {
+        var cpu = values && values.architecture;
+        return cpu === "arm" || cpu === "x86" ? cpu : "";
+      }, function () { return ""; });
+    } catch (e) {
+      return Promise.resolve("");
+    }
+    var late = new Promise(function (done) { setTimeout(function () { done(""); }, 500); });
+    return Promise.race([asked, late]);
+  }
+  // best(assets, wanted, cpu): the file for a system ("macos") or a platform ("macos-arm64").
+  // For a system: the universal build first, then the one for this processor, then any.
+  // cpu is what processor() says; when it is "", a Mac is taken for Apple silicon and a PC
+  // for x64, which Windows 11 on ARM runs too, emulated, while an ARM64 file never runs on x64.
+  function best(assets, wanted, cpu) {
+    if (!wanted) return null;
+    var exact = assets.filter(function (asset) { return asset.platform === wanted; })[0];
+    if (exact) return exact;
+    var same = assets.filter(function (asset) { return systemOf(asset.platform) === wanted; });
+    var arm = cpu ? cpu === "arm" : wanted === "macos";
+    var order = ["-universal", arm ? "-arm64" : "-x64", arm ? "-x64" : "-arm64"];
+    for (var i = 0; i < order.length; i++) {
+      for (var j = 0; j < same.length; j++) {
+        if (String(same[j].platform).indexOf(wanted + order[i]) === 0) return same[j];
+      }
+    }
+    return same[0] || null;
+  }
   // "macos-universal" -> "Universal"; "windows-x64-portable" -> "x64 · portable"
   function variant(platform) {
     var label = platformLabel(platform);
@@ -547,20 +584,19 @@
   function unreleased(view) {
     both(view.pill, "Not released yet", "Non ancora rilasciata");
   }
-  function released(view, latest) {
+  function released(view, latest, cpu) {
     var assets = (latest.assets || []).filter(function (asset) { return here(asset.url); });
     if (!latest.version || !assets.length) { unreleased(view); return; }
     view.node.classList.add("released");
     view.pill.className = "pill version";
     both(view.pill, "Version " + latest.version, "Versione " + latest.version);
     view.body.textContent = "";
-    var system = mine();
-    var known = assets.some(function (asset) { return String(asset.platform).indexOf(system + "-") === 0; });
+    // One file stands out: the one for this computer, or the only one there is.
+    var own = best(assets, mine(), cpu);
     var list = el("div", "downloads");
     assets.forEach(function (asset) {
       var link = el("a", "dl");
-      var own = system && String(asset.platform).indexOf(system + "-") === 0;
-      if (own || (!known && assets.length === 1)) link.classList.add("primary");
+      if (asset === own || (!own && assets.length === 1)) link.classList.add("primary");
       link.href = asset.url;
       link.innerHTML = ARROW;
       // The button says what it does and for which system; the variant goes in the small line.
@@ -620,6 +656,7 @@
   Array.prototype.forEach.call(grid.querySelectorAll("article[data-app]"), function (node) {
     views[node.getAttribute("data-app")] = view(node);
   });
+  var cpu = processor();
   json(DATA + "index.json").then(function (index) {
     var published = (index && index.apps) || [];
     var ids = {};
@@ -629,8 +666,8 @@
       if (!views[app.app]) {
         views[app.app] = view(grid.appendChild(card(app.app, app.name || app.app)));
       }
-      json(DATA + app.app + "/latest.json").then(function (latest) {
-        if (latest) released(views[app.app], latest); else unreleased(views[app.app]);
+      Promise.all([json(DATA + app.app + "/latest.json"), cpu]).then(function (got) {
+        if (got[0]) released(views[app.app], got[0], got[1]); else unreleased(views[app.app]);
       }).catch(function () {
         both(views[app.app].pill, "Version " + (app.version || ""), "Versione " + (app.version || ""));
         warn();
