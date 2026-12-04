@@ -6,6 +6,31 @@
   "schema": 1,
   "app": "titanium-monitor",
   "name": "Titanium Monitor",
+  "version": "0.9.0",
+  "build": "110",
+  "published": "2026-12-04T15:34:29Z",
+  "tag": "titanium-monitor-v0.9.0",
+  "team": "VL2V35Z2H7",
+  "notes": "- The health of the Mac at the top of the Overview: one tile per area (load, energy, space, what grows, who writes to the disk, network, AI services, access and defences, code, updates), each saying in plain words what is worth a look or what could not be read. A row in the popover opens it.\n- Ask the Mac, a new section also reachable from the popover: ready-made questions answered from what the app measures, and reports of the last hour, today, yesterday and the last 7 and 30 days, read from the history. Yesterday and the last 7 and 30 days compare each figure with this Mac's usual days. A \"?\" beside each line says what it means and can show where it comes from.\n- The history keeps the battery and the energy of the apps, and one row a day for 90 days; with only the menu bar, apps are measured once a minute. A click on the chart or on an event of the journal shows that minute, and the card of a process shows the last 30 days of its app.\n- The Security section answers four questions: who can get in and who did, code that should not be there, defences and settings, network behaviour. The process table has a \"Signed by\" column with its filter, and the card of a process says what Security knows about it.\n- Optional system network monitoring, off until you turn it on: a network extension counts for each app the servers it talks to and the bytes it sends and receives, without reading what the connections carry. The Network section then shows where the Mac connects, grouped by site, and Security looks at what apps do on the network.\n- Storage shows free space over 90 days with an estimate of when it would run out, follows what grows (items of 100 MB and more), and measures the home folder too, leaving out Desktop, Documents and Downloads.\n- A window that is covered, minimized or on another desktop now costs about as much as no window (2.8% of a core instead of 11-14%), and new programs nobody vouches for no longer cause bursts of processor use while you build.\n- Fixes: the Security scan completes while the app is running, the advice for moving Ollama models to another disk survives a restart, and the Italian interface no longer puts an article before a figure.",
+  "page": "https://github.com/G-G-Technologies-Srl/gg-releases/releases/tag/titanium-monitor-v0.9.0",
+  "assets": [
+    {
+      "platform": "macos-universal",
+      "kind": "zip",
+      "signed": true,
+      "minimum_os": "26.0",
+      "file": "TitaniumMonitor-0.9.0.zip",
+      "url": "https://github.com/G-G-Technologies-Srl/gg-releases/releases/download/titanium-monitor-v0.9.0/TitaniumMonitor-0.9.0.zip",
+      "size": 13365146,
+      "sha256": "b098c30ef5e24c8426844facf4593d3452a4eb54e5e0dd578c1f3c5846010c86"
+    }
+  ]
+}
+,
+{
+  "schema": 1,
+  "app": "titanium-monitor",
+  "name": "Titanium Monitor",
   "version": "0.7.0",
   "build": "57",
   "published": "2026-11-26T13:23:16Z",
