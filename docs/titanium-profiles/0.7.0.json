@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "app": "titanium-profiles",
+  "name": "Titanium Profiles",
+  "version": "0.7.0",
+  "build": "0.7.0",
+  "published": "2026-12-10T12:16:43Z",
+  "tag": "titanium-profiles-v0.7.0",
+  "team": "VL2V35Z2H7",
+  "notes": "- The activity of each profile, on its page, newest first: its Claude Code and Cowork sessions with their cost, starts, closes and errors, the requests refused by a plan limit, the account's skills and plugins that changed, and the changes noticed in its environment. Show in Logs opens Titanium's log around that time.\n- The environment of each profile: the MCP servers it can use, kept apart by kind, the folders it works on with their sessions and cost, the folders Claude may reach and why, and the Claude Desktop settings that let it do more on its own. Only names, commands and hosts are read, never the values of keys or tokens.\n- Claude Desktop's MCP servers of a profile can be added, edited, removed, turned off and on again while the profile is closed, with a backup of its configuration. For Claude Code's servers the app writes the claude mcp command to copy into a terminal. Compare… sets the MCP servers and folders of every profile side by side.\n- Changes, a new section of the sidebar: what Anthropic shipped to this computer, and when. It covers the versions of Claude Desktop and Claude Code, updates that did not apply, models that appeared in the catalog or left it, and the account's skills and plugins that changed. It reads local files only.\n- Cowork and the sessions running now, on the page of each profile: the Claude Code sessions running from its folder, the latest Cowork sessions and the scheduled tasks. Cowork sessions now count in the statistics. Prompts, conversations and outputs are never read.\n- Skills from GitHub: Add Skills › From GitHub… takes owner/repo or a github.com link to a repository or one of its folders. It downloads that archive from codeload.github.com only when asked, never api.github.com and at most 50 MB, and shows its skills before anything is written. No code from the repository is run.\n- Storage: the size of each profile's Claude Desktop and Claude Code folders and of their largest parts. Nothing is deleted.\n- Statistics beyond the tokens: where the requests come from, who started the turns, the models asked for and those that answered, the tools, MCP servers, skills and plugins used, and how much ran without a click. Each profile can have a monthly plan price and budget.\n- Moving a profile's data to the Trash never moves a data folder you chose yourself, and a new profile's data folder cannot be your home folder or one of its usual folders.\n- Fixes from the review of 0.6.0 and from testing the app. Folders given to Cowork with \"always allow\" now show among the folders Claude may reach. Copying MCP servers keeps the configuration file readable by its owner only. An update handed over in the Finder now says to quit the app first. Remote servers in Claude Desktop's own configuration file, which Claude Desktop skips, are marked as ignored.",
+  "page": "https://github.com/G-G-Technologies-Srl/gg-releases/releases/tag/titanium-profiles-v0.7.0",
+  "assets": [
+    {
+      "platform": "macos-arm64",
+      "kind": "dmg",
+      "signed": true,
+      "file": "TitaniumProfiles-0.7.0-macos-arm64.dmg",
+      "url": "https://github.com/G-G-Technologies-Srl/gg-releases/releases/download/titanium-profiles-v0.7.0/TitaniumProfiles-0.7.0-macos-arm64.dmg",
+      "size": 6254634,
+      "sha256": "5b7c6e2be00452e8aa8b1fceefde14d99c0d92bdcd3bed3f68d12232c01e7796"
+    },
+    {
+      "platform": "windows-arm64",
+      "kind": "exe",
+      "signed": false,
+      "file": "TitaniumProfiles-0.7.0-windows-arm64.exe",
+      "url": "https://github.com/G-G-Technologies-Srl/gg-releases/releases/download/titanium-profiles-v0.7.0/TitaniumProfiles-0.7.0-windows-arm64.exe",
+      "size": 6306880,
+      "sha256": "0b0785118baf5abff61a8ed534f1330cf4b3c49eccd2da1797bfd0e8bed1b435"
+    },
+    {
+      "platform": "windows-x64",
+      "kind": "exe",
+      "signed": false,
+      "file": "TitaniumProfiles-0.7.0-windows-x64.exe",
+      "url": "https://github.com/G-G-Technologies-Srl/gg-releases/releases/download/titanium-profiles-v0.7.0/TitaniumProfiles-0.7.0-windows-x64.exe",
+      "size": 7553414,
+      "sha256": "ae106940ea8848ebe4d8c3602739e32d5ab56f4813fbce385dc5e914350b8ccd"
+    }
+  ]
+}
