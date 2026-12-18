@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "app": "titanium-monitor",
+  "name": "Titanium Monitor",
+  "version": "0.10.0",
+  "build": "144",
+  "published": "2026-12-18T18:13:06Z",
+  "tag": "titanium-monitor-v0.10.0",
+  "team": "VL2V35Z2H7",
+  "notes": "- Disk images and Ollama's models can move to an external disk with a verified copy: every file is read back from the disk and compared with the original's fingerprint, the copy uses at most a fifth of a core and goes on with the window closed, and the original goes to the Trash only after you confirm. For Ollama, the app checks that every Ollama server uses the copy before the original can go. Moved items stay listed and come back the same way.\n- A read-only MCP server, off by default, with its pane in Settings: an MCP client such as Claude Code can read the state and health of the Mac, the heaviest apps, disk space, the report of a period, the last days of an app and a minute of the history. The app recognizes each client by its signature and gives it nothing until you approve it; security findings, network by site and raw data each have their own switch, off by default.\n- Four new notifications, off by default: the Mac hot and slowed down by macOS; an app that keeps the processor busy for 15 minutes or whose memory keeps growing for 20; a serious Security finding about code that is running; an Overview card worth a look for five minutes for a reason no other notification gave.\n- Storage puts the startup disk across the top, then the home folder, what grows, what could live on an external disk and the data of the apps, in two columns when the window is wide enough. A long analysis says which folder it is measuring.\n- The Italian interface has been reread from start to finish; English is unchanged.\n- Fixes: the cards of the health of the Mac and of Storage no longer jump between columns as they grow; two Storage sentences were in English in the Italian interface; the menu bar alone no longer reaches 11% of a core while a large Rust project builds; the Notifications pane no longer runs off the screen.",
+  "page": "https://github.com/G-G-Technologies-Srl/gg-releases/releases/tag/titanium-monitor-v0.10.0",
+  "assets": [
+    {
+      "platform": "macos-universal",
+      "kind": "zip",
+      "signed": true,
+      "minimum_os": "26.0",
+      "file": "TitaniumMonitor-0.10.0.zip",
+      "url": "https://github.com/G-G-Technologies-Srl/gg-releases/releases/download/titanium-monitor-v0.10.0/TitaniumMonitor-0.10.0.zip",
+      "size": 15822152,
+      "sha256": "49d7682890a82a99e4bce01b9925ebf82f4c3eaaea946d852d4f3bb928376452"
+    }
+  ]
+}
