@@ -6,6 +6,31 @@
   "schema": 1,
   "app": "titanium-monitor",
   "name": "Titanium Monitor",
+  "version": "0.11.0",
+  "build": "155",
+  "published": "2026-12-20T13:36:32Z",
+  "tag": "titanium-monitor-v0.11.0",
+  "team": "VL2V35Z2H7",
+  "notes": "- The Overview starts with the answer: \"Health of the Mac: 2 worth a look\" and, below it, one sentence for each thing worth a look, which leads to where it shows; \"Nothing worth a look\" when there is nothing, with the areas not read in full beside it. What \"worth a look\" means, and that it is not a verdict, is in its \"?\".\n- Right below, the monitor: the three gauges in a single card, the charts and the heaviest apps.\n- The areas are compact: one tile per area with its state. Its lines open on a click, and stay open by themselves only where something is worth a look. A folder that grows says whose it is when the app knows for certain (\"Ollama data\"), with the path when the pointer rests on it.\n- Each fact once: network speed and what the Mac writes right now are no longer in the tiles, since the monitor shows them; the journal goes to the bottom and shows the last three events, the others under \"Show All\".\n- The window costs less: gauges and bars for processes, cores, memory and disk no longer slide for a quarter of a second at every sample, they move straight to the new value. Each frame of those animations laid out the whole window again, about 24 times a second with the Overview open.\n- Fix: \"Check for Updates…\" in the About window opens Settings on Updates, where the answer appears, instead of the first pane.",
+  "page": "https://github.com/G-G-Technologies-Srl/gg-releases/releases/tag/titanium-monitor-v0.11.0",
+  "assets": [
+    {
+      "platform": "macos-universal",
+      "kind": "zip",
+      "signed": true,
+      "minimum_os": "26.0",
+      "file": "TitaniumMonitor-0.11.0.zip",
+      "url": "https://github.com/G-G-Technologies-Srl/gg-releases/releases/download/titanium-monitor-v0.11.0/TitaniumMonitor-0.11.0.zip",
+      "size": 15891696,
+      "sha256": "1c72123be5025d768345bce98a48e0957ea29a4980acdab2199ea654ca08db58"
+    }
+  ]
+}
+,
+{
+  "schema": 1,
+  "app": "titanium-monitor",
+  "name": "Titanium Monitor",
   "version": "0.10.0",
   "build": "144",
   "published": "2026-12-18T18:13:06Z",

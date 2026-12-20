@@ -2,23 +2,23 @@
   "schema": 1,
   "app": "titanium-monitor",
   "name": "Titanium Monitor",
-  "version": "0.10.0",
-  "build": "144",
-  "published": "2026-12-18T18:13:06Z",
-  "tag": "titanium-monitor-v0.10.0",
+  "version": "0.11.0",
+  "build": "155",
+  "published": "2026-12-20T13:36:32Z",
+  "tag": "titanium-monitor-v0.11.0",
   "team": "VL2V35Z2H7",
-  "notes": "- Disk images and Ollama's models can move to an external disk with a verified copy: every file is read back from the disk and compared with the original's fingerprint, the copy uses at most a fifth of a core and goes on with the window closed, and the original goes to the Trash only after you confirm. For Ollama, the app checks that every Ollama server uses the copy before the original can go. Moved items stay listed and come back the same way.\n- A read-only MCP server, off by default, with its pane in Settings: an MCP client such as Claude Code can read the state and health of the Mac, the heaviest apps, disk space, the report of a period, the last days of an app and a minute of the history. The app recognizes each client by its signature and gives it nothing until you approve it; security findings, network by site and raw data each have their own switch, off by default.\n- Four new notifications, off by default: the Mac hot and slowed down by macOS; an app that keeps the processor busy for 15 minutes or whose memory keeps growing for 20; a serious Security finding about code that is running; an Overview card worth a look for five minutes for a reason no other notification gave.\n- Storage puts the startup disk across the top, then the home folder, what grows, what could live on an external disk and the data of the apps, in two columns when the window is wide enough. A long analysis says which folder it is measuring.\n- The Italian interface has been reread from start to finish; English is unchanged.\n- Fixes: the cards of the health of the Mac and of Storage no longer jump between columns as they grow; two Storage sentences were in English in the Italian interface; the menu bar alone no longer reaches 11% of a core while a large Rust project builds; the Notifications pane no longer runs off the screen.",
-  "page": "https://github.com/G-G-Technologies-Srl/gg-releases/releases/tag/titanium-monitor-v0.10.0",
+  "notes": "- The Overview starts with the answer: \"Health of the Mac: 2 worth a look\" and, below it, one sentence for each thing worth a look, which leads to where it shows; \"Nothing worth a look\" when there is nothing, with the areas not read in full beside it. What \"worth a look\" means, and that it is not a verdict, is in its \"?\".\n- Right below, the monitor: the three gauges in a single card, the charts and the heaviest apps.\n- The areas are compact: one tile per area with its state. Its lines open on a click, and stay open by themselves only where something is worth a look. A folder that grows says whose it is when the app knows for certain (\"Ollama data\"), with the path when the pointer rests on it.\n- Each fact once: network speed and what the Mac writes right now are no longer in the tiles, since the monitor shows them; the journal goes to the bottom and shows the last three events, the others under \"Show All\".\n- The window costs less: gauges and bars for processes, cores, memory and disk no longer slide for a quarter of a second at every sample, they move straight to the new value. Each frame of those animations laid out the whole window again, about 24 times a second with the Overview open.\n- Fix: \"Check for Updates…\" in the About window opens Settings on Updates, where the answer appears, instead of the first pane.",
+  "page": "https://github.com/G-G-Technologies-Srl/gg-releases/releases/tag/titanium-monitor-v0.11.0",
   "assets": [
     {
       "platform": "macos-universal",
       "kind": "zip",
       "signed": true,
       "minimum_os": "26.0",
-      "file": "TitaniumMonitor-0.10.0.zip",
-      "url": "https://github.com/G-G-Technologies-Srl/gg-releases/releases/download/titanium-monitor-v0.10.0/TitaniumMonitor-0.10.0.zip",
-      "size": 15822152,
-      "sha256": "49d7682890a82a99e4bce01b9925ebf82f4c3eaaea946d852d4f3bb928376452"
+      "file": "TitaniumMonitor-0.11.0.zip",
+      "url": "https://github.com/G-G-Technologies-Srl/gg-releases/releases/download/titanium-monitor-v0.11.0/TitaniumMonitor-0.11.0.zip",
+      "size": 15891696,
+      "sha256": "1c72123be5025d768345bce98a48e0957ea29a4980acdab2199ea654ca08db58"
     }
   ]
 }
