@@ -6,6 +6,31 @@
   "schema": 1,
   "app": "titanium-monitor",
   "name": "Titanium Monitor",
+  "version": "0.11.1",
+  "build": "160",
+  "published": "2026-12-21T10:07:09Z",
+  "tag": "titanium-monitor-v0.11.1",
+  "team": "VL2V35Z2H7",
+  "notes": "- Moving Ollama's models recognizes Ollama started by its own login agent. Since version 0.40.25 Ollama starts at login and after an update through a helper of its own, and the check said \"set up outside the app\" until Ollama was opened again. That helper now counts as started by macOS when it carries the signature of the Ollama app and macOS started it; one with another signature does not.\n- Settings: the Updates tab shows and opens again. In Italian the seven tabs did not fit the window, and Updates ended up behind a » that did not open. The window is wider (520 points instead of 460) and all the tabs fit, the MCP Server pane included.",
+  "page": "https://github.com/G-G-Technologies-Srl/gg-releases/releases/tag/titanium-monitor-v0.11.1",
+  "assets": [
+    {
+      "platform": "macos-universal",
+      "kind": "zip",
+      "signed": true,
+      "minimum_os": "26.0",
+      "file": "TitaniumMonitor-0.11.1.zip",
+      "url": "https://github.com/G-G-Technologies-Srl/gg-releases/releases/download/titanium-monitor-v0.11.1/TitaniumMonitor-0.11.1.zip",
+      "size": 15891675,
+      "sha256": "f4f69b02265448c220da3885ada942b496f5055d3102c3e149e3e47d2da20df7"
+    }
+  ]
+}
+,
+{
+  "schema": 1,
+  "app": "titanium-monitor",
+  "name": "Titanium Monitor",
   "version": "0.11.0",
   "build": "155",
   "published": "2026-12-20T13:36:32Z",
