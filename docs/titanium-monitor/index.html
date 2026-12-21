@@ -47,7 +47,7 @@
       "operatingSystem": "macOS",
       "applicationCategory": "UtilitiesApplication",
       "image": "https://ggtechnologies.sm/gg-releases/titanium-monitor/card-en.png",
-      "screenshot": ["https://ggtechnologies.sm/gg-releases/titanium-monitor/shots/overview-en-dark.webp", "https://ggtechnologies.sm/gg-releases/titanium-monitor/shots/popover-en-dark.webp", "https://ggtechnologies.sm/gg-releases/titanium-monitor/shots/processes-en-dark.webp"],
+      "screenshot": ["https://ggtechnologies.sm/gg-releases/titanium-monitor/shots/overview-en-dark.webp", "https://ggtechnologies.sm/gg-releases/titanium-monitor/shots/popover-en-dark.webp", "https://ggtechnologies.sm/gg-releases/titanium-monitor/shots/processes-en-dark.webp", "https://ggtechnologies.sm/gg-releases/titanium-monitor/shots/network-en-dark.webp", "https://ggtechnologies.sm/gg-releases/titanium-monitor/shots/cpu-en-dark.webp"],
       "softwareVersion": "0.11.1",
       "dateModified": "2026-12-21",
       "isAccessibleForFree": true,
@@ -279,6 +279,26 @@
   .shot a { display: block; cursor: zoom-in; }
   .shot img { display: block; width: 100%; height: auto; border-radius: var(--radius); border: 1px solid var(--border); box-shadow: var(--shadow); background: var(--panel); }
   .shot figcaption { color: var(--faint); font-size: 0.88rem; margin-top: 12px; }
+  /* A large first screenshot, then one row per screen with its text beside it, then topics
+     without a picture as cards (Titanium Monitor). New classes: the other pages are unchanged. */
+  .showcase { max-width: 1000px; margin: 36px auto 0; }
+  .showcase figcaption { text-align: center; max-width: 640px; margin: 14px auto 0; }
+  .rows { display: grid; gap: 72px; }
+  .row { display: grid; grid-template-columns: minmax(0, 0.75fr) minmax(0, 1.25fr); gap: 52px; align-items: center; }
+  .row-tall { grid-template-columns: minmax(0, 1fr) minmax(0, 0.62fr); }
+  .row-flip { grid-template-columns: minmax(0, 1.25fr) minmax(0, 0.75fr); }
+  .row-flip > .shot { order: -1; }
+  .rows .shot:last-child { grid-column: auto; }
+  .row h3, .topic h3 { font-size: 1.3rem; margin-bottom: 12px; }
+  .row-text > p, .topic > p { color: var(--muted); font-size: 0.98rem; margin-bottom: 16px; }
+  .row-text .plain, .topic .plain { font-size: 0.94rem; gap: 8px; }
+  .topics { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; margin-top: 8px; }
+  .topics-two { grid-template-columns: 1fr 1fr; }
+  .topic { padding: 26px 26px 24px; border: 1px solid var(--border); border-radius: var(--radius); background: var(--panel); position: relative; }
+  .topic::before { content: ""; position: absolute; left: 26px; top: 0; width: 36px; height: 2px; background: var(--gradient); }
+  .topic h3 { font-size: 1.12rem; }
+  .topics + .topics { margin-top: 18px; }
+  .note-shots { color: var(--faint); font-size: 0.86rem; text-align: center; margin-top: 10px; }
   .app-note { color: var(--faint); font-size: 0.92rem; margin-top: 14px; max-width: 560px; }
   .facts { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 24px; }
   .facts li { font-size: 0.8rem; font-weight: 500; color: var(--muted); padding: 5px 12px; border-radius: 999px; border: 1px solid var(--border); font-variant-numeric: tabular-nums; }
@@ -338,6 +358,10 @@
     .shots { grid-template-columns: 1fr; }
     .shot-tall { max-width: 380px; }
     .shot-tall { order: -1; }
+    .row, .row-tall, .topics, .topics-two { grid-template-columns: 1fr; gap: 24px; }
+    .rows { gap: 56px; }
+    .row > .shot { order: -1; }
+    .row-tall > .shot { justify-self: center; width: 100%; }
   }
 </style>
 </head>
@@ -392,47 +416,129 @@
   <section class="section" id="about">
     <div class="wrap">
       <p class="eyebrow">What it does</p>
-      <h2>The features of Titanium Monitor</h2>
-      <p class="lead">As a Mac system monitor, Titanium Monitor lives in the menu bar and helps you keep an eye on the computer and fix what is wrong. The decisions stay with you: it shows what it measures, says what it means, and asks before it touches anything.</p>
-      <ul class="features">
-        <li><strong>The figures in the menu bar</strong>The menu bar shows the figures you choose, each with its symbol: processor, memory, free space, disk activity, network speed. One click shows CPU, GPU, memory, network and the heaviest apps.</li>
-        <li><strong>The health of the Mac at a glance</strong>The overview starts with the answer: how many things are worth a look, each in one sentence that leads to where it shows. Below the gauges and charts, one compact tile per area (load, energy, space, what grows, who writes to the disk, network, AI services, access and defences, code, updates) says whether something is worth a look, or that it could not be read, and opens on a click.</li>
-        <li><strong>Ask the Mac</strong>Ready-made questions get answers worked out from what the app measures: how the Mac is doing, who uses the network, what happened, what drains the battery, how much space can be freed. Reports cover the last hour, today, yesterday and the last 7 and 30 days; the longer ones compare each figure with this Mac's usual days.</li>
-        <li><strong>What is slowing the Mac down</strong>The app explains it in plain words: an app keeping the processor busy, a stuck process, low memory, swap (memory moved to the disk), a nearly full disk, overheating.</li>
-        <li><strong>Processes grouped by app</strong>A browser takes a single row, with all its helper processes. For each app it shows processor, memory, GPU, network and energy, and lets you quit, force quit, suspend and resume it.</li>
-        <li><strong>A card for every process</strong>The card says what the process is and which app it belongs to, who signed the code and whether Apple checked it, and lists its open files and connections. Where Apple Intelligence is on, it can explain the process in a few sentences, on the Mac.</li>
-        <li><strong>Findings that deserve attention</strong>The Security section answers four questions: who can get in and who did, code that should not be there, defences and settings, network behaviour. It points out invalid signatures, code nobody vouches for that runs from temporary folders or connects to the network, and new programs that start by themselves; the process table says who signed each process. Each finding explains what it means, and the section says what it cannot see.</li>
-        <li><strong>Where the Mac connects</strong>With the optional system network monitoring, off until you turn it on, a network extension counts for each app the servers it talks to and the bytes it sends and receives, without reading what the connections carry. The Network section then lists the sites the Mac reached, grouped by site.</li>
-        <li><strong>Space freed through the Trash</strong>The app shows how much each app and its data take. Caches, logs and what Xcode rebuilds are chosen from a list, with the total in front of you; the leftovers of removed apps are moved one at a time. The data of the apps stays where it is.</li>
-        <li><strong>Disk space over time</strong>The Storage section shows how free space changes day by day over 90 days and, when it keeps falling, estimates when it would run out. It follows the items of 100 MB and more to show what grows, and measures the home folder too, leaving out Desktop, Documents and Downloads.</li>
-        <li><strong>Moving to an external disk</strong>Disk images and Ollama's models can move to an external disk with a verified copy: every file is read back from the disk and compared with the original's fingerprint, and the original goes to the Trash only after you confirm. Moved items stay listed and come back the same way.</li>
-        <li><strong>Uninstalling, knowing what stays</strong>Titanium Monitor moves an app to the Trash with its data and, before you confirm, shows what its installer put elsewhere.</li>
-        <li><strong>History and alerts</strong>The history shows what weighed on the Mac and for how long, battery and energy included. A click on the chart shows that minute, with the heaviest apps, and the card of a process shows the last 30 days of its app. If you want, a notification tells you when the Mac stays under strain, memory runs out or heat slows it down, naming the app responsible; others say when an app keeps the processor busy or its memory keeps growing, and when Security finds a serious problem in code that is running.</li>
-        <li><strong>A read-only MCP server</strong>Off until you turn it on, it lets an MCP client such as Claude Code read what the app measures: the state and health of the Mac, the heaviest apps, disk space, reports and the history. The app recognizes each client by its signature and gives it nothing until you approve it in Settings; security findings, sites by app and raw data stay off until you allow them.</li>
-      </ul>
+      <h2>What Titanium Monitor does</h2>
+      <p class="lead">Titanium Monitor is a Mac system monitor that lives in the menu bar. It shows how the processor, graphics, memory, network and disk are used, explains in plain words what slows the Mac down and what deserves a check, and helps free disk space. Before it quits an app or moves a file, it asks.</p>
+      <figure class="shot showcase">
+        <a class="shot-dark" href="shots/overview-en-dark.webp"><img src="shots/overview-en-dark.webp" width="1600" height="2027" decoding="async" alt="The overview: the health of the Mac with the things worth a look, CPU, GPU and memory gauges, history charts, the heaviest apps and one compact tile per area."></a>
+        <a class="shot-light" href="shots/overview-en-light.webp"><img src="shots/overview-en-light.webp" width="1600" height="2027" loading="lazy" decoding="async" alt="The overview: the health of the Mac with the things worth a look, CPU, GPU and memory gauges, history charts, the heaviest apps and one compact tile per area."></a>
+        <figcaption>The overview starts with the answer: how many things are worth a look, each in one sentence that leads to where it shows. Below come the gauges, the charts, the heaviest apps and one compact tile per area, which opens on a click.</figcaption>
+      </figure>
+      <p class="note-shots">The app itself draws every screenshot on this page, on a demonstration Mac with sample data.</p>
     </div>
   </section>
-  <section class="section" id="shots">
+  <section class="section" id="screens">
     <div class="wrap">
-      <p class="eyebrow">Screenshots</p>
-      <h2>Screenshots of Titanium Monitor</h2>
-      <p class="lead">The app itself draws these screenshots on a demonstration Mac, with sample data.</p>
-      <div class="shots">
-        <figure class="shot shot-wide">
-          <a class="shot-dark" href="shots/overview-en-dark.webp"><img src="shots/overview-en-dark.webp" width="1600" height="2027" decoding="async" alt="The overview: the health of the Mac with the things worth a look, CPU, GPU and memory gauges, history charts, the heaviest apps and one compact tile per area."></a>
-          <a class="shot-light" href="shots/overview-en-light.webp"><img src="shots/overview-en-light.webp" width="1600" height="2027" loading="lazy" decoding="async" alt="The overview: the health of the Mac with the things worth a look, CPU, GPU and memory gauges, history charts, the heaviest apps and one compact tile per area."></a>
-          <figcaption>The overview starts with the answer, how many things are worth a look, then shows where the resources of the Mac go.</figcaption>
-        </figure>
-        <figure class="shot shot-tall">
-          <a class="shot-dark" href="shots/popover-en-dark.webp"><img src="shots/popover-en-dark.webp" width="760" height="1422" loading="lazy" decoding="async" alt="The menu bar popover: CPU, GPU, memory, network and the startup disk, the apps that use them most, and the way into Ask the Mac and the health of the Mac."></a>
-          <a class="shot-light" href="shots/popover-en-light.webp"><img src="shots/popover-en-light.webp" width="760" height="1422" loading="lazy" decoding="async" alt="The menu bar popover: CPU, GPU, memory, network and the startup disk, the apps that use them most, and the way into Ask the Mac and the health of the Mac."></a>
-          <figcaption>The menu bar popover opens with one click.</figcaption>
-        </figure>
-        <figure class="shot">
-          <a class="shot-dark" href="shots/processes-en-dark.webp"><img src="shots/processes-en-dark.webp" width="1600" height="954" loading="lazy" decoding="async" alt="The processes grouped by app, with who signed each one, and the card of one process: who vouches for it, its explanation and its charts."></a>
-          <a class="shot-light" href="shots/processes-en-light.webp"><img src="shots/processes-en-light.webp" width="1600" height="954" loading="lazy" decoding="async" alt="The processes grouped by app, with who signed each one, and the card of one process: who vouches for it, its explanation and its charts."></a>
-          <figcaption>The processes are grouped by app, each with who signed it, and the card says what each one is.</figcaption>
-        </figure>
+      <p class="eyebrow">Screens</p>
+      <h2>The sections of the app</h2>
+      <p class="lead">Four sections of the app, each beside its screenshot. The screenshots follow the language and the theme of this page; a click opens one at full size.</p>
+      <div class="rows">
+        <div class="row row-tall">
+          <div class="row-text">
+            <h3>The menu bar and its popover</h3>
+            <p>The menu bar shows the figures you choose, each with its symbol: processor, memory, free space, disk activity, network speed. One click opens a popover with the processor, graphics, memory, network and startup disk, and the apps that use them most.</p>
+            <ul class="plain">
+              <li>The heaviest apps by processor, memory, graphics or network, one click apart.</li>
+              <li>A line with the health of the Mac, and the way into Ask the Mac.</li>
+              <li>With only the menu bar, the apps are measured once a minute; a pause button stops every reading without quitting the app.</li>
+            </ul>
+          </div>
+          <figure class="shot">
+            <a class="shot-dark" href="shots/popover-en-dark.webp"><img src="shots/popover-en-dark.webp" width="760" height="1422" loading="lazy" decoding="async" alt="The menu bar popover: CPU, GPU, memory, network and the startup disk, the apps that use them most, and the way into Ask the Mac and the health of the Mac."></a>
+            <a class="shot-light" href="shots/popover-en-light.webp"><img src="shots/popover-en-light.webp" width="760" height="1422" loading="lazy" decoding="async" alt="The menu bar popover: CPU, GPU, memory, network and the startup disk, the apps that use them most, and the way into Ask the Mac and the health of the Mac."></a>
+          </figure>
+        </div>
+        <div class="row row-flip">
+          <div class="row-text">
+            <h3>Processes grouped by app, and a card for each</h3>
+            <p>A browser takes one row, with all its helper processes inside. For each app the table shows processor, memory, graphics, network and energy, and who signed it. Select a row and the card beside it says what the process is.</p>
+            <ul class="plain">
+              <li>Quit, force quit, suspend and resume.</li>
+              <li>Who signed the code and whether Apple checked it, with its open files and connections.</li>
+              <li>Explain asks Apple Intelligence, on the Mac, to describe the process; Search and VirusTotal help to find out more.</li>
+              <li>The last 30 days of its app: how often it was among the most active, its energy and what it wrote to disk.</li>
+            </ul>
+          </div>
+          <figure class="shot">
+            <a class="shot-dark" href="shots/processes-en-dark.webp"><img src="shots/processes-en-dark.webp" width="1600" height="954" loading="lazy" decoding="async" alt="The processes grouped by app, with who signed each one, and the card of one process: who vouches for it, its explanation and its charts."></a>
+            <a class="shot-light" href="shots/processes-en-light.webp"><img src="shots/processes-en-light.webp" width="1600" height="954" loading="lazy" decoding="async" alt="The processes grouped by app, with who signed each one, and the card of one process: who vouches for it, its explanation and its charts."></a>
+          </figure>
+        </div>
+        <div class="row">
+          <div class="row-text">
+            <h3>Where the network traffic goes</h3>
+            <p>The Network section shows download and upload over time, split by destination: the internet, the local network, a VPN, this Mac. Each interface has the name people know, and the apps that use the network most are listed below.</p>
+            <ul class="plain">
+              <li>The system network monitoring is optional and off until you turn it on: a network extension counts the servers each app talks to and the bytes it sends and receives.</li>
+              <li>With it on, the Network section lists the sites the Mac reached, grouped by site, and the overview says which apps use AI services.</li>
+              <li>What the connections carry is never read.</li>
+            </ul>
+          </div>
+          <figure class="shot">
+            <a class="shot-dark" href="shots/network-en-dark.webp"><img src="shots/network-en-dark.webp" width="1600" height="1676" loading="lazy" decoding="async" alt="The Network section: speed over time, where the traffic goes, the interfaces, the apps that use the network most and the servers each app connects to."></a>
+            <a class="shot-light" href="shots/network-en-light.webp"><img src="shots/network-en-light.webp" width="1600" height="1676" loading="lazy" decoding="async" alt="The Network section: speed over time, where the traffic goes, the interfaces, the apps that use the network most and the servers each app connects to."></a>
+          </figure>
+        </div>
+        <div class="row row-flip">
+          <div class="row-text">
+            <h3>Processor and memory in detail</h3>
+            <p>The CPU section splits the load between user and system and shows every core, with performance and efficiency cores told apart. The Memory section uses the same breakdown as macOS: apps, wired, compressed, cached and free, with swap and memory pressure.</p>
+            <ul class="plain">
+              <li>A finding in plain words when an app keeps the processor busy, a process is stuck, memory runs low, swap grows, the disk is nearly full or heat slows the Mac down.</li>
+              <li>Each finding names the app involved, when there is one, and explains what it means.</li>
+            </ul>
+          </div>
+          <figure class="shot">
+            <a class="shot-dark" href="shots/cpu-en-dark.webp"><img src="shots/cpu-en-dark.webp" width="1600" height="1188" loading="lazy" decoding="async" alt="The CPU section: total load split into user and system, every core, and the processes that use the processor most."></a>
+            <a class="shot-light" href="shots/cpu-en-light.webp"><img src="shots/cpu-en-light.webp" width="1600" height="1188" loading="lazy" decoding="async" alt="The CPU section: total load split into user and system, every core, and the processes that use the processor most."></a>
+          </figure>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="section" id="more">
+    <div class="wrap">
+      <p class="eyebrow">More sections</p>
+      <h2>Security, disk space and history</h2>
+      <div class="topics">
+        <div class="topic">
+          <h3>Who can get in, and which code runs</h3>
+          <p>The Security section answers four questions: who can get in and who did, code that should not be there, defences and settings, network behaviour. It also says what it cannot see, and it gives no verdict.</p>
+          <ul class="plain">
+            <li>Broken signatures, and code without a verified signature that runs from temporary folders or talks on the network.</li>
+            <li>New programs set to start automatically.</li>
+            <li>Sharing services of macOS that are on, and connections accepted from the internet.</li>
+            <li>Each finding explains what it means and how it can happen.</li>
+          </ul>
+        </div>
+        <div class="topic">
+          <h3>What takes disk space, and how to free it</h3>
+          <p>The Storage section measures each app with its data, the home folder except Desktop, Documents and Downloads, and what grows. Free space is followed day by day for 90 days.</p>
+          <ul class="plain">
+            <li>Caches, logs and what Xcode rebuilds go to the Trash from a list you choose from, with the total before you confirm.</li>
+            <li>An app is uninstalled with its data; before you confirm, the app says what its installer put elsewhere.</li>
+            <li>Disk images and Ollama's models move to an external disk with a verified copy; the original goes to the Trash only after you confirm.</li>
+            <li>When free space keeps falling, an estimate of when it would run out.</li>
+          </ul>
+        </div>
+        <div class="topic">
+          <h3>History, reports and Ask the Mac</h3>
+          <p>The history keeps what weighed on the Mac minute by minute, battery and energy included, and one row a day for 90 days.</p>
+          <ul class="plain">
+            <li>A click on the chart shows that minute: the heaviest apps and what was going on.</li>
+            <li>Ask the Mac answers ready-made questions from what the app measures: how the Mac is doing, who uses the network, what drains the battery, how much space can be freed.</li>
+            <li>Reports of the last hour, today, yesterday and the last 7 and 30 days; the longer ones compare each figure with this Mac's usual days.</li>
+          </ul>
+        </div>
+      </div>
+      <div class="topics topics-two">
+        <div class="topic">
+          <h3>Notifications, each one optional</h3>
+          <p>Every notification is off until you turn it on in Settings. They tell you when the Mac stays under strain, memory runs out or heat slows it down, naming the app responsible; when an app keeps the processor busy or its memory keeps growing; when Security finds a serious problem in code that is running; and, once a week, when caches and logs take a lot of space.</p>
+        </div>
+        <div class="topic">
+          <h3>A read-only MCP server</h3>
+          <p>Off until you turn it on, it lets an MCP client such as Claude Code read what the app measures: the state and health of the Mac, the heaviest apps, disk space, reports and the history. The app recognizes each client by its signature and gives it nothing until you approve it in Settings; security findings, sites by app and raw data stay off until you allow them.</p>
+        </div>
       </div>
     </div>
   </section>
@@ -442,13 +548,21 @@
         <h2>Requirements</h2>
         <ul class="plain">
           <li>macOS 26 or later.</li>
+          <li>Explain and Summarize need Apple Intelligence turned on; everything else works without it.</li>
           <li>Interface in English and Italian.</li>
           <li>Free, including future versions.</li>
         </ul>
       </div>
       <div>
-        <h2>Your data stays on the Mac</h2>
-        <p>What the app measures stays on the Mac, and leaves it only when you click: <em>VirusTotal</em> sends only the SHA-256 fingerprint of a program; <em>Search</em> sends the name of a process to the search engine you chose. Once a day the app asks this site which version is the latest, sending only its name and version; it can be turned off in Settings. If you turn on the MCP server, a client you approved receives what you allowed, and may pass it to the service of its model.</p>
+        <h2>What leaves the Mac, and when</h2>
+        <p>No telemetry and no account: what the app measures stays on the Mac. Something leaves it only in these cases.</p>
+        <ul class="plain">
+          <li>A click on <em>VirusTotal</em> sends only the SHA-256 fingerprint of a program, never the file.</li>
+          <li>A click on <em>Search</em> sends the name of a process to the search engine you chose.</li>
+          <li>Selecting a process from an identified developer asks Apple whether it is notarized, as Gatekeeper does on first launch.</li>
+          <li>Once a day the app asks this site which version is the latest, sending only its name and version; it can be turned off in Settings.</li>
+          <li>If you turn on the MCP server, a client you approved receives what you allowed, and may pass it to the service of its model.</li>
+        </ul>
       </div>
     </div>
   </section>

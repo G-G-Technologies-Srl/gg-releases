@@ -279,6 +279,26 @@
   .shot a { display: block; cursor: zoom-in; }
   .shot img { display: block; width: 100%; height: auto; border-radius: var(--radius); border: 1px solid var(--border); box-shadow: var(--shadow); background: var(--panel); }
   .shot figcaption { color: var(--faint); font-size: 0.88rem; margin-top: 12px; }
+  /* A large first screenshot, then one row per screen with its text beside it, then topics
+     without a picture as cards (Titanium Monitor). New classes: the other pages are unchanged. */
+  .showcase { max-width: 1000px; margin: 36px auto 0; }
+  .showcase figcaption { text-align: center; max-width: 640px; margin: 14px auto 0; }
+  .rows { display: grid; gap: 72px; }
+  .row { display: grid; grid-template-columns: minmax(0, 0.75fr) minmax(0, 1.25fr); gap: 52px; align-items: center; }
+  .row-tall { grid-template-columns: minmax(0, 1fr) minmax(0, 0.62fr); }
+  .row-flip { grid-template-columns: minmax(0, 1.25fr) minmax(0, 0.75fr); }
+  .row-flip > .shot { order: -1; }
+  .rows .shot:last-child { grid-column: auto; }
+  .row h3, .topic h3 { font-size: 1.3rem; margin-bottom: 12px; }
+  .row-text > p, .topic > p { color: var(--muted); font-size: 0.98rem; margin-bottom: 16px; }
+  .row-text .plain, .topic .plain { font-size: 0.94rem; gap: 8px; }
+  .topics { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; margin-top: 8px; }
+  .topics-two { grid-template-columns: 1fr 1fr; }
+  .topic { padding: 26px 26px 24px; border: 1px solid var(--border); border-radius: var(--radius); background: var(--panel); position: relative; }
+  .topic::before { content: ""; position: absolute; left: 26px; top: 0; width: 36px; height: 2px; background: var(--gradient); }
+  .topic h3 { font-size: 1.12rem; }
+  .topics + .topics { margin-top: 18px; }
+  .note-shots { color: var(--faint); font-size: 0.86rem; text-align: center; margin-top: 10px; }
   .app-note { color: var(--faint); font-size: 0.92rem; margin-top: 14px; max-width: 560px; }
   .facts { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 24px; }
   .facts li { font-size: 0.8rem; font-weight: 500; color: var(--muted); padding: 5px 12px; border-radius: 999px; border: 1px solid var(--border); font-variant-numeric: tabular-nums; }
@@ -338,6 +358,10 @@
     .shots { grid-template-columns: 1fr; }
     .shot-tall { max-width: 380px; }
     .shot-tall { order: -1; }
+    .row, .row-tall, .topics, .topics-two { grid-template-columns: 1fr; gap: 24px; }
+    .rows { gap: 56px; }
+    .row > .shot { order: -1; }
+    .row-tall > .shot { justify-self: center; width: 100%; }
   }
 </style>
 </head>
