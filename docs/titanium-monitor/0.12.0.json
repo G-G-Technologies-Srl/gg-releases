@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "app": "titanium-monitor",
+  "name": "Titanium Monitor",
+  "version": "0.12.0",
+  "build": "165",
+  "published": "2026-12-22T19:46:42Z",
+  "tag": "titanium-monitor-v0.12.0",
+  "team": "VL2V35Z2H7",
+  "notes": "- The Overview is now an index of the app. Below the things worth a look there is one card per section (Processor, Memory, Network, Storage, Apps, Security) with its state, a figure and a line; a click opens the section. The last line is the latest event of the journal.\n- The long sections are split into pages, in the toolbar. In Storage, Security, Network and Apps the first page is a summary: what is worth a look there, and ready-made questions about that section.\n- Processor takes the place of CPU and GPU, on one page. Apps takes the place of Processes.\n- History takes the place of Ask the Mac. It opens on today's report and holds the whole journal and the charts of the past.\n- Lighter when nobody is looking: how folders grow is measured once a day, on mains power and with the Mac idle, for at most six minutes an hour. It is measured every hour only while a Storage page is on screen. Before, it was measured every hour, on battery too.\n- In the Apps table rows change place at most every 5 seconds, so they are easier to follow and the table costs less processor. The figures stay those of the last reading, and sorting, filtering or searching reorders at once.",
+  "page": "https://github.com/G-G-Technologies-Srl/gg-releases/releases/tag/titanium-monitor-v0.12.0",
+  "assets": [
+    {
+      "platform": "macos-universal",
+      "kind": "zip",
+      "signed": true,
+      "minimum_os": "26.0",
+      "file": "TitaniumMonitor-0.12.0.zip",
+      "url": "https://github.com/G-G-Technologies-Srl/gg-releases/releases/download/titanium-monitor-v0.12.0/TitaniumMonitor-0.12.0.zip",
+      "size": 16092131,
+      "sha256": "d6afa782b939d301d5b31f2eb06360cbb07c61e0c41ea1bcc2d8eaa494fcddfc"
+    }
+  ]
+}
