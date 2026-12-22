@@ -37,7 +37,7 @@
   <tr>
     <td width="50%" valign="top">
       <h3><a href="https://ggtechnologies.sm/gg-releases/titanium-monitor/">Titanium Monitor</a> &nbsp;<sup><code>Free</code></sup></h3>
-      <p>Titanium Monitor keeps an eye on the health of your Mac from the menu bar. It shows how CPU, GPU, memory, network and disk are used, and for each process how much traffic it sends and where, so you can see when a program talks to the outside unexpectedly. It tells you in plain words what is weighing the system down, and frees the space taken by caches and leftovers, always through the Trash.</p>
+      <p>Titanium Monitor shows from the menu bar what happens on your Mac. It says which programs run and who signed them, how the processor, graphics, memory, network and disk are used, and for each process how much traffic it sends and where, so you can see when a program talks to the outside unexpectedly. It explains in plain words what slows the Mac down and what deserves a check, and frees the space taken by caches and leftovers, always through the Trash.</p>
       <p><b>Free, including future versions.</b></p>
       <sub><b>macOS</b></sub>
     </td>
