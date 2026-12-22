@@ -31,7 +31,7 @@ Titanium Fences controls what leaves the computer for AI services. It allows onl
 
 ### Titanium Monitor
 
-Titanium Monitor keeps an eye on the health of the Mac from the menu bar. It shows how CPU, GPU, memory, network and disk are used, and for each process how much traffic it sends and where, so you can see when a program talks to the outside unexpectedly. It says in plain words what is weighing the system down, and frees the space taken by caches and leftovers, always through the Trash.
+Titanium Monitor shows from the menu bar what happens on the Mac. It says which programs run and who signed them, how the processor, graphics, memory, network and disk are used, and for each process how much traffic it sends and where, so you can see when a program talks to the outside unexpectedly. It explains in plain words what slows the Mac down and what deserves a check, and frees the space taken by caches and leftovers, always through the Trash.
 
 **Free, including future versions.**
 
@@ -109,7 +109,7 @@ Titanium Fences controlla che cosa esce dal computer verso i servizi di intellig
 
 ### Titanium Monitor
 
-Titanium Monitor tiene d'occhio la salute del Mac dalla barra dei menu. Mostra come vengono usati CPU, GPU, memoria, rete e disco, e per ogni processo quanto traffico invia e verso dove, così si vede se un programma comunica con l'esterno quando non ve lo aspettate. Dice con parole semplici che cosa appesantisce il sistema e libera lo spazio occupato da cache e residui, sempre attraverso il Cestino.
+Titanium Monitor mostra dalla barra dei menu che cosa succede sul Mac. Dice quali programmi girano e chi li ha firmati, come vengono usati processore, grafica, memoria, rete e disco, e per ogni processo quanto traffico invia e verso dove, così si vede se un programma comunica con l'esterno quando non ve lo aspettate. Spiega con parole semplici che cosa rallenta il Mac e che cosa merita un controllo, e libera lo spazio occupato da cache e residui, sempre attraverso il Cestino.
 
 **Gratuita, anche nelle versioni future.**
 

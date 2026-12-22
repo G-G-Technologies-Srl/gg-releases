@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Titanium Monitor, monitor di sistema gratuito per Mac</title>
-<meta name="description" content="Monitor di sistema per Mac gratuito: mette le cifre nella barra dei menu, dice in parole semplici che cosa rallenta il Mac e libera spazio passando dal Cestino.">
+<meta name="description" content="Monitor di sistema per Mac gratuito: mostra che cosa gira sul computer, chi lo ha firmato e dove si collega, e spiega in parole semplici che cosa lo rallenta.">
 <meta name="author" content="G&amp;G Technologies Srl">
 <meta name="robots" content="index, follow, max-image-preview:large">
 <meta name="theme-color" content="#0d1220">
@@ -18,7 +18,7 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="G&amp;G Technologies">
 <meta property="og:title" content="Titanium Monitor, monitor di sistema gratuito per Mac">
-<meta property="og:description" content="Monitor di sistema per Mac gratuito: mette le cifre nella barra dei menu, dice in parole semplici che cosa rallenta il Mac e libera spazio passando dal Cestino.">
+<meta property="og:description" content="Monitor di sistema per Mac gratuito: mostra che cosa gira sul computer, chi lo ha firmato e dove si collega, e spiega in parole semplici che cosa lo rallenta.">
 <meta property="og:url" content="https://ggtechnologies.sm/gg-releases/it/titanium-monitor/">
 <meta property="og:image" content="https://ggtechnologies.sm/gg-releases/titanium-monitor/card-it.png">
 <meta property="og:image:type" content="image/png">
@@ -29,7 +29,7 @@
 <meta property="og:locale:alternate" content="en_GB">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Titanium Monitor, monitor di sistema gratuito per Mac">
-<meta name="twitter:description" content="Monitor di sistema per Mac gratuito: mette le cifre nella barra dei menu, dice in parole semplici che cosa rallenta il Mac e libera spazio passando dal Cestino.">
+<meta name="twitter:description" content="Monitor di sistema per Mac gratuito: mostra che cosa gira sul computer, chi lo ha firmato e dove si collega, e spiega in parole semplici che cosa lo rallenta.">
 <meta name="twitter:image" content="https://ggtechnologies.sm/gg-releases/titanium-monitor/card-it.png">
 <meta name="twitter:image:alt" content="Titanium Monitor, monitor di sistema gratuito per Mac">
 <script type="application/ld+json">
@@ -40,14 +40,14 @@
       "@type": "SoftwareApplication",
       "@id": "https://ggtechnologies.sm/gg-releases/it/titanium-monitor/#app",
       "name": "Titanium Monitor",
-      "description": "Monitor di sistema per Mac gratuito: mette le cifre nella barra dei menu, dice in parole semplici che cosa rallenta il Mac e libera spazio passando dal Cestino.",
+      "description": "Monitor di sistema per Mac gratuito: mostra che cosa gira sul computer, chi lo ha firmato e dove si collega, e spiega in parole semplici che cosa lo rallenta.",
       "url": "https://ggtechnologies.sm/gg-releases/it/titanium-monitor/",
       "installUrl": "https://ggtechnologies.sm/gg-releases/it/titanium-monitor/",
       "inLanguage": "it",
       "operatingSystem": "macOS",
       "applicationCategory": "UtilitiesApplication",
       "image": "https://ggtechnologies.sm/gg-releases/titanium-monitor/card-it.png",
-      "screenshot": ["https://ggtechnologies.sm/gg-releases/titanium-monitor/shots/overview-it-dark.webp", "https://ggtechnologies.sm/gg-releases/titanium-monitor/shots/popover-it-dark.webp", "https://ggtechnologies.sm/gg-releases/titanium-monitor/shots/processes-it-dark.webp", "https://ggtechnologies.sm/gg-releases/titanium-monitor/shots/network-it-dark.webp", "https://ggtechnologies.sm/gg-releases/titanium-monitor/shots/cpu-it-dark.webp"],
+      "screenshot": ["https://ggtechnologies.sm/gg-releases/titanium-monitor/shots/overview-it-dark.webp", "https://ggtechnologies.sm/gg-releases/titanium-monitor/shots/processes-it-dark.webp", "https://ggtechnologies.sm/gg-releases/titanium-monitor/shots/network-it-dark.webp", "https://ggtechnologies.sm/gg-releases/titanium-monitor/shots/popover-it-dark.webp", "https://ggtechnologies.sm/gg-releases/titanium-monitor/shots/cpu-it-dark.webp"],
       "softwareVersion": "0.11.1",
       "dateModified": "2026-12-21",
       "isAccessibleForFree": true,
@@ -299,6 +299,9 @@
   .topic h3 { font-size: 1.12rem; }
   .topics + .topics { margin-top: 18px; }
   .note-shots { color: var(--faint); font-size: 0.86rem; text-align: center; margin-top: 10px; }
+  .section .lead + .lead { margin-top: -10px; }
+  .section .lead a, .row-text a, .topic a { color: var(--accent-text); font-weight: 600; }
+  .section .lead a:hover, .row-text a:hover, .topic a:hover { text-decoration: underline; text-underline-offset: 3px; }
   .app-note { color: var(--faint); font-size: 0.92rem; margin-top: 14px; max-width: 560px; }
   .facts { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 24px; }
   .facts li { font-size: 0.8rem; font-weight: 500; color: var(--muted); padding: 5px 12px; border-radius: 999px; border: 1px solid var(--border); font-variant-numeric: tabular-nums; }
@@ -398,7 +401,7 @@
         <div>
           <p class="eyebrow">Suite Titanium</p>
           <div class="title-row"><h1>Titanium Monitor</h1><span class="free">Gratuita</span></div>
-          <p class="hero-sub">Titanium Monitor è un monitor di sistema per Mac, gratuito. Dalla barra dei menu mostra come vengono usati CPU, GPU, memoria, rete e disco, dice in parole semplici che cosa appesantisce il Mac e libera spazio, sempre attraverso il Cestino.</p>
+          <p class="hero-sub">Titanium Monitor è un monitor di sistema per Mac, gratuito. Dalla barra dei menu mostra che cosa gira sul computer, chi lo ha firmato e dove si collega, spiega in parole semplici che cosa lo rallenta e aiuta a liberare spazio su disco, sempre attraverso il Cestino.</p>
           <p class="app-note" hidden></p>
           <ul class="facts" id="facts"><li>macOS</li></ul>
         </div>
@@ -417,11 +420,12 @@
     <div class="wrap">
       <p class="eyebrow">Cosa fa</p>
       <h2>Che cosa fa Titanium Monitor</h2>
-      <p class="lead">Titanium Monitor è un monitor di sistema per Mac che vive nella barra dei menu. Mostra come vengono usati processore, grafica, memoria, rete e disco, spiega in parole semplici che cosa rallenta il Mac e che cosa merita un controllo, e aiuta a liberare spazio su disco. Prima di chiudere un'app o di spostare un file, chiede conferma.</p>
+      <p class="lead">Titanium Monitor serve a chi lavora su un Mac e vuole sapere che cosa succede sul proprio computer senza essere un tecnico: quali programmi girano e chi li ha firmati, dove si collega il Mac, che cosa occupa il disco e che cosa lo rallenta. Mostra le cifre e dice in parole semplici che cosa significano. Prima di chiudere un'app o di spostare un file, chiede conferma.</p>
+      <p class="lead">È il monitor di sistema per Mac di Titanium, la suite di app desktop di G&amp;G Technologies, che a San Marino progetta strumenti per usare l'intelligenza artificiale nel rispetto delle norme europee. Come le altre app della suite lavora sul computer: ciò che misura resta sul Mac, e i casi in cui qualcosa esce sono <a href="#details">elencati più sotto</a>. Monitor osserva e spiega: non blocca nessuna connessione e non dà verdetti. Nella suite, il controllo di ciò che esce dal computer verso i servizi di intelligenza artificiale è il compito di <a href="../titanium-fences/">Titanium Fences</a>.</p>
       <figure class="shot showcase">
         <a class="shot-dark" href="../../titanium-monitor/shots/overview-it-dark.webp"><img src="../../titanium-monitor/shots/overview-it-dark.webp" width="1600" height="2027" decoding="async" alt="La panoramica: la salute del Mac con le cose da controllare, gli indicatori di CPU, GPU e memoria, i grafici dello storico, le app che pesano di più e un riquadro compatto per area."></a>
         <a class="shot-light" href="../../titanium-monitor/shots/overview-it-light.webp"><img src="../../titanium-monitor/shots/overview-it-light.webp" width="1600" height="2027" loading="lazy" decoding="async" alt="La panoramica: la salute del Mac con le cose da controllare, gli indicatori di CPU, GPU e memoria, i grafici dello storico, le app che pesano di più e un riquadro compatto per area."></a>
-        <figcaption>La panoramica comincia con la risposta: quante cose ci sono da controllare, ognuna in una frase che porta dove si vede. Sotto ci sono gli indicatori, i grafici, le app che pesano di più e un riquadro compatto per area, che si apre con un clic.</figcaption>
+        <figcaption>La panoramica comincia con la risposta: quante cose ci sono da controllare, ognuna in una frase che porta dove si vede. In questo esempio sono due: un'app che usa molto processore, e un programma senza firma verificata che accetta connessioni da altri computer. Sotto ci sono gli indicatori, i grafici, le app che pesano di più e un riquadro per area, che si apre con un clic.</figcaption>
       </figure>
       <p class="note-shots">Ogni schermata di questa pagina la disegna l'app stessa, su un Mac dimostrativo con dati di esempio.</p>
     </div>
@@ -432,13 +436,44 @@
       <h2>Le sezioni dell'app</h2>
       <p class="lead">Quattro sezioni dell'app, ognuna accanto alla sua schermata. Le schermate seguono la lingua e il tema di questa pagina; un clic ne apre una a grandezza intera.</p>
       <div class="rows">
+        <div class="row">
+          <div class="row-text">
+            <h3>Che cosa gira sul Mac, e chi lo ha firmato</h3>
+            <p>Ogni app occupa una riga, con dentro tutti i suoi processi di servizio: un browser è una riga sola. Per ciascuna la tabella dice chi l'ha firmata (Apple, uno sviluppatore identificato, il Mac App Store) oppure perché nessuna firma verificata la garantisce, e quanto usa di processore, memoria, grafica, rete ed energia.</p>
+            <ul class="plain">
+              <li>Selezionando una riga, la scheda accanto dice che cos'è quel processo, a quale app appartiene e se Apple lo ha esaminato, con i file aperti e le connessioni.</li>
+              <li>Spiega chiede ad Apple Intelligence, sul Mac, di descrivere il processo in poche frasi; Cerca e VirusTotal aiutano a saperne di più.</li>
+              <li>Da qui un'app si chiude, anche in modo forzato, si sospende e si riprende.</li>
+              <li>La scheda mostra anche gli ultimi 30 giorni di quell'app: quanto spesso è stata tra le più attive, l'energia consumata e quanto ha scritto sul disco.</li>
+            </ul>
+          </div>
+          <figure class="shot">
+            <a class="shot-dark" href="../../titanium-monitor/shots/processes-it-dark.webp"><img src="../../titanium-monitor/shots/processes-it-dark.webp" width="1600" height="954" loading="lazy" decoding="async" alt="I processi raggruppati per app, con chi ha firmato ognuno, e la scheda di un processo: chi lo garantisce, la spiegazione e i grafici."></a>
+            <a class="shot-light" href="../../titanium-monitor/shots/processes-it-light.webp"><img src="../../titanium-monitor/shots/processes-it-light.webp" width="1600" height="954" loading="lazy" decoding="async" alt="I processi raggruppati per app, con chi ha firmato ognuno, e la scheda di un processo: chi lo garantisce, la spiegazione e i grafici."></a>
+          </figure>
+        </div>
+        <div class="row row-flip">
+          <div class="row-text">
+            <h3>Dove si collega il Mac</h3>
+            <p>La sezione Rete mostra quanto il Mac scarica e invia nel tempo, e dove va il traffico: Internet, la rete locale, una VPN, il Mac stesso. Wi-Fi, Ethernet e le altre connessioni compaiono con il nome che conoscete, e sotto ci sono le app che usano di più la rete.</p>
+            <ul class="plain">
+              <li>Il monitoraggio di rete di sistema è facoltativo e spento finché non lo accendete; macOS vi chiede di consentirlo nelle Impostazioni di Sistema. Con il monitoraggio acceso, un'estensione di rete conta per ogni app i server con cui parla e i byte che manda e riceve, anche a finestra chiusa.</li>
+              <li>La sezione Rete elenca allora i siti che il Mac ha raggiunto, raggruppati per sito, e la panoramica dice quali app usano servizi di IA.</li>
+              <li>Il contenuto delle connessioni non viene mai letto: l'app registra chi le ha aperte, dove sono andate e quanti byte hanno mosso.</li>
+            </ul>
+          </div>
+          <figure class="shot">
+            <a class="shot-dark" href="../../titanium-monitor/shots/network-it-dark.webp"><img src="../../titanium-monitor/shots/network-it-dark.webp" width="1600" height="1676" loading="lazy" decoding="async" alt="La sezione Rete: la velocità nel tempo, dove va il traffico, le interfacce, le app che usano di più la rete e i server a cui si collega ogni app."></a>
+            <a class="shot-light" href="../../titanium-monitor/shots/network-it-light.webp"><img src="../../titanium-monitor/shots/network-it-light.webp" width="1600" height="1676" loading="lazy" decoding="async" alt="La sezione Rete: la velocità nel tempo, dove va il traffico, le interfacce, le app che usano di più la rete e i server a cui si collega ogni app."></a>
+          </figure>
+        </div>
         <div class="row row-tall">
           <div class="row-text">
-            <h3>La barra dei menu e il suo riquadro</h3>
+            <h3>Le cifre nella barra dei menu</h3>
             <p>La barra dei menu mostra le cifre che scegliete, ognuna con il suo simbolo: processore, memoria, spazio libero, attività del disco, velocità della rete. Con un clic si apre un riquadro con processore, grafica, memoria, rete e disco di avvio, e le app che li usano di più.</p>
             <ul class="plain">
               <li>Le app più pesanti per processore, memoria, grafica o rete, a un clic l'una dall'altra.</li>
-              <li>Una riga con la salute del Mac, e l'accesso a Chiedi al Mac.</li>
+              <li>Una riga dice quante cose ci sono da controllare, e apre la panoramica.</li>
               <li>Con la sola barra dei menu le app si misurano una volta al minuto; un pulsante di pausa ferma ogni lettura senza chiudere l'app.</li>
             </ul>
           </div>
@@ -449,42 +484,11 @@
         </div>
         <div class="row row-flip">
           <div class="row-text">
-            <h3>I processi raggruppati per app, e una scheda per ciascuno</h3>
-            <p>Un browser occupa una riga, con tutti i suoi processi di servizio. Per ogni app la tabella mostra processore, memoria, grafica, rete ed energia, e chi l'ha firmata. Selezionando una riga, la scheda accanto dice che cos'è il processo.</p>
+            <h3>Che cosa rallenta il Mac</h3>
+            <p>Quando il Mac è lento, l'app dice perché in parole semplici: un'app che tiene occupato il processore, un processo bloccato, la memoria che scarseggia, il disco quasi pieno, il calore che rallenta il Mac. Ogni rilievo nomina l'app coinvolta, quando c'è, e spiega che cosa significa.</p>
             <ul class="plain">
-              <li>Chiusura normale o forzata, sospensione e ripresa.</li>
-              <li>Chi ha firmato il codice e se Apple lo ha esaminato, con i file aperti e le connessioni.</li>
-              <li>Spiega chiede ad Apple Intelligence, sul Mac, di descrivere il processo; Cerca e VirusTotal aiutano a saperne di più.</li>
-              <li>Gli ultimi 30 giorni della sua app: quanto spesso è stata tra le più attive, l'energia consumata e quanto ha scritto sui dischi.</li>
-            </ul>
-          </div>
-          <figure class="shot">
-            <a class="shot-dark" href="../../titanium-monitor/shots/processes-it-dark.webp"><img src="../../titanium-monitor/shots/processes-it-dark.webp" width="1600" height="954" loading="lazy" decoding="async" alt="I processi raggruppati per app, con chi ha firmato ognuno, e la scheda di un processo: chi lo garantisce, la spiegazione e i grafici."></a>
-            <a class="shot-light" href="../../titanium-monitor/shots/processes-it-light.webp"><img src="../../titanium-monitor/shots/processes-it-light.webp" width="1600" height="954" loading="lazy" decoding="async" alt="I processi raggruppati per app, con chi ha firmato ognuno, e la scheda di un processo: chi lo garantisce, la spiegazione e i grafici."></a>
-          </figure>
-        </div>
-        <div class="row">
-          <div class="row-text">
-            <h3>Dove va il traffico di rete</h3>
-            <p>La sezione Rete mostra download e upload nel tempo, divisi per destinazione: Internet, la rete locale, una VPN, questo Mac. Ogni interfaccia ha il nome che si conosce, e sotto ci sono le app che usano di più la rete.</p>
-            <ul class="plain">
-              <li>Il monitoraggio di rete di sistema è facoltativo e spento finché non lo accendete: un'estensione di rete conta i server con cui parla ogni app e i byte che manda e riceve.</li>
-              <li>Con il monitoraggio acceso, la sezione Rete elenca i siti che il Mac ha raggiunto, raggruppati per sito, e la panoramica dice quali app usano servizi di IA.</li>
-              <li>Ciò che le connessioni portano non viene mai letto.</li>
-            </ul>
-          </div>
-          <figure class="shot">
-            <a class="shot-dark" href="../../titanium-monitor/shots/network-it-dark.webp"><img src="../../titanium-monitor/shots/network-it-dark.webp" width="1600" height="1676" loading="lazy" decoding="async" alt="La sezione Rete: la velocità nel tempo, dove va il traffico, le interfacce, le app che usano di più la rete e i server a cui si collega ogni app."></a>
-            <a class="shot-light" href="../../titanium-monitor/shots/network-it-light.webp"><img src="../../titanium-monitor/shots/network-it-light.webp" width="1600" height="1676" loading="lazy" decoding="async" alt="La sezione Rete: la velocità nel tempo, dove va il traffico, le interfacce, le app che usano di più la rete e i server a cui si collega ogni app."></a>
-          </figure>
-        </div>
-        <div class="row row-flip">
-          <div class="row-text">
-            <h3>Processore e memoria nel dettaglio</h3>
-            <p>La sezione CPU divide il carico fra utente e sistema e mostra ogni core, distinguendo quelli ad alte prestazioni da quelli ad alta efficienza. La sezione Memoria usa la stessa ripartizione di macOS: app, wired, compressa, in cache e libera, con swap e pressione della memoria.</p>
-            <ul class="plain">
-              <li>Un rilievo in parole semplici quando un'app tiene occupato il processore, un processo è bloccato, la memoria scarseggia, lo swap cresce, il disco è quasi pieno o il calore rallenta il Mac.</li>
-              <li>Ogni rilievo nomina l'app coinvolta, quando c'è, e spiega che cosa significa.</li>
+              <li>La sezione del processore mostra il carico totale e quello di ogni core.</li>
+              <li>La sezione della memoria usa la stessa ripartizione di macOS, e dice quanta memoria è stata spostata sul disco (lo swap) e quanto il Mac è vicino a esaurirla.</li>
             </ul>
           </div>
           <figure class="shot">
@@ -501,32 +505,31 @@
       <h2>Sicurezza, spazio su disco e storico</h2>
       <div class="topics">
         <div class="topic">
-          <h3>Chi può entrare e quale codice gira</h3>
-          <p>La sezione Sicurezza risponde a quattro domande: chi può entrare e chi è entrato, codice che non dovrebbe esserci, difese e impostazioni, comportamenti di rete. Dice anche che cosa non può vedere, e non dà verdetti.</p>
+          <h3>Chi può entrare nel Mac, e quale codice gira</h3>
+          <p>La sezione Sicurezza risponde a quattro domande: chi può entrare e chi è entrato, quale codice non dovrebbe esserci, come sono impostate le difese, come si comportano le app in rete. Dice anche che cosa non può vedere. Non dà verdetti: «niente da controllare» non prova che il Mac sia al sicuro.</p>
           <ul class="plain">
-            <li>Firme rotte, e codice senza firma verificata che si avvia da cartelle temporanee o comunica in rete.</li>
+            <li>Programmi con la firma rotta, e programmi senza firma verificata che si avviano da cartelle temporanee o comunicano in rete.</li>
             <li>Nuovi programmi che si avviano automaticamente.</li>
             <li>I servizi di condivisione di macOS attivi e le connessioni accettate da Internet.</li>
             <li>Ogni rilievo spiega che cosa significa e come può capitare.</li>
           </ul>
         </div>
         <div class="topic">
-          <h3>Che cosa occupa il disco e come liberarlo</h3>
-          <p>La sezione Spazio misura ogni app con i suoi dati, la cartella dell'utente tranne Scrivania, Documenti e Download, e ciò che cresce. Lo spazio libero si segue giorno per giorno per 90 giorni.</p>
+          <h3>Che cosa occupa il disco, e come liberarlo</h3>
+          <p>La sezione Spazio misura quanto occupano ogni app e i suoi dati, la cartella dell'utente (tranne Scrivania, Documenti e Download) e ciò che cresce. Segue lo spazio libero giorno per giorno per 90 giorni e, quando continua a calare, stima quando finirebbe.</p>
           <ul class="plain">
-            <li>Cache, log e ciò che Xcode ricrea vanno nel Cestino da un elenco in cui scegliete, con il totale prima di confermare.</li>
+            <li>Cache, log e, per chi sviluppa, i file che Xcode ricrea vanno nel Cestino da un elenco in cui scegliete, con il totale prima di confermare. Nulla viene cancellato: dal Cestino si può ancora recuperare.</li>
             <li>Un'app si disinstalla con i suoi dati; prima della conferma, l'app dice che cosa il suo programma di installazione ha messo altrove.</li>
-            <li>Immagini disco e modelli di Ollama si spostano su un disco esterno con una copia verificata; l'originale va nel Cestino solo dopo la conferma.</li>
-            <li>Quando lo spazio libero continua a calare, una stima di quando finirebbe.</li>
+            <li>I file ingombranti che possono stare altrove (le immagini disco, i modelli di IA locali di Ollama) si spostano su un disco esterno con una copia verificata; l'originale va nel Cestino solo dopo la conferma.</li>
           </ul>
         </div>
         <div class="topic">
-          <h3>Storico, resoconti e Chiedi al Mac</h3>
+          <h3>Che cosa è successo, e quando</h3>
           <p>Lo storico tiene minuto per minuto che cosa ha pesato sul Mac, batteria e consumi compresi, e una riga al giorno per 90 giorni.</p>
           <ul class="plain">
             <li>Un clic sul grafico mostra quel minuto: le app più pesanti e che cosa succedeva.</li>
-            <li>Chiedi al Mac risponde a domande pronte con ciò che l'app misura: come sta il Mac, chi usa la rete, che cosa consuma la batteria, quanto spazio si può liberare.</li>
-            <li>Resoconti dell'ultima ora, di oggi, di ieri e degli ultimi 7 e 30 giorni; i più lunghi confrontano ogni cifra con i giorni consueti di questo Mac.</li>
+            <li>La sezione Chiedi al Mac risponde a domande pronte con ciò che l'app misura: come sta il Mac, chi usa la rete, che cosa consuma la batteria, quanto spazio si può liberare.</li>
+            <li>I resoconti coprono l'ultima ora, oggi, ieri e gli ultimi 7 e 30 giorni; i più lunghi confrontano ogni cifra con i giorni consueti di quel Mac. Un resoconto si copia come testo.</li>
           </ul>
         </div>
       </div>
@@ -536,8 +539,8 @@
           <p>Ogni notifica è spenta finché non la accendete nelle Impostazioni. Avvisano quando il Mac resta sotto sforzo, la memoria si esaurisce o il calore lo rallenta, con il nome dell'app responsabile; quando un'app tiene occupato il processore o la sua memoria non smette di crescere; quando la sezione Sicurezza trova un problema grave nel codice in esecuzione; e, una volta alla settimana, quando cache e log occupano molto spazio.</p>
         </div>
         <div class="topic">
-          <h3>Un server MCP in sola lettura</h3>
-          <p>Spento finché non lo accendete, permette a un client MCP come Claude Code di leggere ciò che l'app misura: stato e salute del Mac, le app che pesano di più, lo spazio su disco, i resoconti e lo storico. L'app riconosce ogni client dalla firma e non gli dà nulla finché non lo approvate nelle Impostazioni; rilievi di sicurezza, siti di ogni app e dati grezzi restano spenti finché non li permettete.</p>
+          <h3>I dati dell'app per un assistente di IA</h3>
+          <p>Con il server MCP, spento finché non lo accendete, un assistente di IA come Claude può leggere ciò che l'app misura e rispondere a domande sul Mac: stato e salute, le app che pesano di più, lo spazio su disco, i resoconti e lo storico. MCP è il protocollo con cui un assistente legge dati da altri programmi. Il server è in sola lettura. L'app riconosce dalla firma ogni programma che si collega e non gli dà nulla finché non lo approvate nelle Impostazioni; rilievi di sicurezza, siti di ogni app e dati grezzi restano spenti finché non li permettete.</p>
         </div>
       </div>
     </div>
@@ -557,11 +560,11 @@
         <h2>Che cosa esce dal Mac, e quando</h2>
         <p>Nessuna telemetria e nessun account: ciò che l'app misura resta sul Mac. Qualcosa esce solo in questi casi.</p>
         <ul class="plain">
-          <li>Un clic su <em>VirusTotal</em> invia solo l'impronta SHA-256 di un programma, mai il file.</li>
+          <li>Un clic su <em>VirusTotal</em> invia solo l'impronta SHA-256 di un programma (un codice che lo identifica), mai il file.</li>
           <li>Un clic su <em>Cerca</em> invia il nome di un processo al motore di ricerca che avete scelto.</li>
-          <li>Selezionando un processo di uno sviluppatore identificato si chiede ad Apple se è notarizzato, come fa Gatekeeper al primo avvio.</li>
+          <li>Quando selezionate un programma di uno sviluppatore identificato, l'app chiede ad Apple se lo ha controllato (la notarizzazione), come fa macOS al primo avvio.</li>
           <li>Una volta al giorno l'app chiede a questo sito qual è l'ultima versione, inviando solo il proprio nome e la versione; si può disattivare nelle Impostazioni.</li>
-          <li>Se accendete il server MCP, un client che avete approvato riceve ciò che avete permesso, e può passarlo al servizio del suo modello.</li>
+          <li>Se accendete il server MCP, un assistente che avete approvato riceve ciò che avete permesso, e può passarlo al servizio del suo modello.</li>
         </ul>
       </div>
     </div>
