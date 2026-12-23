@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "app": "titanium-monitor",
+  "name": "Titanium Monitor",
+  "version": "0.13.0",
+  "build": "180",
+  "published": "2026-12-23T19:43:48Z",
+  "tag": "titanium-monitor-v0.13.0",
+  "team": "VL2V35Z2H7",
+  "notes": "- See where the data of your Mac goes: to the European Union, the United States, China or elsewhere. Network has a new page, Map, with the countries of the servers your Mac talks to. With the system network monitoring on (it is off until you turn it on), it shows how much was sent and received by continent and by country, on a map the app draws itself, for the last hour, the last 24 hours or everything kept. A click on a continent brings the map closer; a click on a country shows its apps, its sites and how the traffic went over time.\n- The country is an estimate: it is the one a table of addresses inside the app gives for the server's address. The app asks no outside service about an address, and no finding or notification comes from a country. The country of a server does not settle by itself which law applies to the data. Country data: IP Geolocation by DB-IP (https://db-ip.com), CC BY 4.0. Outline of the land: Natural Earth.\n- Countries are counted from this version on: traffic recorded before has none. The records of the network take about a third more space on disk, or more if your sites answer from many countries.\n- In Network, Sites, each site shows the countries of its servers. The card of a process shows the countries of the servers of its app over the last 24 hours.\n- Fixed: after Forget Everything (in Settings), the battery and the energy used by apps are recorded again at once. Before, those minutes were lost until the history was opened.",
+  "page": "https://github.com/G-G-Technologies-Srl/gg-releases/releases/tag/titanium-monitor-v0.13.0",
+  "assets": [
+    {
+      "platform": "macos-universal",
+      "kind": "zip",
+      "signed": true,
+      "minimum_os": "26.0",
+      "file": "TitaniumMonitor-0.13.0.zip",
+      "url": "https://github.com/G-G-Technologies-Srl/gg-releases/releases/download/titanium-monitor-v0.13.0/TitaniumMonitor-0.13.0.zip",
+      "size": 18265307,
+      "sha256": "9718cfa05f1153f9a8b4a73da18ba9e705530dfae450ba0d6d6700bdf59e1965"
+    }
+  ]
+}

@@ -47,9 +47,9 @@
       "operatingSystem": "macOS",
       "applicationCategory": "UtilitiesApplication",
       "image": "https://ggtechnologies.sm/gg-releases/titanium-monitor/card-en.png",
-      "screenshot": ["https://ggtechnologies.sm/gg-releases/titanium-monitor/shots/overview-en-dark.webp", "https://ggtechnologies.sm/gg-releases/titanium-monitor/shots/processes-en-dark.webp", "https://ggtechnologies.sm/gg-releases/titanium-monitor/shots/network-en-dark.webp", "https://ggtechnologies.sm/gg-releases/titanium-monitor/shots/popover-en-dark.webp", "https://ggtechnologies.sm/gg-releases/titanium-monitor/shots/cpu-en-dark.webp"],
-      "softwareVersion": "0.12.0",
-      "dateModified": "2026-12-22",
+      "screenshot": ["https://ggtechnologies.sm/gg-releases/titanium-monitor/shots/overview-en-dark.webp", "https://ggtechnologies.sm/gg-releases/titanium-monitor/shots/processes-en-dark.webp", "https://ggtechnologies.sm/gg-releases/titanium-monitor/shots/network-en-dark.webp", "https://ggtechnologies.sm/gg-releases/titanium-monitor/shots/map-en-dark.webp", "https://ggtechnologies.sm/gg-releases/titanium-monitor/shots/cpu-en-dark.webp", "https://ggtechnologies.sm/gg-releases/titanium-monitor/shots/popover-en-dark.webp"],
+      "softwareVersion": "0.13.0",
+      "dateModified": "2026-12-23",
       "isAccessibleForFree": true,
       "offers": { "@type": "Offer", "price": "0", "priceCurrency": "EUR", "description": "Free, including future versions." },
       "isPartOf": { "@id": "https://ggtechnologies.sm/gg-releases/#suite" },
@@ -420,7 +420,7 @@
     <div class="wrap">
       <p class="eyebrow">What it does</p>
       <h2>What Titanium Monitor does</h2>
-      <p class="lead">Titanium Monitor is for people who work on a Mac and want to know what happens on their computer without being technicians: which programs run and who signed them, where the Mac connects, what takes up the disk and what slows it down. It shows the figures and says in plain words what they mean. Before it quits an app or moves a file, it asks.</p>
+      <p class="lead">Titanium Monitor is for people who work on a Mac and want to know what happens on their computer without being technicians: which programs run and who signed them, where the Mac connects and, by an estimate, in which countries, what takes up the disk and what slows it down. It shows the figures and says in plain words what they mean. Before it quits an app or moves a file, it asks.</p>
       <p class="lead">It is the Mac system monitor of Titanium, the suite of desktop apps by G&amp;G Technologies, which designs in San Marino tools for using artificial intelligence in line with European rules. Like the other apps of the suite it works on the computer: what it measures stays on the Mac, and the cases in which something leaves it are <a href="#details">listed below</a>. Monitor observes and explains: it blocks no connection and gives no verdict. In the suite, controlling what leaves the computer for AI services is the job of <a href="../titanium-fences/">Titanium Fences</a>.</p>
       <figure class="shot showcase">
         <a class="shot-dark" href="shots/overview-en-dark.webp"><img src="shots/overview-en-dark.webp" width="1600" height="793" decoding="async" alt="The overview: the things worth a look, each in one sentence, then one card per section with its state, a figure and a line, and the last event of the journal."></a>
@@ -434,7 +434,7 @@
     <div class="wrap">
       <p class="eyebrow">Screens</p>
       <h2>The sections of the app</h2>
-      <p class="lead">Four sections of the app, each beside its screenshot. The screenshots follow the language and the theme of this page; a click opens one at full size.</p>
+      <p class="lead">Five parts of the app, each beside its screenshot. The screenshots follow the language and the theme of this page; a click opens one at full size.</p>
       <div class="rows">
         <div class="row">
           <div class="row-text">
@@ -467,19 +467,22 @@
             <a class="shot-light" href="shots/network-en-light.webp"><img src="shots/network-en-light.webp" width="1600" height="1453" loading="lazy" decoding="async" alt="The Network section: speed over time, where the traffic goes, the interfaces and the apps that use the network most."></a>
           </figure>
         </div>
-        <div class="row row-tall">
+        <div class="row">
           <div class="row-text">
-            <h3>The figures in the menu bar</h3>
-            <p>The menu bar shows the figures you choose, each with its symbol: processor, memory, free space, disk activity, network speed. One click opens a popover with the processor, graphics, memory, network and startup disk, and the apps that use them most.</p>
+            <h3>Where the Mac's data goes: the countries of the servers</h3>
+            <p>European Union, United States, China: the country that personal data reaches matters, because the GDPR sets conditions for transferring it outside the European Economic Area. Yet people who use a computer often do not know which countries their apps talk to.</p>
+            <p>With the system network monitoring on, the Map page of the Network section shows it: how much the Mac sent and received for each continent and each country, over the last hour, the last 24 hours or everything kept.</p>
             <ul class="plain">
-              <li>The heaviest apps by processor, memory, graphics or network, one click apart.</li>
-              <li>One line says how many things are worth a look, and opens the overview.</li>
-              <li>With only the menu bar, the apps are measured once a minute; a pause button stops every reading without quitting the app.</li>
+              <li>Choose a country to see which apps and which sites exchanged data with it, and how the traffic went over time.</li>
+              <li>The Network section also says which apps use AI services. The European AI Act applies to whoever offers AI systems in the Union, wherever they are based: the list helps you know which services to check.</li>
+              <li>The country is an estimate, from a table of internet addresses inside the app: no outside service is asked. The table can place a server elsewhere, and a proxy, a VPN or iCloud Private Relay can hide where the traffic goes.</li>
+              <li>The country of a server does not settle by itself which law applies to the data: a company based in the United States with servers in Ireland may also be subject to United States law. The map shows where to look; it does not say whether a transfer complies with the rules.</li>
+              <li>Country data: <a href="https://db-ip.com">IP Geolocation by DB-IP</a> (CC BY 4.0). Outline of the land: Natural Earth.</li>
             </ul>
           </div>
           <figure class="shot">
-            <a class="shot-dark" href="shots/popover-en-dark.webp"><img src="shots/popover-en-dark.webp" width="760" height="1420" loading="lazy" decoding="async" alt="The menu bar popover: CPU, GPU, memory, network and the startup disk, the apps that use them most, and the way into the History and the health of the Mac."></a>
-            <a class="shot-light" href="shots/popover-en-light.webp"><img src="shots/popover-en-light.webp" width="760" height="1420" loading="lazy" decoding="async" alt="The menu bar popover: CPU, GPU, memory, network and the startup disk, the apps that use them most, and the way into the History and the health of the Mac."></a>
+            <a class="shot-dark" href="shots/map-en-dark.webp"><img src="shots/map-en-dark.webp" width="1600" height="1264" loading="lazy" decoding="async" alt="The Map page: the traffic of each continent, a map with a circle for each country, the countries with the bytes sent and received, and the apps and sites of the country chosen."></a>
+            <a class="shot-light" href="shots/map-en-light.webp"><img src="shots/map-en-light.webp" width="1600" height="1264" loading="lazy" decoding="async" alt="The Map page: the traffic of each continent, a map with a circle for each country, the countries with the bytes sent and received, and the apps and sites of the country chosen."></a>
           </figure>
         </div>
         <div class="row row-flip">
@@ -494,6 +497,21 @@
           <figure class="shot">
             <a class="shot-dark" href="shots/cpu-en-dark.webp"><img src="shots/cpu-en-dark.webp" width="1600" height="1897" loading="lazy" decoding="async" alt="The Processor section: total load split into user and system, every core, the apps that use the processor most, and the use of the graphics over time."></a>
             <a class="shot-light" href="shots/cpu-en-light.webp"><img src="shots/cpu-en-light.webp" width="1600" height="1897" loading="lazy" decoding="async" alt="The Processor section: total load split into user and system, every core, the apps that use the processor most, and the use of the graphics over time."></a>
+          </figure>
+        </div>
+        <div class="row row-tall">
+          <div class="row-text">
+            <h3>The figures in the menu bar</h3>
+            <p>The menu bar shows the figures you choose, each with its symbol: processor, memory, free space, disk activity, network speed. One click opens a popover with the processor, graphics, memory, network and startup disk, and the apps that use them most.</p>
+            <ul class="plain">
+              <li>The heaviest apps by processor, memory, graphics or network, one click apart.</li>
+              <li>One line says how many things are worth a look, and opens the overview.</li>
+              <li>With only the menu bar, the apps are measured once a minute; a pause button stops every reading without quitting the app.</li>
+            </ul>
+          </div>
+          <figure class="shot">
+            <a class="shot-dark" href="shots/popover-en-dark.webp"><img src="shots/popover-en-dark.webp" width="760" height="1420" loading="lazy" decoding="async" alt="The menu bar popover: CPU, GPU, memory, network and the startup disk, the apps that use them most, and the way into the History and the health of the Mac."></a>
+            <a class="shot-light" href="shots/popover-en-light.webp"><img src="shots/popover-en-light.webp" width="760" height="1420" loading="lazy" decoding="async" alt="The menu bar popover: CPU, GPU, memory, network and the startup disk, the apps that use them most, and the way into the History and the health of the Mac."></a>
           </figure>
         </div>
       </div>
