@@ -47,9 +47,9 @@
       "operatingSystem": "macOS",
       "applicationCategory": "UtilitiesApplication",
       "image": "https://ggtechnologies.sm/gg-releases/titanium-monitor/card-it.png",
-      "screenshot": ["https://ggtechnologies.sm/gg-releases/titanium-monitor/shots/overview-it-dark.webp", "https://ggtechnologies.sm/gg-releases/titanium-monitor/shots/processes-it-dark.webp", "https://ggtechnologies.sm/gg-releases/titanium-monitor/shots/network-it-dark.webp", "https://ggtechnologies.sm/gg-releases/titanium-monitor/shots/map-it-dark.webp", "https://ggtechnologies.sm/gg-releases/titanium-monitor/shots/cpu-it-dark.webp", "https://ggtechnologies.sm/gg-releases/titanium-monitor/shots/popover-it-dark.webp"],
-      "softwareVersion": "0.13.0",
-      "dateModified": "2026-12-23",
+      "screenshot": ["https://ggtechnologies.sm/gg-releases/titanium-monitor/shots/overview-it-dark.webp", "https://ggtechnologies.sm/gg-releases/titanium-monitor/shots/processes-it-dark.webp", "https://ggtechnologies.sm/gg-releases/titanium-monitor/shots/network-it-dark.webp", "https://ggtechnologies.sm/gg-releases/titanium-monitor/shots/map-it-dark.webp", "https://ggtechnologies.sm/gg-releases/titanium-monitor/shots/ai-it-dark.webp", "https://ggtechnologies.sm/gg-releases/titanium-monitor/shots/cpu-it-dark.webp", "https://ggtechnologies.sm/gg-releases/titanium-monitor/shots/popover-it-dark.webp"],
+      "softwareVersion": "0.14.0",
+      "dateModified": "2026-12-24",
       "isAccessibleForFree": true,
       "offers": { "@type": "Offer", "price": "0", "priceCurrency": "EUR", "description": "Gratuita, anche nelle versioni future." },
       "isPartOf": { "@id": "https://ggtechnologies.sm/gg-releases/it/#suite" },
@@ -287,6 +287,7 @@
   .row { display: grid; grid-template-columns: minmax(0, 0.75fr) minmax(0, 1.25fr); gap: 52px; align-items: center; }
   .row-tall { grid-template-columns: minmax(0, 1fr) minmax(0, 0.62fr); }
   .row-flip { grid-template-columns: minmax(0, 1.25fr) minmax(0, 0.75fr); }
+  .row-tall.row-flip { grid-template-columns: minmax(0, 0.62fr) minmax(0, 1fr); }
   .row-flip > .shot { order: -1; }
   .rows .shot:last-child { grid-column: auto; }
   .row h3, .topic h3 { font-size: 1.3rem; margin-bottom: 12px; }
@@ -361,7 +362,7 @@
     .shots { grid-template-columns: 1fr; }
     .shot-tall { max-width: 380px; }
     .shot-tall { order: -1; }
-    .row, .row-tall, .topics, .topics-two { grid-template-columns: 1fr; gap: 24px; }
+    .row, .row-tall, .row-tall.row-flip, .topics, .topics-two { grid-template-columns: 1fr; gap: 24px; }
     .rows { gap: 56px; }
     .row > .shot { order: -1; }
     .row-tall > .shot { justify-self: center; width: 100%; }
@@ -420,7 +421,7 @@
     <div class="wrap">
       <p class="eyebrow">Cosa fa</p>
       <h2>Che cosa fa Titanium Monitor</h2>
-      <p class="lead">Titanium Monitor serve a chi lavora su un Mac e vuole sapere che cosa succede sul proprio computer senza essere un tecnico: quali programmi girano e chi li ha firmati, dove si collega il Mac e, secondo una stima, in quali paesi, che cosa occupa il disco e che cosa lo rallenta. Mostra le cifre e dice in parole semplici che cosa significano. Prima di chiudere un'app o di spostare un file, chiede conferma.</p>
+      <p class="lead">Titanium Monitor serve a chi lavora su un Mac e vuole sapere che cosa succede sul proprio computer senza essere un tecnico: quali programmi girano e chi li ha firmati, dove si collega il Mac e, secondo una stima, in quali paesi, a quali società di IA mandano dati le app, che cosa occupa il disco e che cosa lo rallenta. Mostra le cifre e dice in parole semplici che cosa significano. Prima di chiudere un'app o di spostare un file, chiede conferma.</p>
       <p class="lead">È il monitor di sistema per Mac di Titanium, la suite di app desktop di G&amp;G Technologies, che a San Marino progetta strumenti per usare l'intelligenza artificiale nel rispetto delle norme europee. Come le altre app della suite lavora sul computer: ciò che misura resta sul Mac, e i casi in cui qualcosa esce sono <a href="#details">elencati più sotto</a>. Monitor osserva e spiega: non blocca nessuna connessione e non dà verdetti. Nella suite, il controllo di ciò che esce dal computer verso i servizi di intelligenza artificiale è il compito di <a href="../titanium-fences/">Titanium Fences</a>.</p>
       <figure class="shot showcase">
         <a class="shot-dark" href="../../titanium-monitor/shots/overview-it-dark.webp"><img src="../../titanium-monitor/shots/overview-it-dark.webp" width="1600" height="793" decoding="async" alt="La panoramica: le cose da controllare, ognuna in una frase, poi una scheda per sezione con il suo stato, una cifra e una riga, e l'ultimo evento del diario."></a>
@@ -434,7 +435,7 @@
     <div class="wrap">
       <p class="eyebrow">Schermate</p>
       <h2>Le sezioni dell'app</h2>
-      <p class="lead">Cinque parti dell'app, ognuna accanto alla sua schermata. Le schermate seguono la lingua e il tema di questa pagina; un clic ne apre una a grandezza intera.</p>
+      <p class="lead">Sei parti dell'app, ognuna accanto alla sua schermata. Le schermate seguono la lingua e il tema di questa pagina; un clic ne apre una a grandezza intera.</p>
       <div class="rows">
         <div class="row">
           <div class="row-text">
@@ -458,7 +459,7 @@
             <p>La sezione Rete mostra quanto il Mac scarica e invia nel tempo, e dove va il traffico: Internet, la rete locale, una VPN, il Mac stesso. Wi-Fi, Ethernet e le altre connessioni compaiono con il nome che conoscete, e sotto ci sono le app che usano di più la rete.</p>
             <ul class="plain">
               <li>Il monitoraggio di rete di sistema è facoltativo e spento finché non lo accendete; macOS vi chiede di consentirlo nelle Impostazioni di Sistema. Con il monitoraggio acceso, un'estensione di rete conta per ogni app i server con cui parla e i byte che manda e riceve, anche a finestra chiusa.</li>
-              <li>La sezione Rete elenca allora i siti che il Mac ha raggiunto e dice quali app usano servizi di IA.</li>
+              <li>La sezione Rete elenca allora i siti che il Mac ha raggiunto, quanto spesso, e i paesi dei loro server.</li>
               <li>Il contenuto delle connessioni non viene mai letto: l'app registra chi le ha aperte, dove sono andate e quanti byte hanno mosso.</li>
             </ul>
           </div>
@@ -474,18 +475,35 @@
             <p>Con il monitoraggio di rete di sistema acceso, la pagina Mappa della sezione Rete lo mostra: quanto il Mac ha mandato e ricevuto per ogni continente e per ogni paese, nell'ultima ora, nelle ultime 24 ore o in tutto lo storico.</p>
             <ul class="plain">
               <li>Scegliendo un paese si vedono le app e i siti che hanno scambiato dati con esso, e l'andamento del traffico nel tempo.</li>
-              <li>La sezione Rete dice anche quali app usano servizi di IA. L'AI Act europeo vale per chi offre sistemi di IA nell'Unione, ovunque abbia sede: l'elenco aiuta a sapere quali servizi verificare.</li>
+              <li>I totali sono per continente o per area: Spazio economico europeo, Stati Uniti, Cina continentale e altri paesi.</li>
               <li>Il paese è una stima, da una tabella di indirizzi Internet contenuta nell'app: nessun servizio esterno viene interrogato. La tabella può collocare un server altrove, e un proxy, una VPN o il Relay privato iCloud possono nascondere dove va il traffico.</li>
               <li>Il paese di un server non stabilisce da solo quale legge si applica ai dati: un'azienda con sede negli Stati Uniti e server in Irlanda può essere soggetta anche alla legge statunitense. La mappa mostra dove guardare; non dice se un trasferimento rispetta le norme.</li>
               <li>Dati dei paesi: <a href="https://db-ip.com">IP Geolocation by DB-IP</a> (CC BY 4.0). Contorno delle terre: Natural Earth.</li>
             </ul>
           </div>
           <figure class="shot">
-            <a class="shot-dark" href="../../titanium-monitor/shots/map-it-dark.webp"><img src="../../titanium-monitor/shots/map-it-dark.webp" width="1600" height="1284" loading="lazy" decoding="async" alt="La pagina Mappa: il traffico di ogni continente, una mappa con un cerchio per paese, i paesi con i byte mandati e ricevuti, e le app e i siti del paese scelto."></a>
-            <a class="shot-light" href="../../titanium-monitor/shots/map-it-light.webp"><img src="../../titanium-monitor/shots/map-it-light.webp" width="1600" height="1284" loading="lazy" decoding="async" alt="La pagina Mappa: il traffico di ogni continente, una mappa con un cerchio per paese, i paesi con i byte mandati e ricevuti, e le app e i siti del paese scelto."></a>
+            <a class="shot-dark" href="../../titanium-monitor/shots/map-it-dark.webp"><img src="../../titanium-monitor/shots/map-it-dark.webp" width="1600" height="1354" loading="lazy" decoding="async" alt="La pagina Mappa: il traffico di ogni continente, una mappa con un cerchio per paese, i paesi con i byte mandati e ricevuti, e le app e i siti del paese scelto."></a>
+            <a class="shot-light" href="../../titanium-monitor/shots/map-it-light.webp"><img src="../../titanium-monitor/shots/map-it-light.webp" width="1600" height="1354" loading="lazy" decoding="async" alt="La pagina Mappa: il traffico di ogni continente, una mappa con un cerchio per paese, i paesi con i byte mandati e ricevuti, e le app e i siti del paese scelto."></a>
           </figure>
         </div>
         <div class="row row-flip">
+          <div class="row-text">
+            <h3>A quali società di IA mandano dati le app</h3>
+            <p>Un assistente, uno strumento per programmare o una pagina aperta nel browser possono mandare dati a un servizio di IA, e il nome dell'app non sempre lo dice. Con il monitoraggio di rete di sistema acceso, la pagina IA della sezione Rete lo mostra: per ogni app, i servizi di IA a cui ha mandato dati, almeno quanti ne ha mandati e il paese della società a cui fa capo ogni servizio.</p>
+            <ul class="plain">
+              <li>Un clic su un servizio dice chi lo gestisce, quale società è a capo del suo gruppo, se è documentato che può passare le richieste ad altri fornitori, e la fonte di queste informazioni. Ciò che non è stato verificato è indicato come tale.</li>
+              <li>Copia rapporto trasforma la pagina in testo per un'email o un documento, per esempio per chi in azienda si occupa di protezione dei dati.</li>
+              <li>L'AI Act europeo vale per chi offre sistemi di IA nell'Unione, ovunque abbia sede: l'elenco aiuta a sapere quali servizi verificare.</li>
+              <li>Il paese è quello degli uffici principali della società, non dei server, e viene da un elenco contenuto nell'app. Non dice dove vengono conservati i dati né quale legge si applica.</li>
+              <li>La pagina conta i servizi che l'app riconosce dal nome dei server: altri possono mancare, e così l'IA integrata in altri servizi. Non vede che cosa è stato mandato, e non è una consulenza legale né un giudizio di conformità.</li>
+            </ul>
+          </div>
+          <figure class="shot">
+            <a class="shot-dark" href="../../titanium-monitor/shots/ai-it-dark.webp"><img src="../../titanium-monitor/shots/ai-it-dark.webp" width="1600" height="1874" loading="lazy" decoding="async" alt="La pagina IA: quanto hanno mandato le app e a quanti servizi di IA, una barra con il totale di ogni area, una mappa con un cerchio nel paese di ogni società, e ogni app con i suoi servizi."></a>
+            <a class="shot-light" href="../../titanium-monitor/shots/ai-it-light.webp"><img src="../../titanium-monitor/shots/ai-it-light.webp" width="1600" height="1874" loading="lazy" decoding="async" alt="La pagina IA: quanto hanno mandato le app e a quanti servizi di IA, una barra con il totale di ogni area, una mappa con un cerchio nel paese di ogni società, e ogni app con i suoi servizi."></a>
+          </figure>
+        </div>
+        <div class="row">
           <div class="row-text">
             <h3>Che cosa rallenta il Mac</h3>
             <p>Quando il Mac è lento, l'app dice perché in parole semplici: un'app che tiene occupato il processore, un processo bloccato, la memoria che scarseggia, il disco quasi pieno, il calore che rallenta il Mac. Ogni rilievo nomina l'app coinvolta, quando c'è, e spiega che cosa significa.</p>
@@ -499,7 +517,7 @@
             <a class="shot-light" href="../../titanium-monitor/shots/cpu-it-light.webp"><img src="../../titanium-monitor/shots/cpu-it-light.webp" width="1600" height="1897" loading="lazy" decoding="async" alt="La sezione Processore: il carico totale diviso fra utente e sistema, ogni core, le app che usano di più il processore, e l'uso della grafica nel tempo."></a>
           </figure>
         </div>
-        <div class="row row-tall">
+        <div class="row row-flip row-tall">
           <div class="row-text">
             <h3>Le cifre nella barra dei menu</h3>
             <p>La barra dei menu mostra le cifre che scegliete, ognuna con il suo simbolo: processore, memoria, spazio libero, attività del disco, velocità della rete. Con un clic si apre un riquadro con processore, grafica, memoria, rete e disco di avvio, e le app che li usano di più.</p>

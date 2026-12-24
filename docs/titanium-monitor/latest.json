@@ -2,23 +2,23 @@
   "schema": 1,
   "app": "titanium-monitor",
   "name": "Titanium Monitor",
-  "version": "0.13.0",
-  "build": "180",
-  "published": "2026-12-23T19:43:48Z",
-  "tag": "titanium-monitor-v0.13.0",
+  "version": "0.14.0",
+  "build": "184",
+  "published": "2026-12-24T08:17:07Z",
+  "tag": "titanium-monitor-v0.14.0",
   "team": "VL2V35Z2H7",
-  "notes": "- See where the data of your Mac goes: to the European Union, the United States, China or elsewhere. Network has a new page, Map, with the countries of the servers your Mac talks to. With the system network monitoring on (it is off until you turn it on), it shows how much was sent and received by continent and by country, on a map the app draws itself, for the last hour, the last 24 hours or everything kept. A click on a continent brings the map closer; a click on a country shows its apps, its sites and how the traffic went over time.\n- The country is an estimate: it is the one a table of addresses inside the app gives for the server's address. The app asks no outside service about an address, and no finding or notification comes from a country. The country of a server does not settle by itself which law applies to the data. Country data: IP Geolocation by DB-IP (https://db-ip.com), CC BY 4.0. Outline of the land: Natural Earth.\n- Countries are counted from this version on: traffic recorded before has none. The records of the network take about a third more space on disk, or more if your sites answer from many countries.\n- In Network, Sites, each site shows the countries of its servers. The card of a process shows the countries of the servers of its app over the last 24 hours.\n- Fixed: after Forget Everything (in Settings), the battery and the energy used by apps are recorded again at once. Before, those minutes were lost until the history was opened.",
-  "page": "https://github.com/G-G-Technologies-Srl/gg-releases/releases/tag/titanium-monitor-v0.13.0",
+  "notes": "- See which AI companies your apps send data to. Network has a new page, AI. With the system network monitoring on (it is off until you turn it on), it shows for each app the AI services it sent data to, how much at least, and the country of the company behind each service, with a total for the European Economic Area, the United States, mainland China and the other countries. A click on a service says who runs it, which company is at the head of its group, whether it is documented that it can pass requests on to other providers, and where this was read. Copy report gives everything as text.\n- What the AI page does not say: it counts only the services the app recognizes by the name of their servers, so others may be missing, and so may AI built into other services. The country is that of the main offices of the company, not of the servers. The page does not see what was sent, does not say where data is kept, and is neither legal advice nor a judgement of compliance. The list of companies is inside the app and changes only with a new version.\n- More AI services are recognized, among them those of Alibaba, Tencent, Baidu, Moonshot, Z.ai, MiniMax and ByteDance, and DeepL, Black Forest Labs, Nebius, Scaleway, OVHcloud, IONOS, Regolo.ai, Proton Lumo, JetBrains, ElevenLabs, Zed, Warp and Ollama.\n- In Network, Map, the totals can be by area as well as by continent: the European Economic Area, the United States, mainland China, other countries. As before, the country of a server is an estimate from its address.\n- A new version is easier to notice: a card at the top of the Overview and of the menu bar popover, with the buttons to download, install and restart, or put it off. Notifications have the buttons too. An available version stays on offer after the app restarts. You will see this from the next update on.\n- Fixed: in Italian, at the default window size, the row of pages of Storage and Security disappeared from the toolbar.\n- Fixed: an error page from the download site no longer counts as \"no new version\".",
+  "page": "https://github.com/G-G-Technologies-Srl/gg-releases/releases/tag/titanium-monitor-v0.14.0",
   "assets": [
     {
       "platform": "macos-universal",
       "kind": "zip",
       "signed": true,
       "minimum_os": "26.0",
-      "file": "TitaniumMonitor-0.13.0.zip",
-      "url": "https://github.com/G-G-Technologies-Srl/gg-releases/releases/download/titanium-monitor-v0.13.0/TitaniumMonitor-0.13.0.zip",
-      "size": 18265307,
-      "sha256": "9718cfa05f1153f9a8b4a73da18ba9e705530dfae450ba0d6d6700bdf59e1965"
+      "file": "TitaniumMonitor-0.14.0.zip",
+      "url": "https://github.com/G-G-Technologies-Srl/gg-releases/releases/download/titanium-monitor-v0.14.0/TitaniumMonitor-0.14.0.zip",
+      "size": 19020016,
+      "sha256": "bf2417e0e79fb9558be2aa926c270a74b92cf059317c7e6382362c0172c9e554"
     }
   ]
 }

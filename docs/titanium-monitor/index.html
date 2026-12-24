@@ -47,9 +47,9 @@
       "operatingSystem": "macOS",
       "applicationCategory": "UtilitiesApplication",
       "image": "https://ggtechnologies.sm/gg-releases/titanium-monitor/card-en.png",
-      "screenshot": ["https://ggtechnologies.sm/gg-releases/titanium-monitor/shots/overview-en-dark.webp", "https://ggtechnologies.sm/gg-releases/titanium-monitor/shots/processes-en-dark.webp", "https://ggtechnologies.sm/gg-releases/titanium-monitor/shots/network-en-dark.webp", "https://ggtechnologies.sm/gg-releases/titanium-monitor/shots/map-en-dark.webp", "https://ggtechnologies.sm/gg-releases/titanium-monitor/shots/cpu-en-dark.webp", "https://ggtechnologies.sm/gg-releases/titanium-monitor/shots/popover-en-dark.webp"],
-      "softwareVersion": "0.13.0",
-      "dateModified": "2026-12-23",
+      "screenshot": ["https://ggtechnologies.sm/gg-releases/titanium-monitor/shots/overview-en-dark.webp", "https://ggtechnologies.sm/gg-releases/titanium-monitor/shots/processes-en-dark.webp", "https://ggtechnologies.sm/gg-releases/titanium-monitor/shots/network-en-dark.webp", "https://ggtechnologies.sm/gg-releases/titanium-monitor/shots/map-en-dark.webp", "https://ggtechnologies.sm/gg-releases/titanium-monitor/shots/ai-en-dark.webp", "https://ggtechnologies.sm/gg-releases/titanium-monitor/shots/cpu-en-dark.webp", "https://ggtechnologies.sm/gg-releases/titanium-monitor/shots/popover-en-dark.webp"],
+      "softwareVersion": "0.14.0",
+      "dateModified": "2026-12-24",
       "isAccessibleForFree": true,
       "offers": { "@type": "Offer", "price": "0", "priceCurrency": "EUR", "description": "Free, including future versions." },
       "isPartOf": { "@id": "https://ggtechnologies.sm/gg-releases/#suite" },
@@ -287,6 +287,7 @@
   .row { display: grid; grid-template-columns: minmax(0, 0.75fr) minmax(0, 1.25fr); gap: 52px; align-items: center; }
   .row-tall { grid-template-columns: minmax(0, 1fr) minmax(0, 0.62fr); }
   .row-flip { grid-template-columns: minmax(0, 1.25fr) minmax(0, 0.75fr); }
+  .row-tall.row-flip { grid-template-columns: minmax(0, 0.62fr) minmax(0, 1fr); }
   .row-flip > .shot { order: -1; }
   .rows .shot:last-child { grid-column: auto; }
   .row h3, .topic h3 { font-size: 1.3rem; margin-bottom: 12px; }
@@ -361,7 +362,7 @@
     .shots { grid-template-columns: 1fr; }
     .shot-tall { max-width: 380px; }
     .shot-tall { order: -1; }
-    .row, .row-tall, .topics, .topics-two { grid-template-columns: 1fr; gap: 24px; }
+    .row, .row-tall, .row-tall.row-flip, .topics, .topics-two { grid-template-columns: 1fr; gap: 24px; }
     .rows { gap: 56px; }
     .row > .shot { order: -1; }
     .row-tall > .shot { justify-self: center; width: 100%; }
@@ -420,7 +421,7 @@
     <div class="wrap">
       <p class="eyebrow">What it does</p>
       <h2>What Titanium Monitor does</h2>
-      <p class="lead">Titanium Monitor is for people who work on a Mac and want to know what happens on their computer without being technicians: which programs run and who signed them, where the Mac connects and, by an estimate, in which countries, what takes up the disk and what slows it down. It shows the figures and says in plain words what they mean. Before it quits an app or moves a file, it asks.</p>
+      <p class="lead">Titanium Monitor is for people who work on a Mac and want to know what happens on their computer without being technicians: which programs run and who signed them, where the Mac connects and, by an estimate, in which countries, which AI companies its apps send data to, what takes up the disk and what slows it down. It shows the figures and says in plain words what they mean. Before it quits an app or moves a file, it asks.</p>
       <p class="lead">It is the Mac system monitor of Titanium, the suite of desktop apps by G&amp;G Technologies, which designs in San Marino tools for using artificial intelligence in line with European rules. Like the other apps of the suite it works on the computer: what it measures stays on the Mac, and the cases in which something leaves it are <a href="#details">listed below</a>. Monitor observes and explains: it blocks no connection and gives no verdict. In the suite, controlling what leaves the computer for AI services is the job of <a href="../titanium-fences/">Titanium Fences</a>.</p>
       <figure class="shot showcase">
         <a class="shot-dark" href="shots/overview-en-dark.webp"><img src="shots/overview-en-dark.webp" width="1600" height="793" decoding="async" alt="The overview: the things worth a look, each in one sentence, then one card per section with its state, a figure and a line, and the last event of the journal."></a>
@@ -434,7 +435,7 @@
     <div class="wrap">
       <p class="eyebrow">Screens</p>
       <h2>The sections of the app</h2>
-      <p class="lead">Five parts of the app, each beside its screenshot. The screenshots follow the language and the theme of this page; a click opens one at full size.</p>
+      <p class="lead">Six parts of the app, each beside its screenshot. The screenshots follow the language and the theme of this page; a click opens one at full size.</p>
       <div class="rows">
         <div class="row">
           <div class="row-text">
@@ -458,7 +459,7 @@
             <p>The Network section shows how much the Mac downloads and uploads over time, and where the traffic goes: the internet, the local network, a VPN, the Mac itself. Wi-Fi, Ethernet and the other connections appear under the names you know, and below them are the apps that use the network most.</p>
             <ul class="plain">
               <li>The system network monitoring is optional and off until you turn it on; macOS asks you to allow it in System Settings. With it on, a network extension counts for each app the servers it talks to and the bytes it sends and receives, with the window closed too.</li>
-              <li>The Network section then lists the sites the Mac reached and says which apps use AI services.</li>
+              <li>The Network section then lists the sites the Mac reached, how often, and the countries of their servers.</li>
               <li>The content of the connections is never read: the app records who opened them, where they went and how many bytes they moved.</li>
             </ul>
           </div>
@@ -474,18 +475,35 @@
             <p>With the system network monitoring on, the Map page of the Network section shows it: how much the Mac sent and received for each continent and each country, over the last hour, the last 24 hours or everything kept.</p>
             <ul class="plain">
               <li>Choose a country to see which apps and which sites exchanged data with it, and how the traffic went over time.</li>
-              <li>The Network section also says which apps use AI services. The European AI Act applies to whoever offers AI systems in the Union, wherever they are based: the list helps you know which services to check.</li>
+              <li>The totals are by continent or by area: the European Economic Area, the United States, mainland China and the other countries.</li>
               <li>The country is an estimate, from a table of internet addresses inside the app: no outside service is asked. The table can place a server elsewhere, and a proxy, a VPN or iCloud Private Relay can hide where the traffic goes.</li>
               <li>The country of a server does not settle by itself which law applies to the data: a company based in the United States with servers in Ireland may also be subject to United States law. The map shows where to look; it does not say whether a transfer complies with the rules.</li>
               <li>Country data: <a href="https://db-ip.com">IP Geolocation by DB-IP</a> (CC BY 4.0). Outline of the land: Natural Earth.</li>
             </ul>
           </div>
           <figure class="shot">
-            <a class="shot-dark" href="shots/map-en-dark.webp"><img src="shots/map-en-dark.webp" width="1600" height="1264" loading="lazy" decoding="async" alt="The Map page: the traffic of each continent, a map with a circle for each country, the countries with the bytes sent and received, and the apps and sites of the country chosen."></a>
-            <a class="shot-light" href="shots/map-en-light.webp"><img src="shots/map-en-light.webp" width="1600" height="1264" loading="lazy" decoding="async" alt="The Map page: the traffic of each continent, a map with a circle for each country, the countries with the bytes sent and received, and the apps and sites of the country chosen."></a>
+            <a class="shot-dark" href="shots/map-en-dark.webp"><img src="shots/map-en-dark.webp" width="1600" height="1334" loading="lazy" decoding="async" alt="The Map page: the traffic of each continent, a map with a circle for each country, the countries with the bytes sent and received, and the apps and sites of the country chosen."></a>
+            <a class="shot-light" href="shots/map-en-light.webp"><img src="shots/map-en-light.webp" width="1600" height="1334" loading="lazy" decoding="async" alt="The Map page: the traffic of each continent, a map with a circle for each country, the countries with the bytes sent and received, and the apps and sites of the country chosen."></a>
           </figure>
         </div>
         <div class="row row-flip">
+          <div class="row-text">
+            <h3>Which AI companies receive data from the apps</h3>
+            <p>An assistant, a coding tool or a page open in the browser can send data to an AI service, and the name of the app does not always say so. With the system network monitoring on, the AI page of the Network section shows it: for each app, the AI services it sent data to, how much at least, and the country of the company behind each service.</p>
+            <ul class="plain">
+              <li>A click on a service says who runs it, which company is at the head of its group, whether it is documented that it can pass requests on to other providers, and the source of this information. What was not verified is marked as such.</li>
+              <li>Copy report turns the page into text for an email or a document, for example for the person who handles data protection in a company.</li>
+              <li>The European AI Act applies to whoever offers AI systems in the Union, wherever they are based: the list helps you know which services to check.</li>
+              <li>The country is that of the main offices of the company, not of the servers, and comes from a list inside the app. It does not say where the data is kept or which law applies.</li>
+              <li>The page counts the services the app recognizes by the name of their servers: others may be missing, and so may AI built into other services. It does not see what was sent, and it is neither legal advice nor a judgement of compliance.</li>
+            </ul>
+          </div>
+          <figure class="shot">
+            <a class="shot-dark" href="shots/ai-en-dark.webp"><img src="shots/ai-en-dark.webp" width="1600" height="1874" loading="lazy" decoding="async" alt="The AI page: how much the apps sent to how many AI services, a bar with the total of each area, a map with a circle in the country of each company, and each app with its services."></a>
+            <a class="shot-light" href="shots/ai-en-light.webp"><img src="shots/ai-en-light.webp" width="1600" height="1874" loading="lazy" decoding="async" alt="The AI page: how much the apps sent to how many AI services, a bar with the total of each area, a map with a circle in the country of each company, and each app with its services."></a>
+          </figure>
+        </div>
+        <div class="row">
           <div class="row-text">
             <h3>What slows the Mac down</h3>
             <p>When the Mac is slow, the app says why in plain words: an app keeping the processor busy, a stuck process, memory running low, a nearly full disk, heat slowing the Mac down. Each finding names the app involved, when there is one, and explains what it means.</p>
@@ -499,7 +517,7 @@
             <a class="shot-light" href="shots/cpu-en-light.webp"><img src="shots/cpu-en-light.webp" width="1600" height="1897" loading="lazy" decoding="async" alt="The Processor section: total load split into user and system, every core, the apps that use the processor most, and the use of the graphics over time."></a>
           </figure>
         </div>
-        <div class="row row-tall">
+        <div class="row row-flip row-tall">
           <div class="row-text">
             <h3>The figures in the menu bar</h3>
             <p>The menu bar shows the figures you choose, each with its symbol: processor, memory, free space, disk activity, network speed. One click opens a popover with the processor, graphics, memory, network and startup disk, and the apps that use them most.</p>

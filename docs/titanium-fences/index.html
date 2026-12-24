@@ -282,6 +282,7 @@
   .row { display: grid; grid-template-columns: minmax(0, 0.75fr) minmax(0, 1.25fr); gap: 52px; align-items: center; }
   .row-tall { grid-template-columns: minmax(0, 1fr) minmax(0, 0.62fr); }
   .row-flip { grid-template-columns: minmax(0, 1.25fr) minmax(0, 0.75fr); }
+  .row-tall.row-flip { grid-template-columns: minmax(0, 0.62fr) minmax(0, 1fr); }
   .row-flip > .shot { order: -1; }
   .rows .shot:last-child { grid-column: auto; }
   .row h3, .topic h3 { font-size: 1.3rem; margin-bottom: 12px; }
@@ -356,7 +357,7 @@
     .shots { grid-template-columns: 1fr; }
     .shot-tall { max-width: 380px; }
     .shot-tall { order: -1; }
-    .row, .row-tall, .topics, .topics-two { grid-template-columns: 1fr; gap: 24px; }
+    .row, .row-tall, .row-tall.row-flip, .topics, .topics-two { grid-template-columns: 1fr; gap: 24px; }
     .rows { gap: 56px; }
     .row > .shot { order: -1; }
     .row-tall > .shot { justify-self: center; width: 100%; }
