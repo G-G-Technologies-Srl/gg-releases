@@ -2,23 +2,23 @@
   "schema": 1,
   "app": "titanium-monitor",
   "name": "Titanium Monitor",
-  "version": "0.14.0",
-  "build": "184",
-  "published": "2026-12-24T08:17:07Z",
-  "tag": "titanium-monitor-v0.14.0",
+  "version": "0.15.0",
+  "build": "196",
+  "published": "2026-12-24T20:35:56Z",
+  "tag": "titanium-monitor-v0.15.0",
   "team": "VL2V35Z2H7",
-  "notes": "- See which AI companies your apps send data to. Network has a new page, AI. With the system network monitoring on (it is off until you turn it on), it shows for each app the AI services it sent data to, how much at least, and the country of the company behind each service, with a total for the European Economic Area, the United States, mainland China and the other countries. A click on a service says who runs it, which company is at the head of its group, whether it is documented that it can pass requests on to other providers, and where this was read. Copy report gives everything as text.\n- What the AI page does not say: it counts only the services the app recognizes by the name of their servers, so others may be missing, and so may AI built into other services. The country is that of the main offices of the company, not of the servers. The page does not see what was sent, does not say where data is kept, and is neither legal advice nor a judgement of compliance. The list of companies is inside the app and changes only with a new version.\n- More AI services are recognized, among them those of Alibaba, Tencent, Baidu, Moonshot, Z.ai, MiniMax and ByteDance, and DeepL, Black Forest Labs, Nebius, Scaleway, OVHcloud, IONOS, Regolo.ai, Proton Lumo, JetBrains, ElevenLabs, Zed, Warp and Ollama.\n- In Network, Map, the totals can be by area as well as by continent: the European Economic Area, the United States, mainland China, other countries. As before, the country of a server is an estimate from its address.\n- A new version is easier to notice: a card at the top of the Overview and of the menu bar popover, with the buttons to download, install and restart, or put it off. Notifications have the buttons too. An available version stays on offer after the app restarts. You will see this from the next update on.\n- Fixed: in Italian, at the default window size, the row of pages of Storage and Security disappeared from the toolbar.\n- Fixed: an error page from the download site no longer counts as \"no new version\".",
-  "page": "https://github.com/G-G-Technologies-Srl/gg-releases/releases/tag/titanium-monitor-v0.14.0",
+  "notes": "- See who sends data, and where. With the system network monitoring on (it is off until you turn it on), the summary of Network and the menu bar popover show how much was sent, to servers in how many countries, how it is divided among the European Economic Area, the United States, mainland China and the other countries, and which apps sent the most. In the summary, a click on an area or on an app opens the Map there. The reports of History name the countries too. The country of a server is an estimate from its address.\n- The menu bar popover is more compact: CPU, GPU, memory and network are on one line of figures. The charts are in the sections, one click away.\n- For developers: Storage shows the build folders that developer tools leave in projects (Cargo, Swift Package Manager, npm, .NET, CMake, Gradle, Maven, Flutter and others), how much they take and how long they have been unchanged. Projects in Desktop, Documents and Downloads are not included. A new analysis is needed the first time.\n- Build folders of Cargo, Swift Package Manager and npm can go to the Trash. Review… opens the list; before anything moves, the app reads each folder again and says what goes and what stays. A folder whose project has a program at work cannot be chosen. The space comes back when you empty the Trash. The folders of the other tools are only listed.\n- The weekly notification about space can also count these build folders, with a separate switch, off by default.\n- Fixed: without Full Disk Access, Security and the analysis of Storage could stop at a macOS permission request until somebody answered. They no longer open those files, and they say what they did not read.\n- Fixed: in Storage, a file with more than one name (a hard link) is counted once. Some items will look smaller than before: that is a corrected measure, not space that was freed.\n- Fixed: moving files to an external disk could refuse to start while the Mac was compiling.\n- Fixed: an analysis of Storage that had just finished could be shown as one from an earlier launch, for viewing only.",
+  "page": "https://github.com/G-G-Technologies-Srl/gg-releases/releases/tag/titanium-monitor-v0.15.0",
   "assets": [
     {
       "platform": "macos-universal",
       "kind": "zip",
       "signed": true,
       "minimum_os": "26.0",
-      "file": "TitaniumMonitor-0.14.0.zip",
-      "url": "https://github.com/G-G-Technologies-Srl/gg-releases/releases/download/titanium-monitor-v0.14.0/TitaniumMonitor-0.14.0.zip",
-      "size": 19020016,
-      "sha256": "bf2417e0e79fb9558be2aa926c270a74b92cf059317c7e6382362c0172c9e554"
+      "file": "TitaniumMonitor-0.15.0.zip",
+      "url": "https://github.com/G-G-Technologies-Srl/gg-releases/releases/download/titanium-monitor-v0.15.0/TitaniumMonitor-0.15.0.zip",
+      "size": 20207530,
+      "sha256": "ced06ceb2c74f300809c509ca63ba4d8d0e202842e1dd6870aa1a51b058a094c"
     }
   ]
 }

@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "app": "titanium-monitor",
+  "name": "Titanium Monitor",
+  "version": "0.15.0",
+  "build": "196",
+  "published": "2026-12-24T20:35:56Z",
+  "tag": "titanium-monitor-v0.15.0",
+  "team": "VL2V35Z2H7",
+  "notes": "- See who sends data, and where. With the system network monitoring on (it is off until you turn it on), the summary of Network and the menu bar popover show how much was sent, to servers in how many countries, how it is divided among the European Economic Area, the United States, mainland China and the other countries, and which apps sent the most. In the summary, a click on an area or on an app opens the Map there. The reports of History name the countries too. The country of a server is an estimate from its address.\n- The menu bar popover is more compact: CPU, GPU, memory and network are on one line of figures. The charts are in the sections, one click away.\n- For developers: Storage shows the build folders that developer tools leave in projects (Cargo, Swift Package Manager, npm, .NET, CMake, Gradle, Maven, Flutter and others), how much they take and how long they have been unchanged. Projects in Desktop, Documents and Downloads are not included. A new analysis is needed the first time.\n- Build folders of Cargo, Swift Package Manager and npm can go to the Trash. Review… opens the list; before anything moves, the app reads each folder again and says what goes and what stays. A folder whose project has a program at work cannot be chosen. The space comes back when you empty the Trash. The folders of the other tools are only listed.\n- The weekly notification about space can also count these build folders, with a separate switch, off by default.\n- Fixed: without Full Disk Access, Security and the analysis of Storage could stop at a macOS permission request until somebody answered. They no longer open those files, and they say what they did not read.\n- Fixed: in Storage, a file with more than one name (a hard link) is counted once. Some items will look smaller than before: that is a corrected measure, not space that was freed.\n- Fixed: moving files to an external disk could refuse to start while the Mac was compiling.\n- Fixed: an analysis of Storage that had just finished could be shown as one from an earlier launch, for viewing only.",
+  "page": "https://github.com/G-G-Technologies-Srl/gg-releases/releases/tag/titanium-monitor-v0.15.0",
+  "assets": [
+    {
+      "platform": "macos-universal",
+      "kind": "zip",
+      "signed": true,
+      "minimum_os": "26.0",
+      "file": "TitaniumMonitor-0.15.0.zip",
+      "url": "https://github.com/G-G-Technologies-Srl/gg-releases/releases/download/titanium-monitor-v0.15.0/TitaniumMonitor-0.15.0.zip",
+      "size": 20207530,
+      "sha256": "ced06ceb2c74f300809c509ca63ba4d8d0e202842e1dd6870aa1a51b058a094c"
+    }
+  ]
+}

@@ -48,7 +48,7 @@
       "applicationCategory": "UtilitiesApplication",
       "image": "https://ggtechnologies.sm/gg-releases/titanium-monitor/card-en.png",
       "screenshot": ["https://ggtechnologies.sm/gg-releases/titanium-monitor/shots/overview-en-dark.webp", "https://ggtechnologies.sm/gg-releases/titanium-monitor/shots/processes-en-dark.webp", "https://ggtechnologies.sm/gg-releases/titanium-monitor/shots/network-en-dark.webp", "https://ggtechnologies.sm/gg-releases/titanium-monitor/shots/map-en-dark.webp", "https://ggtechnologies.sm/gg-releases/titanium-monitor/shots/ai-en-dark.webp", "https://ggtechnologies.sm/gg-releases/titanium-monitor/shots/cpu-en-dark.webp", "https://ggtechnologies.sm/gg-releases/titanium-monitor/shots/popover-en-dark.webp"],
-      "softwareVersion": "0.14.0",
+      "softwareVersion": "0.15.0",
       "dateModified": "2026-12-24",
       "isAccessibleForFree": true,
       "offers": { "@type": "Offer", "price": "0", "priceCurrency": "EUR", "description": "Free, including future versions." },
@@ -459,7 +459,7 @@
             <p>The Network section shows how much the Mac downloads and uploads over time, and where the traffic goes: the internet, the local network, a VPN, the Mac itself. Wi-Fi, Ethernet and the other connections appear under the names you know, and below them are the apps that use the network most.</p>
             <ul class="plain">
               <li>The system network monitoring is optional and off until you turn it on; macOS asks you to allow it in System Settings. With it on, a network extension counts for each app the servers it talks to and the bytes it sends and receives, with the window closed too.</li>
-              <li>The Network section then lists the sites the Mac reached, how often, and the countries of their servers.</li>
+              <li>The Network section then lists the sites the Mac reached and how often, and its summary shows which apps sent the most data and to servers in which countries.</li>
               <li>The content of the connections is never read: the app records who opened them, where they went and how many bytes they moved.</li>
             </ul>
           </div>
@@ -520,16 +520,17 @@
         <div class="row row-flip row-tall">
           <div class="row-text">
             <h3>The figures in the menu bar</h3>
-            <p>The menu bar shows the figures you choose, each with its symbol: processor, memory, free space, disk activity, network speed. One click opens a popover with the processor, graphics, memory, network and startup disk, and the apps that use them most.</p>
+            <p>The menu bar shows the figures you choose, each with its symbol: processor, memory, free space, disk activity, network speed. One click opens a popover with processor, graphics, memory and network on one line, the startup disk, who sends data and where, and the apps that use the Mac most.</p>
             <ul class="plain">
+              <li>With the system network monitoring on, a coloured bar shows how the data sent is divided among the European Economic Area, the United States, mainland China and the other countries, and below it are the three apps that sent the most. A click opens the map there. The country of a server is an estimate.</li>
               <li>The heaviest apps by processor, memory, graphics or network, one click apart.</li>
               <li>One line says how many things are worth a look, and opens the overview.</li>
               <li>With only the menu bar, the apps are measured once a minute; a pause button stops every reading without quitting the app.</li>
             </ul>
           </div>
           <figure class="shot">
-            <a class="shot-dark" href="shots/popover-en-dark.webp"><img src="shots/popover-en-dark.webp" width="760" height="1420" loading="lazy" decoding="async" alt="The menu bar popover: CPU, GPU, memory, network and the startup disk, the apps that use them most, and the way into the History and the health of the Mac."></a>
-            <a class="shot-light" href="shots/popover-en-light.webp"><img src="shots/popover-en-light.webp" width="760" height="1420" loading="lazy" decoding="async" alt="The menu bar popover: CPU, GPU, memory, network and the startup disk, the apps that use them most, and the way into the History and the health of the Mac."></a>
+            <a class="shot-dark" href="shots/popover-en-dark.webp"><img src="shots/popover-en-dark.webp" width="760" height="1384" loading="lazy" decoding="async" alt="The menu bar popover: CPU, GPU, memory and network on one line, the startup disk, who sends data and to which countries, the apps that use the Mac most, and the way into the History and the health of the Mac."></a>
+            <a class="shot-light" href="shots/popover-en-light.webp"><img src="shots/popover-en-light.webp" width="760" height="1384" loading="lazy" decoding="async" alt="The menu bar popover: CPU, GPU, memory and network on one line, the startup disk, who sends data and to which countries, the apps that use the Mac most, and the way into the History and the health of the Mac."></a>
           </figure>
         </div>
       </div>
@@ -555,6 +556,7 @@
           <p>The Storage section measures how much each app and its data take, the home folder (except Desktop, Documents and Downloads) and what grows. It follows free space day by day for 90 days and, when it keeps falling, estimates when it would run out.</p>
           <ul class="plain">
             <li>Caches, logs and, for developers, the files Xcode rebuilds go to the Trash from a list you choose from, with the total before you confirm. Nothing is deleted: it can still be recovered from the Trash.</li>
+            <li>For developers, the build folders that Cargo, Swift Package Manager, npm, .NET, Gradle, Flutter and other tools leave in projects are listed with their size and how long they have been unchanged. Those of Cargo, Swift Package Manager and npm can go to the Trash, unless a program is at work in the project.</li>
             <li>An app is uninstalled with its data; before you confirm, the app says what its installer put elsewhere.</li>
             <li>Large files that can live elsewhere (disk images, the local AI models of Ollama) move to an external disk with a verified copy; the original goes to the Trash only after you confirm.</li>
           </ul>
@@ -572,7 +574,7 @@
       <div class="topics topics-two">
         <div class="topic">
           <h3>Notifications, each one optional</h3>
-          <p>Every notification is off until you turn it on in Settings. They tell you when the Mac stays under strain, memory runs out or heat slows it down, naming the app responsible; when an app keeps the processor busy or its memory keeps growing; when Security finds a serious problem in code that is running; and, once a week, when caches and logs take a lot of space.</p>
+          <p>Every notification is off until you turn it on in Settings. They tell you when the Mac stays under strain, memory runs out or heat slows it down, naming the app responsible; when an app keeps the processor busy or its memory keeps growing; when Security finds a serious problem in code that is running; and, once a week, when caches and logs or, if you choose, build folders take a lot of space.</p>
         </div>
         <div class="topic">
           <h3>The app's data for an AI assistant</h3>

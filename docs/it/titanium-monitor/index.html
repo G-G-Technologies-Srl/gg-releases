@@ -48,7 +48,7 @@
       "applicationCategory": "UtilitiesApplication",
       "image": "https://ggtechnologies.sm/gg-releases/titanium-monitor/card-it.png",
       "screenshot": ["https://ggtechnologies.sm/gg-releases/titanium-monitor/shots/overview-it-dark.webp", "https://ggtechnologies.sm/gg-releases/titanium-monitor/shots/processes-it-dark.webp", "https://ggtechnologies.sm/gg-releases/titanium-monitor/shots/network-it-dark.webp", "https://ggtechnologies.sm/gg-releases/titanium-monitor/shots/map-it-dark.webp", "https://ggtechnologies.sm/gg-releases/titanium-monitor/shots/ai-it-dark.webp", "https://ggtechnologies.sm/gg-releases/titanium-monitor/shots/cpu-it-dark.webp", "https://ggtechnologies.sm/gg-releases/titanium-monitor/shots/popover-it-dark.webp"],
-      "softwareVersion": "0.14.0",
+      "softwareVersion": "0.15.0",
       "dateModified": "2026-12-24",
       "isAccessibleForFree": true,
       "offers": { "@type": "Offer", "price": "0", "priceCurrency": "EUR", "description": "Gratuita, anche nelle versioni future." },
@@ -459,7 +459,7 @@
             <p>La sezione Rete mostra quanto il Mac scarica e invia nel tempo, e dove va il traffico: Internet, la rete locale, una VPN, il Mac stesso. Wi-Fi, Ethernet e le altre connessioni compaiono con il nome che conoscete, e sotto ci sono le app che usano di più la rete.</p>
             <ul class="plain">
               <li>Il monitoraggio di rete di sistema è facoltativo e spento finché non lo accendete; macOS vi chiede di consentirlo nelle Impostazioni di Sistema. Con il monitoraggio acceso, un'estensione di rete conta per ogni app i server con cui parla e i byte che manda e riceve, anche a finestra chiusa.</li>
-              <li>La sezione Rete elenca allora i siti che il Mac ha raggiunto, quanto spesso, e i paesi dei loro server.</li>
+              <li>La sezione Rete elenca allora i siti che il Mac ha raggiunto e quanto spesso, e il suo riepilogo mostra quali app hanno mandato più dati e in quali paesi stanno i server.</li>
               <li>Il contenuto delle connessioni non viene mai letto: l'app registra chi le ha aperte, dove sono andate e quanti byte hanno mosso.</li>
             </ul>
           </div>
@@ -520,16 +520,17 @@
         <div class="row row-flip row-tall">
           <div class="row-text">
             <h3>Le cifre nella barra dei menu</h3>
-            <p>La barra dei menu mostra le cifre che scegliete, ognuna con il suo simbolo: processore, memoria, spazio libero, attività del disco, velocità della rete. Con un clic si apre un riquadro con processore, grafica, memoria, rete e disco di avvio, e le app che li usano di più.</p>
+            <p>La barra dei menu mostra le cifre che scegliete, ognuna con il suo simbolo: processore, memoria, spazio libero, attività del disco, velocità della rete. Con un clic si apre un riquadro con processore, grafica, memoria e rete su una riga, il disco di avvio, chi manda dati e dove, e le app che usano di più il Mac.</p>
             <ul class="plain">
+              <li>Con il monitoraggio di rete di sistema acceso, una barra colorata mostra come si dividono i dati mandati fra Spazio economico europeo, Stati Uniti, Cina continentale e altri paesi, e sotto ci sono le tre app che ne hanno mandati di più. Un clic apre la mappa in quel punto. Il paese di un server è una stima.</li>
               <li>Le app più pesanti per processore, memoria, grafica o rete, a un clic l'una dall'altra.</li>
               <li>Una riga dice quante cose ci sono da controllare, e apre la panoramica.</li>
               <li>Con la sola barra dei menu le app si misurano una volta al minuto; un pulsante di pausa ferma ogni lettura senza chiudere l'app.</li>
             </ul>
           </div>
           <figure class="shot">
-            <a class="shot-dark" href="../../titanium-monitor/shots/popover-it-dark.webp"><img src="../../titanium-monitor/shots/popover-it-dark.webp" width="760" height="1420" loading="lazy" decoding="async" alt="Il riquadro della barra dei menu: CPU, GPU, memoria, rete e disco di avvio, le app che li usano di più, e l'accesso allo Storico e alla salute del Mac."></a>
-            <a class="shot-light" href="../../titanium-monitor/shots/popover-it-light.webp"><img src="../../titanium-monitor/shots/popover-it-light.webp" width="760" height="1420" loading="lazy" decoding="async" alt="Il riquadro della barra dei menu: CPU, GPU, memoria, rete e disco di avvio, le app che li usano di più, e l'accesso allo Storico e alla salute del Mac."></a>
+            <a class="shot-dark" href="../../titanium-monitor/shots/popover-it-dark.webp"><img src="../../titanium-monitor/shots/popover-it-dark.webp" width="760" height="1384" loading="lazy" decoding="async" alt="Il riquadro della barra dei menu: CPU, GPU, memoria e rete su una riga, il disco di avvio, chi manda dati e in quali paesi, le app che usano di più il Mac, e l'accesso allo Storico e alla salute del Mac."></a>
+            <a class="shot-light" href="../../titanium-monitor/shots/popover-it-light.webp"><img src="../../titanium-monitor/shots/popover-it-light.webp" width="760" height="1384" loading="lazy" decoding="async" alt="Il riquadro della barra dei menu: CPU, GPU, memoria e rete su una riga, il disco di avvio, chi manda dati e in quali paesi, le app che usano di più il Mac, e l'accesso allo Storico e alla salute del Mac."></a>
           </figure>
         </div>
       </div>
@@ -555,6 +556,7 @@
           <p>La sezione Spazio misura quanto occupano ogni app e i suoi dati, la cartella dell'utente (tranne Scrivania, Documenti e Download) e ciò che cresce. Segue lo spazio libero giorno per giorno per 90 giorni e, quando continua a calare, stima quando finirebbe.</p>
           <ul class="plain">
             <li>Cache, log e, per chi sviluppa, i file che Xcode ricrea vanno nel Cestino da un elenco in cui scegliete, con il totale prima di confermare. Nulla viene cancellato: dal Cestino si può ancora recuperare.</li>
+            <li>Per chi sviluppa, le cartelle di build che Cargo, Swift Package Manager, npm, .NET, Gradle, Flutter e altri strumenti lasciano nei progetti sono elencate con quanto occupano e da quando sono invariate. Quelle di Cargo, Swift Package Manager e npm possono andare nel Cestino, se nessun programma è al lavoro nel progetto.</li>
             <li>Un'app si disinstalla con i suoi dati; prima della conferma, l'app dice che cosa il suo programma di installazione ha messo altrove.</li>
             <li>I file ingombranti che possono stare altrove (le immagini disco, i modelli di IA locali di Ollama) si spostano su un disco esterno con una copia verificata; l'originale va nel Cestino solo dopo la conferma.</li>
           </ul>
@@ -572,7 +574,7 @@
       <div class="topics topics-two">
         <div class="topic">
           <h3>Notifiche, ognuna facoltativa</h3>
-          <p>Ogni notifica è spenta finché non la accendete nelle Impostazioni. Avvisano quando il Mac resta sotto sforzo, la memoria si esaurisce o il calore lo rallenta, con il nome dell'app responsabile; quando un'app tiene occupato il processore o la sua memoria non smette di crescere; quando la sezione Sicurezza trova un problema grave nel codice in esecuzione; e, una volta alla settimana, quando cache e log occupano molto spazio.</p>
+          <p>Ogni notifica è spenta finché non la accendete nelle Impostazioni. Avvisano quando il Mac resta sotto sforzo, la memoria si esaurisce o il calore lo rallenta, con il nome dell'app responsabile; quando un'app tiene occupato il processore o la sua memoria non smette di crescere; quando la sezione Sicurezza trova un problema grave nel codice in esecuzione; e, una volta alla settimana, quando cache e log o, se lo scegliete, le cartelle di build occupano molto spazio.</p>
         </div>
         <div class="topic">
           <h3>I dati dell'app per un assistente di IA</h3>
