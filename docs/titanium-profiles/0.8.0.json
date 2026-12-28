@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "app": "titanium-profiles",
+  "name": "Titanium Profiles",
+  "version": "0.8.0",
+  "build": "0.8.0",
+  "published": "2026-12-28T08:28:29Z",
+  "tag": "titanium-profiles-v0.8.0",
+  "team": "VL2V35Z2H7",
+  "notes": "- The Pro edition, in the same app. Every copy can use its functions for 60 days from the first day it runs, with no name and no account; after that a licence file signed by G&G Technologies switches them on, checked on the computer with nothing sent. The free edition goes on as before, free also for commercial work, and what Pro saved stays on the computer.\n- Customers and job orders (Pro): job orders by customer with a budget, the sessions and time of each, what they cost at API list prices, a page for each job order, CSV and Excel export, and a card on the overview for those near their budget.\n- Limits ahead (Pro): when each profile's 5-hour window resets, the week against an even pace, warnings as notifications of the system, a plan adviser that compares the plans on the last 90 days of use, and the limits now in the tray menu.\n- Reports (Pro): the statement of a job order for the customer, the month and the week of AI, laid out as a letter of your company and printed with the system's dialog; on a schedule they are written into a folder you choose.\n- Use of AI (Pro): an area to keep in one place part of what the rules on AI ask a firm or a professional to be able to show: the account and data of each profile, a register of AI systems, the use of AI on each job order, notices to clients, training, incidents, the people who use Claude, a checklist with the source of each item, and pages to print. It helps to document how AI is used; it gives no legal advice, and using it does not make a firm compliant.\n- Presentation mode (Pro) hides amounts and names on a shared screen; the overview's cards can be ordered and hidden; the year as a calendar and My day.\n- A licence is asked for from the app: it prepares the request and opens your mail program with it. The app itself sends nothing.\n- Fixes: a click on a switch no longer empties the page; Show brings back a window that was closed, minimized or hidden; the statistics no longer keep the processor busy while Claude is in use; on macOS the app asks not to be paused when memory runs out; two ways the app could stop answering are gone.",
+  "page": "https://github.com/G-G-Technologies-Srl/gg-releases/releases/tag/titanium-profiles-v0.8.0",
+  "assets": [
+    {
+      "platform": "macos-arm64",
+      "kind": "dmg",
+      "signed": true,
+      "file": "TitaniumProfiles-0.8.0-macos-arm64.dmg",
+      "url": "https://github.com/G-G-Technologies-Srl/gg-releases/releases/download/titanium-profiles-v0.8.0/TitaniumProfiles-0.8.0-macos-arm64.dmg",
+      "size": 7987996,
+      "sha256": "5db4596465677d6425da9e3b573a2e0923de5688a48639be6b5e31ce799cba6a"
+    },
+    {
+      "platform": "windows-arm64",
+      "kind": "exe",
+      "signed": false,
+      "file": "TitaniumProfiles-0.8.0-windows-arm64.exe",
+      "url": "https://github.com/G-G-Technologies-Srl/gg-releases/releases/download/titanium-profiles-v0.8.0/TitaniumProfiles-0.8.0-windows-arm64.exe",
+      "size": 8109149,
+      "sha256": "36829bb3ac52ce645866c79056bd0e32cc22671324aeaffabae43675f0ddbc88"
+    },
+    {
+      "platform": "windows-x64",
+      "kind": "exe",
+      "signed": false,
+      "file": "TitaniumProfiles-0.8.0-windows-x64.exe",
+      "url": "https://github.com/G-G-Technologies-Srl/gg-releases/releases/download/titanium-profiles-v0.8.0/TitaniumProfiles-0.8.0-windows-x64.exe",
+      "size": 9627340,
+      "sha256": "5727b112b6557f019af78c344131d436ba7555dce16e5007205fec87a9620bc5"
+    }
+  ]
+}
