@@ -46,6 +46,7 @@
       <p>Titanium Profiles keeps several Claude Desktop accounts side by side on the same computer, for example a company account and a personal one. It is useful with a single account too: its statistics estimate, at Anthropic's API list prices, what your use of Claude Code would cost without the flat-rate subscription.</p>
       <p><sub>It is an unofficial tool, not affiliated with Anthropic. It never modifies Claude Desktop and never reads credentials. It neither filters nor monitors the data exchanged with Claude: Titanium Fences does that.</sub></p>
       <p><b>Free, including future versions.</b></p>
+      <p>The same app holds a Pro edition, for whoever works for clients with Claude: job orders, reports and records of the use of AI. Every copy tries it for 60 days; after that a licence file switches it on.</p>
       <sub><b>macOS</b> · <b>Windows</b></sub>
     </td>
   </tr>
