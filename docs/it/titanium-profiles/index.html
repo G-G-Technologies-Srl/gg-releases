@@ -51,7 +51,7 @@
       "softwareVersion": "0.8.0",
       "dateModified": "2026-12-28",
       "isAccessibleForFree": true,
-      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "EUR", "description": "Gratuita, anche nelle versioni future. L'edizione Pro: 60 giorni di prova in ogni copia, poi una licenza." },
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "EUR", "description": "L'edizione gratuita resta tale, anche nelle versioni future. L'edizione Pro: 60 giorni di prova in ogni copia, poi una licenza annuale a pagamento." },
       "isPartOf": { "@id": "https://ggtechnologies.sm/gg-releases/it/#suite" },
       "publisher": { "@type": "Organization", "@id": "https://ggtechnologies.sm/#organization", "name": "G&G Technologies", "url": "https://ggtechnologies.sm/" }
     },
@@ -265,6 +265,16 @@
   .plain { display: grid; gap: 10px; color: var(--muted); font-size: 0.98rem; }
   .plain li { padding-left: 22px; position: relative; }
   .plain li::before { content: ""; position: absolute; left: 0; top: 0.62em; width: 9px; height: 9px; border-radius: 3px; background: var(--gradient); opacity: 0.85; }
+  /* Prices (Titanium Profiles): the steps to buy, numbered, beside the bank details. */
+  .buy { margin-top: 44px; }
+  .buy h3 { font-size: 1.12rem; margin-bottom: 16px; }
+  .steps { counter-reset: step; gap: 14px; list-style: none; padding: 0; margin: 0; }
+  .steps li { counter-increment: step; padding-left: 38px; }
+  .steps li::before { content: counter(step); top: 0; width: 25px; height: 25px; border-radius: 999px; background: var(--tint); color: var(--accent-text); font-size: 0.82rem; font-weight: 700; line-height: 25px; text-align: center; opacity: 1; }
+  .bank { display: grid; gap: 12px; margin: 0; }
+  .bank dt { color: var(--faint); font-size: 0.82rem; }
+  .bank dd { margin: 2px 0 0; color: var(--text); font-size: 0.98rem; font-variant-numeric: tabular-nums; }
+  @media (max-width: 480px) { .bank dd { font-size: 0.9rem; } }
   .panel .back { display: inline-block; margin-top: 14px; color: var(--accent-text); font-weight: 600; font-size: 0.92rem; }
   .panel .back:hover { text-decoration: underline; text-underline-offset: 3px; }
   .facts li.soon { color: var(--faint); }
@@ -476,10 +486,10 @@
       <ul class="features">
         <li><strong>Clienti e commesse</strong>Le commesse per cliente, con un budget, le sessioni di Claude Code e il tempo di ciascuna, e quanto costano ai prezzi di listino delle API. I giorni e le sessioni di una commessa si salvano come cartella di lavoro Excel.</li>
         <li><strong>I limiti in arrivo</strong>Per ogni profilo, quando si azzera la sua finestra di 5 ore e come va la settimana rispetto a un ritmo costante, avvisi come notifiche del sistema, e un consulente dei piani che li confronta sugli ultimi 90 giorni di uso.</li>
-        <li><strong>Report</strong>Il rendiconto di una commessa per il cliente, il mese e la settimana di IA, disegnati come pagine e stampati con la finestra del sistema; a scadenza vengono scritti in una cartella che scegli tu.</li>
+        <li><strong>Report</strong>Il rendiconto di una commessa per il cliente, il mese e la settimana di IA, disegnati come pagine e stampati con la finestra del sistema; a scadenza vengono scritti in una cartella a vostra scelta.</li>
         <li><strong>Uso dell'IA</strong>Un'area per uno studio o un professionista che vuole tenere in un posto solo parte di ciò che le regole sull'IA gli chiedono di poter mostrare: account e dati di ogni profilo, un registro dei sistemi di IA, l'uso dell'IA su ogni commessa, le informative ai clienti, la formazione, gli incidenti e gli adempimenti con la fonte di ciascuno. Aiuta a documentare come si usa l'IA; non dà consulenza legale, e usarla non rende uno studio conforme.</li>
         <li><strong>Su uno schermo condiviso</strong>La modalità presentazione nasconde importi e nomi, le schede della panoramica si possono ordinare e nascondere, e il menu dell'area di notifica dice a che punto è ogni profilo con i suoi limiti adesso.</li>
-        <li><strong>La licenza chiesta dall'app</strong>L'app prepara la richiesta, con a chi vanno la licenza e la fattura, quali funzioni e quanti computer, e apre con essa il programma di posta: l'app da sola non invia nulla.</li>
+        <li><strong>La licenza chiesta dall'app</strong>L'app prepara la richiesta di licenza e la apre nel vostro programma di posta, pronta da inviare: parte solo quando la inviate voi.</li>
       </ul>
       <div class="shots shots-even">
         <figure class="shot">
@@ -500,6 +510,40 @@
       </div>
     </div>
   </section>
+  <section class="section" id="prices">
+    <div class="wrap">
+      <p class="eyebrow">Prezzi</p>
+      <h2>Quanto costa l'edizione Pro</h2>
+      <p class="lead">Una licenza annuale per aziende e professionisti. Dal secondo computer in poi il prezzo è la metà. Prima di scegliere potete provare tutte le funzioni per 60 giorni.</p>
+      <ul class="features">
+        <li><strong>Tutte le funzioni, 90&nbsp;€ l'anno</strong>45&nbsp;€ l'anno per ogni altro computer. Comprende commesse e clienti, previsioni e avvisi sui limiti, report, grafici e uso dell'IA.</li>
+        <li><strong>Una funzione a scelta, 50&nbsp;€ l'anno</strong>25&nbsp;€ l'anno per ogni altro computer. È adatta a chi ne usa una sola: da due in su conviene la licenza con tutte le funzioni.</li>
+        <li><strong>Più computer</strong>Con tutte le funzioni, due computer costano 135&nbsp;€ l'anno, cinque 270&nbsp;€ e dieci 495&nbsp;€. Ognuno conserva i propri dati: commesse e clienti non sono condivisi. Per più di venti prepariamo un'offerta: info@ggtechnologies.sm.</li>
+        <li><strong>Alla fine dell'anno</strong>Il rinnovo lo decidete voi. Senza rinnovo l'app continua come edizione gratuita, e tutto ciò che avete registrato resta sul vostro computer.</li>
+      </ul>
+      <div class="details buy">
+        <div>
+          <h3>Come si acquista</h3>
+          <ol class="plain steps">
+            <li>Nell'app aprite Licenza e compilate la richiesta: i dati dell'azienda, le funzioni e quanti computer. L'app vi dà un codice d'ordine.</li>
+            <li>Pagate con un bonifico il prezzo indicato qui, scrivendo il codice d'ordine nella causale.</li>
+            <li>Inviate la richiesta, che l'app apre già pronta nel vostro programma di posta. Rispondiamo con il file di licenza, da caricare su ogni computer.</li>
+          </ol>
+          <p class="app-note">Se l'azienda ha sede fuori da San Marino e dall'Unione Europea, scrivete a info@ggtechnologies.sm prima del bonifico.</p>
+        </div>
+        <div class="topic">
+          <h3>Coordinate per il bonifico</h3>
+          <dl class="bank">
+            <div><dt>Beneficiario</dt><dd>G&amp;G Technologies S.r.l.</dd></div>
+            <div><dt>IBAN</dt><dd>SM08 G032 8709 8010 0001 0314 186</dd></div>
+            <div><dt>BIC/SWIFT</dt><dd>BSDISMSDXXX</dd></div>
+            <div><dt>Banca</dt><dd>Banca Sammarinese di Investimento, filiale di Rovereta</dd></div>
+          </dl>
+          <p class="app-note">Non comunichiamo mai un nuovo IBAN via email.</p>
+        </div>
+      </div>
+    </div>
+  </section>
   <section class="section" id="details">
     <div class="wrap details">
       <div>
@@ -507,8 +551,8 @@
         <ul class="plain">
           <li>macOS, oppure Windows 10 o 11.</li>
           <li>Claude Desktop installato.</li>
-          <li>Gratuita, anche nelle versioni future.</li>
-          <li>L'edizione Pro: 60 giorni di prova in ogni copia, poi un file di licenza.</li>
+          <li>L'edizione gratuita resta tale, anche nelle versioni future.</li>
+          <li>L'edizione Pro: 60 giorni di prova in ogni copia, poi una licenza annuale a pagamento.</li>
         </ul>
       </div>
       <div>

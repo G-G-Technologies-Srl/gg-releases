@@ -51,7 +51,7 @@
       "softwareVersion": "0.8.0",
       "dateModified": "2026-12-28",
       "isAccessibleForFree": true,
-      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "EUR", "description": "Free, including future versions. The Pro edition: 60 days of trial in every copy, then a licence." },
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "EUR", "description": "The free edition stays free, including future versions. The Pro edition: 60 days of trial in every copy, then a paid yearly licence." },
       "isPartOf": { "@id": "https://ggtechnologies.sm/gg-releases/#suite" },
       "publisher": { "@type": "Organization", "@id": "https://ggtechnologies.sm/#organization", "name": "G&G Technologies", "url": "https://ggtechnologies.sm/" }
     },
@@ -265,6 +265,16 @@
   .plain { display: grid; gap: 10px; color: var(--muted); font-size: 0.98rem; }
   .plain li { padding-left: 22px; position: relative; }
   .plain li::before { content: ""; position: absolute; left: 0; top: 0.62em; width: 9px; height: 9px; border-radius: 3px; background: var(--gradient); opacity: 0.85; }
+  /* Prices (Titanium Profiles): the steps to buy, numbered, beside the bank details. */
+  .buy { margin-top: 44px; }
+  .buy h3 { font-size: 1.12rem; margin-bottom: 16px; }
+  .steps { counter-reset: step; gap: 14px; list-style: none; padding: 0; margin: 0; }
+  .steps li { counter-increment: step; padding-left: 38px; }
+  .steps li::before { content: counter(step); top: 0; width: 25px; height: 25px; border-radius: 999px; background: var(--tint); color: var(--accent-text); font-size: 0.82rem; font-weight: 700; line-height: 25px; text-align: center; opacity: 1; }
+  .bank { display: grid; gap: 12px; margin: 0; }
+  .bank dt { color: var(--faint); font-size: 0.82rem; }
+  .bank dd { margin: 2px 0 0; color: var(--text); font-size: 0.98rem; font-variant-numeric: tabular-nums; }
+  @media (max-width: 480px) { .bank dd { font-size: 0.9rem; } }
   .panel .back { display: inline-block; margin-top: 14px; color: var(--accent-text); font-weight: 600; font-size: 0.92rem; }
   .panel .back:hover { text-decoration: underline; text-underline-offset: 3px; }
   .facts li.soon { color: var(--faint); }
@@ -479,7 +489,7 @@
         <li><strong>Reports</strong>The statement of a job order for the customer, the month and the week of AI, drawn as pages and printed with the system’s dialog; on a schedule they are written into a folder you choose.</li>
         <li><strong>Use of AI</strong>An area for a firm or a professional who wants to keep in one place part of what the rules on AI ask them to be able to show: the account and data of each profile, a register of AI systems, the use of AI on each job order, the notices to clients, training, incidents, and a checklist with the source of each item. It helps to document how AI is used; it gives no legal advice, and using it does not make a firm compliant.</li>
         <li><strong>On a shared screen</strong>Presentation mode hides amounts and names, the overview’s cards can be ordered and hidden, and the tray menu says where each profile stands against its limits now.</li>
-        <li><strong>A licence asked for from the app</strong>The app prepares the request, with who the licence and the invoice are for, which functions and how many computers, and opens your mail program with it: the app itself sends nothing.</li>
+        <li><strong>A licence asked for from the app</strong>The app prepares the licence request and opens it in your mail program, ready to send: nothing leaves until you send it.</li>
       </ul>
       <div class="shots shots-even">
         <figure class="shot">
@@ -500,6 +510,40 @@
       </div>
     </div>
   </section>
+  <section class="section" id="prices">
+    <div class="wrap">
+      <p class="eyebrow">Prices</p>
+      <h2>What the Pro edition costs</h2>
+      <p class="lead">A yearly licence for firms and professionals. From the second computer on the price is half. You can try every function for 60 days before choosing.</p>
+      <ul class="features">
+        <li><strong>Every function, €90 a year</strong>€45 a year for each other computer. It includes job orders and customers, forecasts and warnings on the limits, reports, charts and use of AI.</li>
+        <li><strong>One function of your choice, €50 a year</strong>€25 a year for each other computer. It suits whoever uses just one: from two functions on, the licence with every function costs less.</li>
+        <li><strong>Several computers</strong>With every function, two computers cost €135 a year, five €270 and ten €495. Each one keeps its own data: job orders and customers are not shared. For more than twenty we prepare an offer: info@ggtechnologies.sm.</li>
+        <li><strong>At the end of the year</strong>You decide whether to renew. Without a renewal the app goes on as the free edition, and everything you recorded stays on your computer.</li>
+      </ul>
+      <div class="details buy">
+        <div>
+          <h3>How to buy</h3>
+          <ol class="plain steps">
+            <li>In the app, open Licence and fill in the request: the details of the firm, the functions and how many computers. The app gives you an order code.</li>
+            <li>Pay by bank transfer the price shown here, with the order code as the payment reference.</li>
+            <li>Send the request, which the app opens ready in your mail program. We answer with the licence file, to load on each computer.</li>
+          </ol>
+          <p class="app-note">If your firm is outside San Marino and the European Union, write to info@ggtechnologies.sm before paying.</p>
+        </div>
+        <div class="topic">
+          <h3>Bank details</h3>
+          <dl class="bank">
+            <div><dt>Payee</dt><dd>G&amp;G Technologies S.r.l.</dd></div>
+            <div><dt>IBAN</dt><dd>SM08 G032 8709 8010 0001 0314 186</dd></div>
+            <div><dt>BIC/SWIFT</dt><dd>BSDISMSDXXX</dd></div>
+            <div><dt>Bank</dt><dd>Banca Sammarinese di Investimento, filiale di Rovereta</dd></div>
+          </dl>
+          <p class="app-note">We never send a new IBAN by e-mail.</p>
+        </div>
+      </div>
+    </div>
+  </section>
   <section class="section" id="details">
     <div class="wrap details">
       <div>
@@ -507,8 +551,8 @@
         <ul class="plain">
           <li>macOS, or Windows 10 or 11.</li>
           <li>Claude Desktop installed.</li>
-          <li>Free, including future versions.</li>
-          <li>The Pro edition: 60 days of trial in every copy, then a licence file.</li>
+          <li>The free edition stays free, including future versions.</li>
+          <li>The Pro edition: 60 days of trial in every copy, then a paid yearly licence.</li>
         </ul>
       </div>
       <div>

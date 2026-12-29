@@ -45,9 +45,9 @@ Titanium Profiles keeps several Claude Desktop accounts side by side on the same
 
 It is an unofficial tool, not affiliated with Anthropic. It never modifies Claude Desktop and never reads credentials. It neither filters nor monitors the data exchanged with Claude: Titanium Fences does that.
 
-**Free, including future versions.**
+**The free edition stays free, including future versions.**
 
-The same app holds a Pro edition, for whoever works for clients with Claude: job orders, reports and records of the use of AI. Every copy tries it for 60 days; after that a licence file switches it on.
+The same app holds a Pro edition, for whoever works for clients with Claude: job orders, reports and records of the use of AI. Every copy tries it for 60 days; after that a paid yearly licence switches it on. The prices: https://ggtechnologies.sm/gg-releases/titanium-profiles/#prices
 
 - Systems: macOS, Windows
 - Page: https://ggtechnologies.sm/gg-releases/titanium-profiles/
@@ -124,9 +124,9 @@ Titanium Profiles tiene affiancati più account di Claude Desktop sullo stesso c
 
 È uno strumento non ufficiale, non affiliato ad Anthropic. Non modifica mai Claude Desktop e non legge mai le credenziali. Non filtra né monitora i dati scambiati con Claude: per questo serve Titanium Fences.
 
-**Gratuita, anche nelle versioni future.**
+**L'edizione gratuita resta tale, anche nelle versioni future.**
 
-La stessa app contiene un'edizione Pro, per chi lavora per i clienti con Claude: commesse, report e registri dell'uso dell'IA. Ogni copia la prova per 60 giorni; dopo, la sblocca un file di licenza.
+La stessa app contiene un'edizione Pro, per chi lavora per i clienti con Claude: commesse, report e registri dell'uso dell'IA. Ogni copia la prova per 60 giorni; dopo, la sblocca una licenza annuale a pagamento. I prezzi: https://ggtechnologies.sm/gg-releases/it/titanium-profiles/#prices
 
 - Sistemi: macOS, Windows
 - Pagina: https://ggtechnologies.sm/gg-releases/it/titanium-profiles/
