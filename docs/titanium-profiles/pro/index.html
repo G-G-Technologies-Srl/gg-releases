@@ -284,6 +284,9 @@
   .checks { display: grid; gap: 9px; margin-top: 12px; color: var(--muted); font-size: 0.96rem; }
   .checks li { position: relative; padding-left: 28px; }
   .checks li::before { content: ""; position: absolute; left: 5px; top: 0.28em; width: 6px; height: 11px; border: solid var(--accent-text); border-width: 0 2px 2px 0; transform: rotate(45deg); }
+  .price-compare { margin-top: 18px; font-size: 0.95rem; }
+  .price-compare a, .compare a { color: var(--accent-text); font-weight: 600; }
+  .price-compare a:hover, .compare a:hover { text-decoration: underline; text-underline-offset: 3px; }
   .price-foot { margin-top: 22px; padding-top: 16px; border-top: 1px solid var(--border); color: var(--faint); font-size: 0.88rem; }
   .price-side h3 { font-size: 1.12rem; margin-bottom: 14px; }
   .price-side p { color: var(--muted); font-size: 0.95rem; }
@@ -312,6 +315,29 @@
   .bank-note { margin-top: 18px; color: var(--accent-text); font-size: 0.92rem; font-weight: 600; }
   @media (max-width: 860px) { .price-grid, .buy-steps { grid-template-columns: 1fr; } .price-grid { gap: 36px; } .bank { grid-template-columns: 1fr; } }
   @media (max-width: 480px) { .price-card { padding: 26px 22px 22px; } .bank-card { padding: 22px 18px; } .bank .iban { padding: 12px 14px; } .bank .iban dd { font-size: 0.98rem; } .price-rows > div { grid-template-columns: 6.4em 1fr 3.6em; gap: 10px; } }
+  /* Two editions compared (Titanium Profiles): one row per function, Pro in evidence. */
+  .compare { max-width: 900px; border: 1px solid var(--border-strong); border-radius: var(--radius-lg); background: var(--panel); overflow: hidden; }
+  .compare table { width: 100%; border-collapse: collapse; table-layout: fixed; font-size: 0.96rem; }
+  .compare th, .compare td { padding: 13px 18px; border-top: 1px solid var(--border); vertical-align: middle; }
+  .compare th:first-child { width: 50%; text-align: left; font-weight: 500; color: var(--text); }
+  .compare td { text-align: center; color: var(--muted); font-size: 0.9rem; line-height: 1.4; }
+  .compare tr:not(.group) > :last-child { background: var(--tint); }
+  .compare thead th { border-top: 0; padding: 18px; font-size: 1.08rem; font-weight: 700; }
+  .compare thead th:first-child { font-size: 0.82rem; font-weight: 600; color: var(--faint); }
+  .compare thead th:last-child { color: var(--accent-text); box-shadow: inset 0 3px 0 var(--accent); }
+  .compare .group th { padding: 20px 18px 9px; font-size: 0.8rem; font-weight: 700; color: var(--accent-text); }
+  .compare tfoot th, .compare tfoot td { border-top: 1px solid var(--border-strong); padding: 18px; }
+  .compare tfoot th { font-weight: 700; }
+  .compare .yes { display: inline-block; width: 7px; height: 13px; border: solid var(--accent-text); border-width: 0 2.5px 2.5px 0; transform: translateY(-2px) rotate(45deg); }
+  .compare .no { display: inline-block; width: 12px; height: 2px; border-radius: 2px; background: var(--faint); vertical-align: middle; }
+  @media (max-width: 560px) {
+    .compare table { font-size: 0.88rem; }
+    .compare th, .compare td, .compare thead th, .compare tfoot th, .compare tfoot td { padding: 12px 10px; }
+    .compare .group th { padding: 18px 10px 8px; }
+    .compare th:first-child { width: 44%; }
+    .compare td { font-size: 0.8rem; overflow-wrap: break-word; }
+    .compare thead th { font-size: 0.95rem; }
+  }
   .panel .back { display: inline-block; margin-top: 14px; color: var(--accent-text); font-weight: 600; font-size: 0.92rem; }
   .panel .back:hover { text-decoration: underline; text-underline-offset: 3px; }
   .facts li.soon { color: var(--faint); }
@@ -459,6 +485,43 @@
       <p class="eyebrow">Titanium Profiles</p>
       <h1>The Pro edition of Titanium Profiles</h1>
       <p class="hero-sub">For whoever works for clients with Claude: job orders, limits ahead, reports and an area to document the use of AI.</p>
+    </div>
+  </section>
+  <section class="section" id="editions">
+    <div class="wrap">
+      <p class="eyebrow">Editions</p>
+      <h2>The free edition and the Pro edition compared</h2>
+      <p class="lead">Both are in the same app. The Pro edition adds functions and takes none away.</p>
+      <div class="compare">
+        <table>
+          <thead><tr><th scope="col">Function</th><th scope="col">Free</th><th scope="col">Pro</th></tr></thead>
+          <tbody>
+            <tr class="group"><th colspan="3" scope="rowgroup">Profiles and use of Claude</th></tr>
+            <tr><th scope="row">Several accounts side by side, dashboard and shortcuts</th><td><i class="yes" role="img" aria-label="Included"></i></td><td><i class="yes" role="img" aria-label="Included"></i></td></tr>
+            <tr><th scope="row">MCP servers, skills and activity of each profile</th><td><i class="yes" role="img" aria-label="Included"></i></td><td><i class="yes" role="img" aria-label="Included"></i></td></tr>
+            <tr><th scope="row">Use of Claude Code and estimated cost, with CSV and JSON export</th><td><i class="yes" role="img" aria-label="Included"></i></td><td><i class="yes" role="img" aria-label="Included"></i></td></tr>
+            <tr><th scope="row">Logs, diagnostics and command line</th><td><i class="yes" role="img" aria-label="Included"></i></td><td><i class="yes" role="img" aria-label="Included"></i></td></tr>
+            <tr><th scope="row">Use for commercial work</th><td><i class="yes" role="img" aria-label="Included"></i></td><td><i class="yes" role="img" aria-label="Included"></i></td></tr>
+            <tr><th scope="row">5-hour and weekly limits of the plan</th><td>how much was used</td><td>also forecasts, warnings and plans compared</td></tr>
+          </tbody>
+          <tbody>
+            <tr class="group"><th colspan="3" scope="rowgroup">Work for clients</th></tr>
+            <tr><th scope="row">Customers and job orders, with budget and hours</th><td><i class="no" role="img" aria-label="Not included"></i></td><td><i class="yes" role="img" aria-label="Included"></i></td></tr>
+            <tr><th scope="row">Statements and reports with your letterhead</th><td><i class="no" role="img" aria-label="Not included"></i></td><td><i class="yes" role="img" aria-label="Included"></i></td></tr>
+            <tr><th scope="row">The year as a calendar and My day</th><td><i class="no" role="img" aria-label="Not included"></i></td><td><i class="yes" role="img" aria-label="Included"></i></td></tr>
+            <tr><th scope="row">Presentation mode, for a shared screen</th><td><i class="no" role="img" aria-label="Not included"></i></td><td><i class="yes" role="img" aria-label="Included"></i></td></tr>
+            <tr><th scope="row">Overview with cards to reorder or hide</th><td><i class="no" role="img" aria-label="Not included"></i></td><td><i class="yes" role="img" aria-label="Included"></i></td></tr>
+            <tr><th scope="row">Area to document the use of AI</th><td><i class="no" role="img" aria-label="Not included"></i></td><td><i class="yes" role="img" aria-label="Included"></i></td></tr>
+          </tbody>
+          <tbody>
+            <tr class="group"><th colspan="3" scope="rowgroup">Support</th></tr>
+            <tr><th scope="row">Customer support from G&amp;G Technologies</th><td><i class="no" role="img" aria-label="Not included"></i></td><td><i class="yes" role="img" aria-label="Included"></i></td></tr>
+          </tbody>
+          <tfoot>
+            <tr><th scope="row">Price</th><td>free, including future versions</td><td>60 days of trial, then <a href="../#prices">a yearly licence</a></td></tr>
+          </tfoot>
+        </table>
+      </div>
     </div>
   </section>
   <section class="section" id="job-orders">
