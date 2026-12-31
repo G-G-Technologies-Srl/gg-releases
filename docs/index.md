@@ -48,11 +48,12 @@ It is an unofficial tool, not affiliated with Anthropic. It never modifies Claud
 
 **The free edition stays free, including future versions.**
 
-The same app holds a Pro edition, for whoever works for clients with Claude: job orders, reports and records of the use of AI. Every copy tries it for 60 days; after that a paid yearly licence switches it on. The prices: https://ggtechnologies.sm/gg-releases/titanium-profiles/#prices
+The same app holds a Pro edition, for whoever works for clients with Claude: job orders, reports and records of the use of AI. Every copy tries it for 60 days; after that a paid yearly licence, sold only to firms and professionals with a VAT number, switches it on. The prices: https://ggtechnologies.sm/gg-releases/titanium-profiles/#prices
 
 - Systems: macOS, Windows
 - Page: https://ggtechnologies.sm/gg-releases/titanium-profiles/
 - Its other pages: [features](https://ggtechnologies.sm/gg-releases/titanium-profiles/features/), [Pro edition](https://ggtechnologies.sm/gg-releases/titanium-profiles/pro/), [use of AI](https://ggtechnologies.sm/gg-releases/titanium-profiles/use-of-ai/), [requirements and privacy](https://ggtechnologies.sm/gg-releases/titanium-profiles/privacy/), [questions and answers](https://ggtechnologies.sm/gg-releases/titanium-profiles/faq/)
+- Terms, privacy and refunds: https://ggtechnologies.sm/gg-releases/legal/
 - Latest version: https://ggtechnologies.sm/gg-releases/titanium-profiles/latest.json
 
 ## What each download guarantees
@@ -129,11 +130,12 @@ Titanium Profiles tiene affiancati più account di Claude Desktop sullo stesso c
 
 **L'edizione gratuita resta tale, anche nelle versioni future.**
 
-La stessa app contiene un'edizione Pro, per chi lavora per i clienti con Claude: commesse, report e registri dell'uso dell'IA. Ogni copia la prova per 60 giorni; dopo, la sblocca una licenza annuale a pagamento. I prezzi: https://ggtechnologies.sm/gg-releases/it/titanium-profiles/#prices
+La stessa app contiene un'edizione Pro, per chi lavora per i clienti con Claude: commesse, report e registri dell'uso dell'IA. Ogni copia la prova per 60 giorni; dopo, la sblocca una licenza annuale a pagamento, venduta solo ad aziende e professionisti con partita IVA. I prezzi: https://ggtechnologies.sm/gg-releases/it/titanium-profiles/#prices
 
 - Sistemi: macOS, Windows
 - Pagina: https://ggtechnologies.sm/gg-releases/it/titanium-profiles/
 - Le altre pagine: [funzioni](https://ggtechnologies.sm/gg-releases/it/titanium-profiles/features/), [edizione Pro](https://ggtechnologies.sm/gg-releases/it/titanium-profiles/pro/), [uso dell'IA](https://ggtechnologies.sm/gg-releases/it/titanium-profiles/use-of-ai/), [requisiti e privacy](https://ggtechnologies.sm/gg-releases/it/titanium-profiles/privacy/), [domande e risposte](https://ggtechnologies.sm/gg-releases/it/titanium-profiles/faq/)
+- Termini, privacy e rimborsi: https://ggtechnologies.sm/gg-releases/it/legal/
 
 ## Che cosa garantisce ogni download
 

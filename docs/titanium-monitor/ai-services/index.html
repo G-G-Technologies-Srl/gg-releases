@@ -219,6 +219,7 @@
   .footer-inner { display: flex; flex-wrap: wrap; gap: 28px; align-items: flex-start; justify-content: space-between; }
   .footer-brand p { color: var(--faint); font-size: 0.86rem; max-width: 380px; margin-top: 12px; }
   .footer-links { display: flex; flex-wrap: wrap; gap: 10px 26px; }
+  .footer-terms { margin-top: 26px; }
   .footer-links a { color: var(--muted); font-size: 0.9rem; transition: color 0.18s; }
   .footer-links a:hover { color: var(--text); }
   .footer-legal { margin-top: 34px; padding-top: 22px; border-top: 1px solid var(--border); display: flex; flex-wrap: wrap; gap: 12px; justify-content: space-between; color: var(--faint); font-size: 0.8rem; }
@@ -250,6 +251,13 @@
   .app-nav a:hover { color: var(--text); background: rgba(127, 127, 127, 0.12); }
   .app-nav a[aria-current] { color: var(--accent-text); background: var(--tint); border-color: transparent; font-weight: 600; }
   .get .dl { display: inline-flex; font-weight: 600; }
+  .terms { margin-top: 30px; border-top: 1px solid var(--border); }
+  .term { display: grid; grid-template-columns: 220px minmax(0, 1fr); gap: 32px; padding: 22px 0; border-bottom: 1px solid var(--border); }
+  .term h3 { font-size: 1rem; }
+  .term p { color: var(--muted); font-size: 0.98rem; max-width: 42em; }
+  .term p + p { margin-top: 12px; }
+  .term a, #privacy .lead a { color: var(--accent-text); font-weight: 600; overflow-wrap: anywhere; }
+  .term a:hover, #privacy .lead a:hover { text-decoration: underline; text-underline-offset: 3px; }
   .note-box { max-width: 760px; padding: 22px 26px; border: 1px solid var(--border-strong); border-radius: var(--radius); color: var(--muted); font-size: 0.98rem; }
   .section .more { margin-top: 24px; font-size: 0.95rem; }
   .section .more a, .details .plain a, .features a { color: var(--accent-text); font-weight: 600; }
@@ -433,6 +441,7 @@
   .verify-box a:hover { text-decoration: underline; text-underline-offset: 3px; }
   @media (max-width: 860px) {
     .app-hero, .verify-box, .details, .features { grid-template-columns: 1fr; gap: 36px; }
+    .term { grid-template-columns: 1fr; gap: 10px; }
     .features { gap: 14px; }
     .shots { grid-template-columns: 1fr; }
     .shot-tall { max-width: 380px; }
@@ -560,6 +569,11 @@
         <a href="mailto:info@ggtechnologies.sm">info@ggtechnologies.sm</a>
       </div>
     </div>
+    <nav class="footer-links footer-terms" aria-label="Terms, privacy and refunds">
+      <a href="../../legal/#terms">Terms and conditions</a>
+      <a href="../../legal/#privacy">Privacy policy</a>
+      <a href="../../legal/#refunds">Refund policy</a>
+    </nav>
     <div class="footer-legal">
       © G&amp;G Technologies Srl · Via Marino Moretti 23, 47899 Serravalle (RSM) · C.O.E./VAT SM29141
       This site uses no cookies and no trackers.
