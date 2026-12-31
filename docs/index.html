@@ -532,6 +532,13 @@
     }
     return same[0] || null;
   }
+  // byChip(assets): true when a Mac has one file for Apple silicon and one for Intel, and none
+  // for both. The one for Apple silicon never opens on Intel, and Safari and Firefox do not say
+  // the processor: the pages then show the two together, each called by its chip.
+  function byChip(assets) {
+    var has = function (platform) { return assets.some(function (asset) { return asset.platform === platform; }); };
+    return has("macos-arm64") && has("macos-x64") && !has("macos-universal");
+  }
   // "macos-universal" -> "Universal"; "windows-x64-portable" -> "x64 · portable"
   function variant(platform) {
     var label = platformLabel(platform);
@@ -592,17 +599,23 @@
     both(view.pill, "Version " + latest.version, "Versione " + latest.version);
     view.body.textContent = "";
     // One file stands out: the one for this computer, or the only one there is.
+    // On a Mac with a file for each chip, and a browser that does not say the chip, both do.
     var own = best(assets, mine(), cpu);
+    var chips = byChip(assets);
+    var two = chips && !cpu && !!own && systemOf(own.platform) === "macos";
     var list = el("div", "downloads");
     assets.forEach(function (asset) {
       var link = el("a", "dl");
-      if (asset === own || (!own && assets.length === 1)) link.classList.add("primary");
+      var mac = systemOf(asset.platform) === "macos";
+      if (asset === own || (two && mac) || (!own && assets.length === 1)) link.classList.add("primary");
       link.href = asset.url;
       link.innerHTML = ARROW;
       // The button says what it does and for which system; the variant goes in the small line.
       var os = SYSTEMS[String(asset.platform).split("-")[0]] || String(asset.platform).split("-")[0];
-      link.appendChild(both(el("span", "dl-label"), "Download for " + os, "Download per " + os));
-      var meta = [variant(asset.platform), String(asset.kind || "").toUpperCase(), size(asset.size)].filter(Boolean).join(" · ");
+      // With a file for each chip of the Mac the button names it, with "Mac": a PC has Intel too.
+      var chip = chips && mac ? variant(asset.platform) : "";
+      link.appendChild(both(el("span", "dl-label"), "Download for " + (chip ? chip + " Mac" : os), "Download per " + (chip ? "Mac " + chip : os)));
+      var meta = [chip ? os : variant(asset.platform), String(asset.kind || "").toUpperCase(), size(asset.size)].filter(Boolean).join(" · ");
       var unsigned = String(asset.platform).indexOf("windows") === 0 && asset.signed === false;
       link.appendChild(both(el("span", "dl-meta"),
         unsigned ? meta + " · not code-signed" : meta,

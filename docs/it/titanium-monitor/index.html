@@ -47,7 +47,7 @@
       "operatingSystem": "macOS",
       "applicationCategory": "UtilitiesApplication",
       "image": "https://ggtechnologies.sm/gg-releases/titanium-monitor/card-it.png",
-      "screenshot": ["https://ggtechnologies.sm/gg-releases/titanium-monitor/shots/overview-it-dark.webp", "https://ggtechnologies.sm/gg-releases/titanium-monitor/shots/processes-it-dark.webp", "https://ggtechnologies.sm/gg-releases/titanium-monitor/shots/network-it-dark.webp", "https://ggtechnologies.sm/gg-releases/titanium-monitor/shots/map-it-dark.webp", "https://ggtechnologies.sm/gg-releases/titanium-monitor/shots/ai-it-dark.webp", "https://ggtechnologies.sm/gg-releases/titanium-monitor/shots/cpu-it-dark.webp", "https://ggtechnologies.sm/gg-releases/titanium-monitor/shots/popover-it-dark.webp"],
+      "screenshot": ["https://ggtechnologies.sm/gg-releases/titanium-monitor/shots/overview-it-dark.webp", "https://ggtechnologies.sm/gg-releases/titanium-monitor/shots/popover-it-dark.webp"],
       "softwareVersion": "0.15.0",
       "dateModified": "2026-12-24",
       "isAccessibleForFree": true,
@@ -248,9 +248,20 @@
     * { transition: none !important; scroll-behavior: auto !important; }
   }
   /* The page of one app */
-  .crumbs { display: flex; align-items: center; gap: 8px; font-size: 0.86rem; color: var(--faint); margin-bottom: 26px; }
+  .crumbs { display: flex; flex-wrap: wrap; align-items: center; gap: 2px 8px; font-size: 0.86rem; color: var(--faint); margin-bottom: 26px; }
   .crumbs a { color: var(--muted); }
   .crumbs a:hover { color: var(--text); text-decoration: underline; text-underline-offset: 3px; }
+  /* An app with more pages: the way among them, under the crumbs, on every one of them. */
+  .app-nav { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 34px; }
+  .app-nav a { font-size: 0.88rem; font-weight: 500; color: var(--muted); padding: 7px 14px; border-radius: 999px; border: 1px solid var(--border-strong); transition: color 0.18s, background 0.18s; }
+  .app-nav a:hover { color: var(--text); background: rgba(127, 127, 127, 0.12); }
+  .app-nav a[aria-current] { color: var(--accent-text); background: var(--tint); border-color: transparent; font-weight: 600; }
+  .get .dl { display: inline-flex; font-weight: 600; }
+  .note-box { max-width: 760px; padding: 22px 26px; border: 1px solid var(--border-strong); border-radius: var(--radius); color: var(--muted); font-size: 0.98rem; }
+  .section .more { margin-top: 24px; font-size: 0.95rem; }
+  .section .more a, .details .plain a, .features a { color: var(--accent-text); font-weight: 600; }
+  .section .more a:hover, .details .plain a:hover, .features a:hover { text-decoration: underline; text-underline-offset: 3px; }
+  .topics-text .topic > p:last-child { margin-bottom: 0; }
   .app-hero { display: grid; grid-template-columns: 1.1fr 0.9fr; gap: 48px; align-items: start; }
   .title-row { display: flex; align-items: center; flex-wrap: wrap; gap: 8px 16px; margin-bottom: 18px; }
   .title-row h1 { margin: 0; }
@@ -265,17 +276,49 @@
   .plain { display: grid; gap: 10px; color: var(--muted); font-size: 0.98rem; }
   .plain li { padding-left: 22px; position: relative; }
   .plain li::before { content: ""; position: absolute; left: 0; top: 0.62em; width: 9px; height: 9px; border-radius: 3px; background: var(--gradient); opacity: 0.85; }
-  /* Prices (Titanium Profiles): the steps to buy, numbered, beside the bank details. */
-  .features .whole { grid-column: 1 / -1; }
-  .buy { margin-top: 44px; }
-  .buy h3 { font-size: 1.12rem; margin-bottom: 16px; }
-  .steps { counter-reset: step; gap: 14px; list-style: none; padding: 0; margin: 0; }
-  .steps li { counter-increment: step; padding-left: 38px; }
-  .steps li::before { content: counter(step); top: 0; width: 25px; height: 25px; border-radius: 999px; background: var(--tint); color: var(--accent-text); font-size: 0.82rem; font-weight: 700; line-height: 25px; text-align: center; opacity: 1; }
-  .bank { display: grid; gap: 12px; margin: 0; }
+  /* Prices (Titanium Profiles): the price beside what more computers cost, the three steps
+     to buy, the bank details. */
+  .price-grid { display: grid; grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr); gap: 48px; align-items: center; margin-top: 8px; }
+  .price-card { background: linear-gradient(170deg, var(--panel-2), var(--panel) 60%); border: 1px solid var(--border-strong); border-radius: var(--radius-lg); padding: 32px 32px 28px; position: relative; overflow: hidden; box-shadow: var(--shadow); }
+  .price-card::before { content: ""; position: absolute; top: 0; left: 0; right: 0; height: 3px; background: var(--gradient); }
+  .price-head { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+  .price-head h3 { font-size: 1.4rem; margin: 0; }
+  .price-now { margin-top: 18px; color: var(--muted); }
+  .price-now strong { display: block; color: var(--text); font-size: clamp(3.2rem, 7vw, 4.4rem); font-weight: 700; line-height: 1.05; letter-spacing: -0.04em; font-variant-numeric: tabular-nums; }
+  .price-next { display: inline-block; margin-top: 14px; padding: 8px 14px; border-radius: 12px; background: var(--tint); color: var(--muted); font-size: 0.95rem; }
+  .price-next b { color: var(--accent-text); }
+  .price-all { margin-top: 24px; color: var(--text); font-weight: 600; font-size: 0.96rem; }
+  .checks { display: grid; gap: 9px; margin-top: 12px; color: var(--muted); font-size: 0.96rem; }
+  .checks li { position: relative; padding-left: 28px; }
+  .checks li::before { content: ""; position: absolute; left: 5px; top: 0.28em; width: 6px; height: 11px; border: solid var(--accent-text); border-width: 0 2px 2px 0; transform: rotate(45deg); }
+  .price-foot { margin-top: 22px; padding-top: 16px; border-top: 1px solid var(--border); color: var(--faint); font-size: 0.88rem; }
+  .price-side h3 { font-size: 1.12rem; margin-bottom: 14px; }
+  .price-side p { color: var(--muted); font-size: 0.95rem; }
+  .price-side p + p { margin-top: 8px; }
+  .price-side p + h3 { margin: 28px 0 8px; }
+  .price-rows { display: grid; margin: 0 0 18px; }
+  .price-rows > div { display: grid; grid-template-columns: 7.2em 1fr 4.2em; align-items: center; gap: 14px; padding: 13px 0; border-bottom: 1px solid var(--border); }
+  .price-rows dt { color: var(--muted); font-size: 0.95rem; }
+  .price-rows dd { margin: 0; }
+  .price-rows .bar { height: 8px; border-radius: 999px; background: rgba(127, 127, 127, 0.14); overflow: hidden; }
+  .price-rows .bar i { display: block; height: 100%; border-radius: 999px; background: var(--gradient); }
+  .price-rows .sum { color: var(--text); font-size: 1.15rem; font-weight: 700; text-align: right; font-variant-numeric: tabular-nums; }
+  .buy-title { font-size: 1.3rem; margin: 56px 0 18px; }
+  .buy-steps { counter-reset: step; list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+  .buy-steps li { counter-increment: step; padding: 24px; border: 1px solid var(--border); border-radius: var(--radius); background: var(--panel); }
+  .buy-steps li::before { content: counter(step); display: block; width: 34px; height: 34px; border-radius: 999px; background: var(--gradient); color: var(--btn-text); font-weight: 700; line-height: 34px; text-align: center; margin-bottom: 14px; }
+  .buy-steps h4 { font-size: 1.02rem; margin-bottom: 6px; }
+  .buy-steps p { color: var(--muted); font-size: 0.94rem; }
+  .bank-card { margin-top: 18px; padding: 26px 28px; border: 1px solid var(--border-strong); border-radius: var(--radius); background: var(--panel); }
+  .bank-card h3 { font-size: 1.12rem; margin-bottom: 16px; }
+  .bank { display: grid; grid-template-columns: repeat(3, auto); justify-content: space-between; gap: 18px 32px; margin: 0; }
+  .bank .iban { grid-column: 1 / -1; padding: 14px 18px; border-radius: 12px; background: var(--tint); }
   .bank dt { color: var(--faint); font-size: 0.82rem; }
   .bank dd { margin: 2px 0 0; color: var(--text); font-size: 0.98rem; font-variant-numeric: tabular-nums; }
-  @media (max-width: 480px) { .bank dd { font-size: 0.9rem; } }
+  .bank .iban dd { font-family: var(--mono); font-size: 1.2rem; font-weight: 600; }
+  .bank-note { margin-top: 18px; color: var(--accent-text); font-size: 0.92rem; font-weight: 600; }
+  @media (max-width: 860px) { .price-grid, .buy-steps { grid-template-columns: 1fr; } .price-grid { gap: 36px; } .bank { grid-template-columns: 1fr; } }
+  @media (max-width: 480px) { .price-card { padding: 26px 22px 22px; } .bank-card { padding: 22px 18px; } .bank .iban { padding: 12px 14px; } .bank .iban dd { font-size: 0.98rem; } .price-rows > div { grid-template-columns: 6.4em 1fr 3.6em; gap: 10px; } }
   .panel .back { display: inline-block; margin-top: 14px; color: var(--accent-text); font-weight: 600; font-size: 0.92rem; }
   .panel .back:hover { text-decoration: underline; text-underline-offset: 3px; }
   .facts li.soon { color: var(--faint); }
@@ -329,6 +372,7 @@
   .panel .dl { display: grid; grid-template-columns: auto 1fr; align-items: center; gap: 1px 14px; padding: 10px 22px; line-height: 1.35; }
   .panel .dl svg { grid-row: span 2; }
   .panel .dl-label { white-space: nowrap; }
+  @media (max-width: 480px) { .panel .dl-label { white-space: normal; } }
   .panel .dl-meta { margin-left: 0; width: auto; white-space: normal; }
   .starting { display: none; margin-top: 22px; padding: 14px 18px; border-radius: var(--radius); background: var(--tint); color: var(--muted); font-size: 0.94rem; }
   .starting.show { display: block; }
@@ -364,6 +408,7 @@
   .file .links a:hover { text-decoration: underline; text-underline-offset: 3px; }
   .file code { flex-basis: 100%; font-family: var(--mono); font-size: 0.74rem; color: var(--muted); overflow-wrap: anywhere; user-select: all; }
   .verify-box { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; align-items: start; }
+  .verify-box > div { min-width: 0; }
   .verify-box p { color: var(--muted); font-size: 0.98rem; max-width: 34em; }
   .verify-box a { color: var(--accent-text); font-weight: 600; }
   .verify-box a:hover { text-decoration: underline; text-underline-offset: 3px; }
@@ -409,6 +454,16 @@
     <div class="hero-bg" aria-hidden="true"></div>
     <div class="wrap">
       <p class="crumbs"><a href="../">Download di Titanium</a> <span aria-hidden="true">/</span> Titanium Monitor</p>
+      <nav class="app-nav" aria-label="Pagine di Titanium Monitor">
+        <a href="./" aria-current="page">Panoramica</a>
+        <a href="security/">App e sicurezza</a>
+        <a href="network/">Rete e paesi</a>
+        <a href="ai-services/">Servizi di IA</a>
+        <a href="performance/">Prestazioni e storico</a>
+        <a href="storage/">Spazio su disco</a>
+        <a href="privacy/">Requisiti e privacy</a>
+        <a href="faq/">Domande e risposte</a>
+      </nav>
       <div class="app-hero">
         <div>
           <p class="eyebrow">Suite Titanium</p>
@@ -433,7 +488,7 @@
       <p class="eyebrow">Cosa fa</p>
       <h2>Che cosa fa Titanium Monitor</h2>
       <p class="lead">Titanium Monitor serve a chi lavora su un Mac e vuole sapere che cosa succede sul proprio computer senza essere un tecnico: quali programmi girano e chi li ha firmati, dove si collega il Mac e, secondo una stima, in quali paesi, a quali società di IA mandano dati le app, che cosa occupa il disco e che cosa lo rallenta. Mostra le cifre e dice in parole semplici che cosa significano. Prima di chiudere un'app o di spostare un file, chiede conferma.</p>
-      <p class="lead">È il monitor di sistema per Mac di Titanium, la suite di app desktop di G&amp;G Technologies, che a San Marino progetta strumenti per usare l'intelligenza artificiale nel rispetto delle norme europee. Come le altre app della suite lavora sul computer: ciò che misura resta sul Mac, e i casi in cui qualcosa esce sono <a href="#details">elencati più sotto</a>. Monitor osserva e spiega: non blocca nessuna connessione e non dà verdetti. Nella suite, il controllo di ciò che esce dal computer verso i servizi di intelligenza artificiale è il compito di <a href="../titanium-fences/">Titanium Fences</a>.</p>
+      <p class="lead">È il monitor di sistema per Mac di Titanium, la suite di app desktop di G&amp;G Technologies, che a San Marino progetta strumenti per usare l'intelligenza artificiale nel rispetto delle norme europee. Come le altre app della suite lavora sul computer: ciò che misura resta sul Mac, e i casi in cui qualcosa esce sono <a href="privacy/">elencati nella loro pagina</a>. Monitor osserva e spiega: non blocca nessuna connessione e non dà verdetti. Nella suite, il controllo di ciò che esce dal computer verso i servizi di intelligenza artificiale è il compito di <a href="../titanium-fences/">Titanium Fences</a>.</p>
       <figure class="shot showcase">
         <a class="shot-dark" href="../../titanium-monitor/shots/overview-it-dark.webp" data-zoom="La panoramica: le cose da controllare e una scheda per ogni sezione dell'app."><img src="../../titanium-monitor/shots/overview-it-dark.webp" width="1600" height="793" decoding="async" alt="La panoramica: le cose da controllare, ognuna in una frase, poi una scheda per sezione con il suo stato, una cifra e una riga, e l'ultimo evento del diario."></a>
         <a class="shot-light" href="../../titanium-monitor/shots/overview-it-light.webp" data-zoom="La panoramica: le cose da controllare e una scheda per ogni sezione dell'app."><img src="../../titanium-monitor/shots/overview-it-light.webp" width="1600" height="793" loading="lazy" decoding="async" alt="La panoramica: le cose da controllare, ognuna in una frase, poi una scheda per sezione con il suo stato, una cifra e una riga, e l'ultimo evento del diario."></a>
@@ -444,91 +499,10 @@
   </section>
   <section class="section" id="screens">
     <div class="wrap">
-      <p class="eyebrow">Schermate</p>
-      <h2>Le sezioni dell'app</h2>
-      <p class="lead">Sei parti dell'app, ognuna accanto alla sua schermata. Le schermate seguono la lingua e il tema di questa pagina; un clic ne apre una a grandezza intera.</p>
+      <p class="eyebrow">Barra dei menu</p>
+      <h2>Dalla barra dei menu</h2>
       <div class="rows">
-        <div class="row">
-          <div class="row-text">
-            <h3>Che cosa gira sul Mac, e chi lo ha firmato</h3>
-            <p>Nella sezione App ogni app occupa una riga, con dentro tutti i suoi processi di servizio: un browser è una riga sola. Per ciascuna la tabella dice chi l'ha firmata (Apple, uno sviluppatore identificato, il Mac App Store) oppure perché nessuna firma verificata la garantisce, e quanto usa di processore, memoria, grafica, rete ed energia.</p>
-            <ul class="plain">
-              <li>Selezionando una riga, la scheda accanto dice che cos'è quel processo, a quale app appartiene e se Apple lo ha esaminato, con i file aperti e le connessioni.</li>
-              <li>Spiega chiede ad Apple Intelligence, sul Mac, di descrivere il processo in poche frasi; Cerca e VirusTotal aiutano a saperne di più.</li>
-              <li>Da qui un'app si chiude, anche in modo forzato, si sospende e si riprende.</li>
-              <li>La scheda mostra anche gli ultimi 30 giorni di quell'app: quanto spesso è stata tra le più attive, l'energia consumata e quanto ha scritto sul disco.</li>
-            </ul>
-          </div>
-          <figure class="shot">
-            <a class="shot-dark" href="../../titanium-monitor/shots/processes-it-dark.webp" data-zoom="Che cosa gira sul Mac, e chi lo ha firmato"><img src="../../titanium-monitor/shots/processes-it-dark.webp" width="1600" height="954" loading="lazy" decoding="async" alt="I processi raggruppati per app, con chi ha firmato ognuno, e la scheda di un processo: chi lo garantisce, la spiegazione e i grafici."></a>
-            <a class="shot-light" href="../../titanium-monitor/shots/processes-it-light.webp" data-zoom="Che cosa gira sul Mac, e chi lo ha firmato"><img src="../../titanium-monitor/shots/processes-it-light.webp" width="1600" height="954" loading="lazy" decoding="async" alt="I processi raggruppati per app, con chi ha firmato ognuno, e la scheda di un processo: chi lo garantisce, la spiegazione e i grafici."></a>
-          </figure>
-        </div>
-        <div class="row row-flip">
-          <div class="row-text">
-            <h3>Dove si collega il Mac</h3>
-            <p>La sezione Rete mostra quanto il Mac scarica e invia nel tempo, e dove va il traffico: Internet, la rete locale, una VPN, il Mac stesso. Wi-Fi, Ethernet e le altre connessioni compaiono con il nome che conoscete, e sotto ci sono le app che usano di più la rete.</p>
-            <ul class="plain">
-              <li>Il monitoraggio di rete di sistema è facoltativo e spento finché non lo accendete; macOS vi chiede di consentirlo nelle Impostazioni di Sistema. Con il monitoraggio acceso, un'estensione di rete conta per ogni app i server con cui parla e i byte che manda e riceve, anche a finestra chiusa.</li>
-              <li>La sezione Rete elenca allora i siti che il Mac ha raggiunto e quanto spesso, e il suo riepilogo mostra quali app hanno mandato più dati e in quali paesi stanno i server.</li>
-              <li>Il contenuto delle connessioni non viene mai letto: l'app registra chi le ha aperte, dove sono andate e quanti byte hanno mosso.</li>
-            </ul>
-          </div>
-          <figure class="shot">
-            <a class="shot-dark" href="../../titanium-monitor/shots/network-it-dark.webp" data-zoom="Dove si collega il Mac"><img src="../../titanium-monitor/shots/network-it-dark.webp" width="1600" height="1453" loading="lazy" decoding="async" alt="La sezione Rete: la velocità nel tempo, dove va il traffico, le interfacce e le app che usano di più la rete."></a>
-            <a class="shot-light" href="../../titanium-monitor/shots/network-it-light.webp" data-zoom="Dove si collega il Mac"><img src="../../titanium-monitor/shots/network-it-light.webp" width="1600" height="1453" loading="lazy" decoding="async" alt="La sezione Rete: la velocità nel tempo, dove va il traffico, le interfacce e le app che usano di più la rete."></a>
-          </figure>
-        </div>
-        <div class="row">
-          <div class="row-text">
-            <h3>Dove vanno i dati del Mac: i paesi dei server</h3>
-            <p>Unione Europea, Stati Uniti, Cina: il paese in cui arrivano i dati personali conta, perché il GDPR pone condizioni al loro trasferimento fuori dallo Spazio economico europeo. Spesso però chi usa un computer non sa con quali paesi parlano le sue app.</p>
-            <p>Con il monitoraggio di rete di sistema acceso, la pagina Mappa della sezione Rete lo mostra: quanto il Mac ha mandato e ricevuto per ogni continente e per ogni paese, nell'ultima ora, nelle ultime 24 ore o in tutto lo storico.</p>
-            <ul class="plain">
-              <li>Scegliendo un paese si vedono le app e i siti che hanno scambiato dati con esso, e l'andamento del traffico nel tempo.</li>
-              <li>I totali sono per continente o per area: Spazio economico europeo, Stati Uniti, Cina continentale e altri paesi.</li>
-              <li>Il paese è una stima, da una tabella di indirizzi Internet contenuta nell'app: nessun servizio esterno viene interrogato. La tabella può collocare un server altrove, e un proxy, una VPN o il Relay privato iCloud possono nascondere dove va il traffico.</li>
-              <li>Il paese di un server non stabilisce da solo quale legge si applica ai dati: un'azienda con sede negli Stati Uniti e server in Irlanda può essere soggetta anche alla legge statunitense. La mappa mostra dove guardare; non dice se un trasferimento rispetta le norme.</li>
-              <li>Dati dei paesi: <a href="https://db-ip.com">IP Geolocation by DB-IP</a> (CC BY 4.0). Contorno delle terre: Natural Earth.</li>
-            </ul>
-          </div>
-          <figure class="shot">
-            <a class="shot-dark" href="../../titanium-monitor/shots/map-it-dark.webp" data-zoom="Dove vanno i dati del Mac: i paesi dei server"><img src="../../titanium-monitor/shots/map-it-dark.webp" width="1600" height="1354" loading="lazy" decoding="async" alt="La pagina Mappa: il traffico di ogni continente, una mappa con un cerchio per paese, i paesi con i byte mandati e ricevuti, e le app e i siti del paese scelto."></a>
-            <a class="shot-light" href="../../titanium-monitor/shots/map-it-light.webp" data-zoom="Dove vanno i dati del Mac: i paesi dei server"><img src="../../titanium-monitor/shots/map-it-light.webp" width="1600" height="1354" loading="lazy" decoding="async" alt="La pagina Mappa: il traffico di ogni continente, una mappa con un cerchio per paese, i paesi con i byte mandati e ricevuti, e le app e i siti del paese scelto."></a>
-          </figure>
-        </div>
-        <div class="row row-flip">
-          <div class="row-text">
-            <h3>A quali società di IA mandano dati le app</h3>
-            <p>Un assistente, uno strumento per programmare o una pagina aperta nel browser possono mandare dati a un servizio di IA, e il nome dell'app non sempre lo dice. Con il monitoraggio di rete di sistema acceso, la pagina IA della sezione Rete lo mostra: per ogni app, i servizi di IA a cui ha mandato dati, almeno quanti ne ha mandati e il paese della società a cui fa capo ogni servizio.</p>
-            <ul class="plain">
-              <li>Un clic su un servizio dice chi lo gestisce, quale società è a capo del suo gruppo, se è documentato che può passare le richieste ad altri fornitori, e la fonte di queste informazioni. Ciò che non è stato verificato è indicato come tale.</li>
-              <li>Copia rapporto trasforma la pagina in testo per un'email o un documento, per esempio per chi in azienda si occupa di protezione dei dati.</li>
-              <li>L'AI Act europeo vale per chi offre sistemi di IA nell'Unione, ovunque abbia sede: l'elenco aiuta a sapere quali servizi verificare.</li>
-              <li>Il paese è quello degli uffici principali della società, non dei server, e viene da un elenco contenuto nell'app. Non dice dove vengono conservati i dati né quale legge si applica.</li>
-              <li>La pagina conta i servizi che l'app riconosce dal nome dei server: altri possono mancare, e così l'IA integrata in altri servizi. Non vede che cosa è stato mandato, e non è una consulenza legale né un giudizio di conformità.</li>
-            </ul>
-          </div>
-          <figure class="shot">
-            <a class="shot-dark" href="../../titanium-monitor/shots/ai-it-dark.webp" data-zoom="A quali società di IA mandano dati le app"><img src="../../titanium-monitor/shots/ai-it-dark.webp" width="1600" height="1874" loading="lazy" decoding="async" alt="La pagina IA: quanto hanno mandato le app e a quanti servizi di IA, una barra con il totale di ogni area, una mappa con un cerchio nel paese di ogni società, e ogni app con i suoi servizi."></a>
-            <a class="shot-light" href="../../titanium-monitor/shots/ai-it-light.webp" data-zoom="A quali società di IA mandano dati le app"><img src="../../titanium-monitor/shots/ai-it-light.webp" width="1600" height="1874" loading="lazy" decoding="async" alt="La pagina IA: quanto hanno mandato le app e a quanti servizi di IA, una barra con il totale di ogni area, una mappa con un cerchio nel paese di ogni società, e ogni app con i suoi servizi."></a>
-          </figure>
-        </div>
-        <div class="row">
-          <div class="row-text">
-            <h3>Che cosa rallenta il Mac</h3>
-            <p>Quando il Mac è lento, l'app dice perché in parole semplici: un'app che tiene occupato il processore, un processo bloccato, la memoria che scarseggia, il disco quasi pieno, il calore che rallenta il Mac. Ogni rilievo nomina l'app coinvolta, quando c'è, e spiega che cosa significa.</p>
-            <ul class="plain">
-              <li>La sezione Processore mostra il carico totale e quello di ogni core, poi quanto lavora la grafica e quali app la usano di più.</li>
-              <li>La sezione Memoria usa la stessa ripartizione di macOS, e dice quanta memoria è stata spostata sul disco (lo swap) e quanto il Mac è vicino a esaurirla.</li>
-            </ul>
-          </div>
-          <figure class="shot">
-            <a class="shot-dark" href="../../titanium-monitor/shots/cpu-it-dark.webp" data-zoom="Che cosa rallenta il Mac"><img src="../../titanium-monitor/shots/cpu-it-dark.webp" width="1600" height="1897" loading="lazy" decoding="async" alt="La sezione Processore: il carico totale diviso fra utente e sistema, ogni core, le app che usano di più il processore, e l'uso della grafica nel tempo."></a>
-            <a class="shot-light" href="../../titanium-monitor/shots/cpu-it-light.webp" data-zoom="Che cosa rallenta il Mac"><img src="../../titanium-monitor/shots/cpu-it-light.webp" width="1600" height="1897" loading="lazy" decoding="async" alt="La sezione Processore: il carico totale diviso fra utente e sistema, ogni core, le app che usano di più il processore, e l'uso della grafica nel tempo."></a>
-          </figure>
-        </div>
-        <div class="row row-flip row-tall">
+        <div class="row row-tall">
           <div class="row-text">
             <h3>Le cifre nella barra dei menu</h3>
             <p>La barra dei menu mostra le cifre che scegliete, ognuna con il suo simbolo: processore, memoria, spazio libero, attività del disco, velocità della rete. Con un clic si apre un riquadro con processore, grafica, memoria e rete su una riga, il disco di avvio, chi manda dati e dove, e le app che usano di più il Mac.</p>
@@ -549,49 +523,41 @@
   </section>
   <section class="section" id="more">
     <div class="wrap">
-      <p class="eyebrow">Altre sezioni</p>
-      <h2>Sicurezza, spazio su disco e storico</h2>
-      <div class="topics">
+      <p class="eyebrow">Per conoscere l'app</p>
+      <h2>Le pagine di Titanium Monitor</h2>
+      <div class="topics topics-text">
         <div class="topic">
-          <h3>Chi può entrare nel Mac, e quale codice gira</h3>
-          <p>La sezione Sicurezza risponde a quattro domande: chi può entrare e chi è entrato, quale codice non dovrebbe esserci, come sono impostate le difese, come si comportano le app in rete. Dice anche che cosa non può vedere. Non dà verdetti: «niente da controllare» non prova che il Mac sia al sicuro.</p>
-          <ul class="plain">
-            <li>Programmi con la firma rotta, e programmi senza firma verificata che si avviano da cartelle temporanee o comunicano in rete.</li>
-            <li>Nuovi programmi che si avviano automaticamente.</li>
-            <li>I servizi di condivisione di macOS attivi e le connessioni accettate da Internet.</li>
-            <li>Ogni rilievo spiega che cosa significa e come può capitare.</li>
-          </ul>
+          <h3>App e sicurezza</h3>
+          <p>Quali programmi girano e chi li ha firmati, che cosa si avvia da solo e chi può entrare nel Mac.</p>
+          <p><a href="security/">App e sicurezza <span aria-hidden="true">→</span></a></p>
         </div>
         <div class="topic">
-          <h3>Che cosa occupa il disco, e come liberarlo</h3>
-          <p>La sezione Spazio misura quanto occupano ogni app e i suoi dati, la cartella dell'utente (tranne Scrivania, Documenti e Download) e ciò che cresce. Segue lo spazio libero giorno per giorno per 90 giorni e, quando continua a calare, stima quando finirebbe.</p>
-          <ul class="plain">
-            <li>Cache, log e, per chi sviluppa, i file che Xcode ricrea vanno nel Cestino da un elenco in cui scegliete, con il totale prima di confermare. Nulla viene cancellato: dal Cestino si può ancora recuperare.</li>
-            <li>Per chi sviluppa, le cartelle di build che Cargo, Swift Package Manager, npm, .NET, Gradle, Flutter e altri strumenti lasciano nei progetti sono elencate con quanto occupano e da quando sono invariate. Quelle di Cargo, Swift Package Manager e npm possono andare nel Cestino, se nessun programma è al lavoro nel progetto.</li>
-            <li>Un'app si disinstalla con i suoi dati; prima della conferma, l'app dice che cosa il suo programma di installazione ha messo altrove.</li>
-            <li>I file ingombranti che possono stare altrove (le immagini disco, i modelli di IA locali di Ollama) si spostano su un disco esterno con una copia verificata; l'originale va nel Cestino solo dopo la conferma.</li>
-          </ul>
+          <h3>Rete e paesi</h3>
+          <p>Dove si collega il Mac, quanto invia ogni app e, secondo una stima, in quali paesi stanno i server.</p>
+          <p><a href="network/">Rete e paesi <span aria-hidden="true">→</span></a></p>
         </div>
         <div class="topic">
-          <h3>Che cosa è successo, e quando</h3>
-          <p>La sezione Storico si apre sul resoconto di oggi e tiene il diario di ciò che è successo. Registra minuto per minuto che cosa ha pesato sul Mac, batteria e consumi compresi, e una riga al giorno per 90 giorni.</p>
-          <ul class="plain">
-            <li>Un clic sul grafico mostra quel minuto: le app più pesanti e che cosa succedeva.</li>
-            <li>I riepiloghi di Rete, Spazio, App e Sicurezza rispondono a domande pronte con ciò che l'app misura: chi usa la rete, che cosa consuma la batteria, quanto spazio si può liberare, chi può entrare nel Mac.</li>
-            <li>I resoconti coprono l'ultima ora, oggi, ieri e gli ultimi 7 e 30 giorni; i più lunghi confrontano ogni cifra con i giorni consueti di quel Mac. Un resoconto si copia come testo.</li>
-          </ul>
-        </div>
-      </div>
-      <div class="topics topics-two">
-        <div class="topic">
-          <h3>Notifiche, ognuna facoltativa</h3>
-          <p>Ogni notifica è spenta finché non la accendete nelle Impostazioni. Avvisano quando il Mac resta sotto sforzo, la memoria si esaurisce o il calore lo rallenta, con il nome dell'app responsabile; quando un'app tiene occupato il processore o la sua memoria non smette di crescere; quando la sezione Sicurezza trova un problema grave nel codice in esecuzione; e, una volta alla settimana, quando cache e log o, se lo scegliete, le cartelle di build occupano molto spazio.</p>
+          <h3>Servizi di IA</h3>
+          <p>A quali società di IA mandano dati le app, almeno quanti, e il paese di ogni società.</p>
+          <p><a href="ai-services/">Servizi di IA <span aria-hidden="true">→</span></a></p>
         </div>
         <div class="topic">
-          <h3>I dati dell'app per un assistente di IA</h3>
-          <p>Con il server MCP, spento finché non lo accendete, un assistente di IA come Claude può leggere ciò che l'app misura e rispondere a domande sul Mac: stato e salute, le app che pesano di più, lo spazio su disco, i resoconti e lo storico. MCP è il protocollo con cui un assistente legge dati da altri programmi. Il server è in sola lettura. L'app riconosce dalla firma ogni programma che si collega e non gli dà nulla finché non lo approvate nelle Impostazioni; rilievi di sicurezza, siti di ogni app e dati grezzi restano spenti finché non li permettete.</p>
+          <h3>Prestazioni e storico</h3>
+          <p>Che cosa rallenta il Mac, che cosa è successo e quando, le notifiche e i dati per un assistente di IA.</p>
+          <p><a href="performance/">Prestazioni e storico <span aria-hidden="true">→</span></a></p>
+        </div>
+        <div class="topic">
+          <h3>Spazio su disco</h3>
+          <p>Che cosa occupa il disco, e come liberarlo con il Cestino o con un disco esterno.</p>
+          <p><a href="storage/">Spazio su disco <span aria-hidden="true">→</span></a></p>
+        </div>
+        <div class="topic">
+          <h3>Requisiti e privacy</h3>
+          <p>Che cosa serve all'app, che cosa tiene sul Mac e che cosa ne esce, e quando.</p>
+          <p><a href="privacy/">Requisiti e privacy <span aria-hidden="true">→</span></a></p>
         </div>
       </div>
+      <p class="more"><a href="faq/">Domande e risposte <span aria-hidden="true">→</span></a></p>
     </div>
   </section>
   <section class="section" id="details">
@@ -615,6 +581,7 @@
           <li>Una volta al giorno l'app chiede a questo sito qual è l'ultima versione, inviando solo il proprio nome e la versione; si può disattivare nelle Impostazioni.</li>
           <li>Se accendete il server MCP, un assistente che avete approvato riceve ciò che avete permesso, e può passarlo al servizio del suo modello.</li>
         </ul>
+        <p class="more"><a href="privacy/">Requisiti e privacy per esteso <span aria-hidden="true">→</span></a></p>
       </div>
     </div>
   </section>
@@ -767,6 +734,13 @@
     }
     return same[0] || null;
   }
+  // byChip(assets): true when a Mac has one file for Apple silicon and one for Intel, and none
+  // for both. The one for Apple silicon never opens on Intel, and Safari and Firefox do not say
+  // the processor: the pages then show the two together, each called by its chip.
+  function byChip(assets) {
+    var has = function (platform) { return assets.some(function (asset) { return asset.platform === platform; }); };
+    return has("macos-arm64") && has("macos-x64") && !has("macos-universal");
+  }
   // "macos-universal" -> "Universal"; "windows-x64-portable" -> "x64 · portable"
   function variant(platform) {
     var label = platformLabel(platform);
@@ -780,14 +754,17 @@
       text + (unsigned ? " · not code‑signed" : "") + (extra ? extra[0] : ""),
       text + (unsigned ? " · senza firma del codice" : "") + (extra ? extra[1] : ""));
   }
-  function button(asset, primary) {
+  function button(asset, primary, chips) {
     var link = el("a", primary ? "dl primary" : "dl");
     link.href = asset.url;
     link.innerHTML = ARROW;
     // The button says what it does and for which system; the variant goes in the small line.
+    // With a file for each chip of the Mac the button names the chip, always after "Mac": a PC
+    // has an Intel processor too.
     var os = SYSTEMS[systemOf(asset.platform)] || systemOf(asset.platform);
-    link.appendChild(both(el("span", "dl-label"), "Download for " + os, "Download per " + os));
-    link.appendChild(meta(asset, null, variant(asset.platform)));
+    var chip = chips && systemOf(asset.platform) === "macos" ? variant(asset.platform) : "";
+    link.appendChild(both(el("span", "dl-label"), "Download for " + (chip ? chip + " Mac" : os), "Download per " + (chip ? "Mac " + chip : os)));
+    link.appendChild(meta(asset, null, chip ? os : variant(asset.platform)));
     return link;
   }
   // Release notes are plain text: paragraphs apart by an empty line, "- " for a list.
@@ -853,15 +830,28 @@
     }
     var minimum = (best(assets, "macos") || {}).minimum_os;
     if (minimum) facts.appendChild(both(el("li"), "macOS " + minimum + " or later", "macOS " + minimum + " o successivo"));
-    // The download panel: the file for this computer first, then the others.
+    // The download panel: the file for this computer first, then the others. On a Mac with a
+    // file for each chip, both come first; when the browser does not say the chip, both stand
+    // out, and a line says how to find it.
     panel.textContent = "";
     var system = mine();
     var own = best(assets, system, cpu);
     var list = el("div", "downloads");
-    if (own) list.appendChild(button(own, true));
-    var rest = assets.filter(function (asset) { return asset !== own; });
-    if (own && rest.length) {
+    var chips = byChip(assets);
+    var two = chips && !!own && systemOf(own.platform) === "macos";
+    var first = assets.filter(function (asset) { return asset !== own && two && systemOf(asset.platform) === "macos"; });
+    if (own) first.unshift(own);
+    var rest = assets.filter(function (asset) { return first.indexOf(asset) < 0; });
+    first.forEach(function (asset) { list.appendChild(button(asset, asset === own || !cpu, chips)); });
+    if (two && !cpu) {
       panel.appendChild(list);
+      panel.appendChild(both(el("p", "small"),
+        "Which one: in the Apple menu, About This Mac, the line “Chip” means Apple silicon and the line “Processor” means Intel.",
+        "Quale scegliere: nel menu Apple, Informazioni su questo Mac, la voce «Chip» indica Apple silicon e la voce «Processore» indica Intel."));
+      list = el("div", "downloads");
+    }
+    if (own && rest.length) {
+      if (list.firstChild) panel.appendChild(list);
       panel.appendChild(both(el("p", "others"), "Other systems", "Altri sistemi"));
       list = el("div", "downloads");
     } else if (!own && system) {
@@ -870,7 +860,7 @@
         "La versione " + latest.version + " non è disponibile per " + (SYSTEMS[system] || system) + ". Questi sono i sistemi per cui è pubblicata."));
       list.style.marginTop = "14px";
     }
-    rest.forEach(function (asset, i) { list.appendChild(button(asset, !own && !system && i === 0 && rest.length === 1)); });
+    rest.forEach(function (asset, i) { list.appendChild(button(asset, !own && !system && i === 0 && rest.length === 1, chips)); });
     panel.appendChild(list);
     panel.appendChild(both(el("p", "small"),
       "Each file has its SHA-256 checksum in the list of versions below.",
@@ -891,10 +881,12 @@
     if (asked) {
       var wanted = best(assets, asked[1] || system, cpu);
       var starting = document.getElementById("starting");
+      // Asked for "macos", with a file for each chip and a browser that does not say it.
+      var unsure = !!wanted && chips && !cpu && wanted.platform === "macos-arm64" && asked[1] !== wanted.platform;
       if (wanted) {
         both(starting,
-          "The download of " + NAME + " " + latest.version + " for " + platformLabel(wanted.platform) + " is starting. If it does not, use the button above.",
-          "Il download di " + NAME + " " + latest.version + " per " + platformLabel(wanted.platform) + " sta per iniziare. Se non parte, si usa il pulsante qui sopra.");
+          "The download of " + NAME + " " + latest.version + " for " + platformLabel(wanted.platform) + " is starting. " + (unsure ? "On an Intel Mac, use its button above." : "If it does not, use the button above."),
+          "Il download di " + NAME + " " + latest.version + " per " + platformLabel(wanted.platform) + " sta per iniziare. " + (unsure ? "Su un Mac Intel si usa il suo pulsante qui sopra." : "Se non parte, si usa il pulsante qui sopra."));
         starting.classList.add("show");
         setTimeout(function () { location.href = wanted.url; }, 600);
       } else {

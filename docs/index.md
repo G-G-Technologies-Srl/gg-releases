@@ -37,6 +37,7 @@ Titanium Monitor shows from the menu bar what happens on the Mac. It says which 
 
 - Systems: macOS
 - Page: https://ggtechnologies.sm/gg-releases/titanium-monitor/
+- Its other pages: [apps and security](https://ggtechnologies.sm/gg-releases/titanium-monitor/security/), [network and countries](https://ggtechnologies.sm/gg-releases/titanium-monitor/network/), [AI services](https://ggtechnologies.sm/gg-releases/titanium-monitor/ai-services/), [performance and history](https://ggtechnologies.sm/gg-releases/titanium-monitor/performance/), [disk space](https://ggtechnologies.sm/gg-releases/titanium-monitor/storage/), [requirements and privacy](https://ggtechnologies.sm/gg-releases/titanium-monitor/privacy/), [questions and answers](https://ggtechnologies.sm/gg-releases/titanium-monitor/faq/)
 - Latest version: https://ggtechnologies.sm/gg-releases/titanium-monitor/latest.json
 
 ### Titanium Profiles
@@ -51,6 +52,7 @@ The same app holds a Pro edition, for whoever works for clients with Claude: job
 
 - Systems: macOS, Windows
 - Page: https://ggtechnologies.sm/gg-releases/titanium-profiles/
+- Its other pages: [features](https://ggtechnologies.sm/gg-releases/titanium-profiles/features/), [Pro edition](https://ggtechnologies.sm/gg-releases/titanium-profiles/pro/), [use of AI](https://ggtechnologies.sm/gg-releases/titanium-profiles/use-of-ai/), [requirements and privacy](https://ggtechnologies.sm/gg-releases/titanium-profiles/privacy/), [questions and answers](https://ggtechnologies.sm/gg-releases/titanium-profiles/faq/)
 - Latest version: https://ggtechnologies.sm/gg-releases/titanium-profiles/latest.json
 
 ## What each download guarantees
@@ -117,6 +119,7 @@ Titanium Monitor mostra dalla barra dei menu che cosa succede sul Mac. Dice qual
 
 - Sistemi: macOS
 - Pagina: https://ggtechnologies.sm/gg-releases/it/titanium-monitor/
+- Le altre pagine: [app e sicurezza](https://ggtechnologies.sm/gg-releases/it/titanium-monitor/security/), [rete e paesi](https://ggtechnologies.sm/gg-releases/it/titanium-monitor/network/), [servizi di IA](https://ggtechnologies.sm/gg-releases/it/titanium-monitor/ai-services/), [prestazioni e storico](https://ggtechnologies.sm/gg-releases/it/titanium-monitor/performance/), [spazio su disco](https://ggtechnologies.sm/gg-releases/it/titanium-monitor/storage/), [requisiti e privacy](https://ggtechnologies.sm/gg-releases/it/titanium-monitor/privacy/), [domande e risposte](https://ggtechnologies.sm/gg-releases/it/titanium-monitor/faq/)
 
 ### Titanium Profiles
 
@@ -130,6 +133,7 @@ La stessa app contiene un'edizione Pro, per chi lavora per i clienti con Claude:
 
 - Sistemi: macOS, Windows
 - Pagina: https://ggtechnologies.sm/gg-releases/it/titanium-profiles/
+- Le altre pagine: [funzioni](https://ggtechnologies.sm/gg-releases/it/titanium-profiles/features/), [edizione Pro](https://ggtechnologies.sm/gg-releases/it/titanium-profiles/pro/), [uso dell'IA](https://ggtechnologies.sm/gg-releases/it/titanium-profiles/use-of-ai/), [requisiti e privacy](https://ggtechnologies.sm/gg-releases/it/titanium-profiles/privacy/), [domande e risposte](https://ggtechnologies.sm/gg-releases/it/titanium-profiles/faq/)
 
 ## Che cosa garantisce ogni download
 

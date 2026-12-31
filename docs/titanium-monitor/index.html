@@ -47,7 +47,7 @@
       "operatingSystem": "macOS",
       "applicationCategory": "UtilitiesApplication",
       "image": "https://ggtechnologies.sm/gg-releases/titanium-monitor/card-en.png",
-      "screenshot": ["https://ggtechnologies.sm/gg-releases/titanium-monitor/shots/overview-en-dark.webp", "https://ggtechnologies.sm/gg-releases/titanium-monitor/shots/processes-en-dark.webp", "https://ggtechnologies.sm/gg-releases/titanium-monitor/shots/network-en-dark.webp", "https://ggtechnologies.sm/gg-releases/titanium-monitor/shots/map-en-dark.webp", "https://ggtechnologies.sm/gg-releases/titanium-monitor/shots/ai-en-dark.webp", "https://ggtechnologies.sm/gg-releases/titanium-monitor/shots/cpu-en-dark.webp", "https://ggtechnologies.sm/gg-releases/titanium-monitor/shots/popover-en-dark.webp"],
+      "screenshot": ["https://ggtechnologies.sm/gg-releases/titanium-monitor/shots/overview-en-dark.webp", "https://ggtechnologies.sm/gg-releases/titanium-monitor/shots/popover-en-dark.webp"],
       "softwareVersion": "0.15.0",
       "dateModified": "2026-12-24",
       "isAccessibleForFree": true,
@@ -248,9 +248,20 @@
     * { transition: none !important; scroll-behavior: auto !important; }
   }
   /* The page of one app */
-  .crumbs { display: flex; align-items: center; gap: 8px; font-size: 0.86rem; color: var(--faint); margin-bottom: 26px; }
+  .crumbs { display: flex; flex-wrap: wrap; align-items: center; gap: 2px 8px; font-size: 0.86rem; color: var(--faint); margin-bottom: 26px; }
   .crumbs a { color: var(--muted); }
   .crumbs a:hover { color: var(--text); text-decoration: underline; text-underline-offset: 3px; }
+  /* An app with more pages: the way among them, under the crumbs, on every one of them. */
+  .app-nav { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 34px; }
+  .app-nav a { font-size: 0.88rem; font-weight: 500; color: var(--muted); padding: 7px 14px; border-radius: 999px; border: 1px solid var(--border-strong); transition: color 0.18s, background 0.18s; }
+  .app-nav a:hover { color: var(--text); background: rgba(127, 127, 127, 0.12); }
+  .app-nav a[aria-current] { color: var(--accent-text); background: var(--tint); border-color: transparent; font-weight: 600; }
+  .get .dl { display: inline-flex; font-weight: 600; }
+  .note-box { max-width: 760px; padding: 22px 26px; border: 1px solid var(--border-strong); border-radius: var(--radius); color: var(--muted); font-size: 0.98rem; }
+  .section .more { margin-top: 24px; font-size: 0.95rem; }
+  .section .more a, .details .plain a, .features a { color: var(--accent-text); font-weight: 600; }
+  .section .more a:hover, .details .plain a:hover, .features a:hover { text-decoration: underline; text-underline-offset: 3px; }
+  .topics-text .topic > p:last-child { margin-bottom: 0; }
   .app-hero { display: grid; grid-template-columns: 1.1fr 0.9fr; gap: 48px; align-items: start; }
   .title-row { display: flex; align-items: center; flex-wrap: wrap; gap: 8px 16px; margin-bottom: 18px; }
   .title-row h1 { margin: 0; }
@@ -265,17 +276,49 @@
   .plain { display: grid; gap: 10px; color: var(--muted); font-size: 0.98rem; }
   .plain li { padding-left: 22px; position: relative; }
   .plain li::before { content: ""; position: absolute; left: 0; top: 0.62em; width: 9px; height: 9px; border-radius: 3px; background: var(--gradient); opacity: 0.85; }
-  /* Prices (Titanium Profiles): the steps to buy, numbered, beside the bank details. */
-  .features .whole { grid-column: 1 / -1; }
-  .buy { margin-top: 44px; }
-  .buy h3 { font-size: 1.12rem; margin-bottom: 16px; }
-  .steps { counter-reset: step; gap: 14px; list-style: none; padding: 0; margin: 0; }
-  .steps li { counter-increment: step; padding-left: 38px; }
-  .steps li::before { content: counter(step); top: 0; width: 25px; height: 25px; border-radius: 999px; background: var(--tint); color: var(--accent-text); font-size: 0.82rem; font-weight: 700; line-height: 25px; text-align: center; opacity: 1; }
-  .bank { display: grid; gap: 12px; margin: 0; }
+  /* Prices (Titanium Profiles): the price beside what more computers cost, the three steps
+     to buy, the bank details. */
+  .price-grid { display: grid; grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr); gap: 48px; align-items: center; margin-top: 8px; }
+  .price-card { background: linear-gradient(170deg, var(--panel-2), var(--panel) 60%); border: 1px solid var(--border-strong); border-radius: var(--radius-lg); padding: 32px 32px 28px; position: relative; overflow: hidden; box-shadow: var(--shadow); }
+  .price-card::before { content: ""; position: absolute; top: 0; left: 0; right: 0; height: 3px; background: var(--gradient); }
+  .price-head { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+  .price-head h3 { font-size: 1.4rem; margin: 0; }
+  .price-now { margin-top: 18px; color: var(--muted); }
+  .price-now strong { display: block; color: var(--text); font-size: clamp(3.2rem, 7vw, 4.4rem); font-weight: 700; line-height: 1.05; letter-spacing: -0.04em; font-variant-numeric: tabular-nums; }
+  .price-next { display: inline-block; margin-top: 14px; padding: 8px 14px; border-radius: 12px; background: var(--tint); color: var(--muted); font-size: 0.95rem; }
+  .price-next b { color: var(--accent-text); }
+  .price-all { margin-top: 24px; color: var(--text); font-weight: 600; font-size: 0.96rem; }
+  .checks { display: grid; gap: 9px; margin-top: 12px; color: var(--muted); font-size: 0.96rem; }
+  .checks li { position: relative; padding-left: 28px; }
+  .checks li::before { content: ""; position: absolute; left: 5px; top: 0.28em; width: 6px; height: 11px; border: solid var(--accent-text); border-width: 0 2px 2px 0; transform: rotate(45deg); }
+  .price-foot { margin-top: 22px; padding-top: 16px; border-top: 1px solid var(--border); color: var(--faint); font-size: 0.88rem; }
+  .price-side h3 { font-size: 1.12rem; margin-bottom: 14px; }
+  .price-side p { color: var(--muted); font-size: 0.95rem; }
+  .price-side p + p { margin-top: 8px; }
+  .price-side p + h3 { margin: 28px 0 8px; }
+  .price-rows { display: grid; margin: 0 0 18px; }
+  .price-rows > div { display: grid; grid-template-columns: 7.2em 1fr 4.2em; align-items: center; gap: 14px; padding: 13px 0; border-bottom: 1px solid var(--border); }
+  .price-rows dt { color: var(--muted); font-size: 0.95rem; }
+  .price-rows dd { margin: 0; }
+  .price-rows .bar { height: 8px; border-radius: 999px; background: rgba(127, 127, 127, 0.14); overflow: hidden; }
+  .price-rows .bar i { display: block; height: 100%; border-radius: 999px; background: var(--gradient); }
+  .price-rows .sum { color: var(--text); font-size: 1.15rem; font-weight: 700; text-align: right; font-variant-numeric: tabular-nums; }
+  .buy-title { font-size: 1.3rem; margin: 56px 0 18px; }
+  .buy-steps { counter-reset: step; list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+  .buy-steps li { counter-increment: step; padding: 24px; border: 1px solid var(--border); border-radius: var(--radius); background: var(--panel); }
+  .buy-steps li::before { content: counter(step); display: block; width: 34px; height: 34px; border-radius: 999px; background: var(--gradient); color: var(--btn-text); font-weight: 700; line-height: 34px; text-align: center; margin-bottom: 14px; }
+  .buy-steps h4 { font-size: 1.02rem; margin-bottom: 6px; }
+  .buy-steps p { color: var(--muted); font-size: 0.94rem; }
+  .bank-card { margin-top: 18px; padding: 26px 28px; border: 1px solid var(--border-strong); border-radius: var(--radius); background: var(--panel); }
+  .bank-card h3 { font-size: 1.12rem; margin-bottom: 16px; }
+  .bank { display: grid; grid-template-columns: repeat(3, auto); justify-content: space-between; gap: 18px 32px; margin: 0; }
+  .bank .iban { grid-column: 1 / -1; padding: 14px 18px; border-radius: 12px; background: var(--tint); }
   .bank dt { color: var(--faint); font-size: 0.82rem; }
   .bank dd { margin: 2px 0 0; color: var(--text); font-size: 0.98rem; font-variant-numeric: tabular-nums; }
-  @media (max-width: 480px) { .bank dd { font-size: 0.9rem; } }
+  .bank .iban dd { font-family: var(--mono); font-size: 1.2rem; font-weight: 600; }
+  .bank-note { margin-top: 18px; color: var(--accent-text); font-size: 0.92rem; font-weight: 600; }
+  @media (max-width: 860px) { .price-grid, .buy-steps { grid-template-columns: 1fr; } .price-grid { gap: 36px; } .bank { grid-template-columns: 1fr; } }
+  @media (max-width: 480px) { .price-card { padding: 26px 22px 22px; } .bank-card { padding: 22px 18px; } .bank .iban { padding: 12px 14px; } .bank .iban dd { font-size: 0.98rem; } .price-rows > div { grid-template-columns: 6.4em 1fr 3.6em; gap: 10px; } }
   .panel .back { display: inline-block; margin-top: 14px; color: var(--accent-text); font-weight: 600; font-size: 0.92rem; }
   .panel .back:hover { text-decoration: underline; text-underline-offset: 3px; }
   .facts li.soon { color: var(--faint); }
@@ -329,6 +372,7 @@
   .panel .dl { display: grid; grid-template-columns: auto 1fr; align-items: center; gap: 1px 14px; padding: 10px 22px; line-height: 1.35; }
   .panel .dl svg { grid-row: span 2; }
   .panel .dl-label { white-space: nowrap; }
+  @media (max-width: 480px) { .panel .dl-label { white-space: normal; } }
   .panel .dl-meta { margin-left: 0; width: auto; white-space: normal; }
   .starting { display: none; margin-top: 22px; padding: 14px 18px; border-radius: var(--radius); background: var(--tint); color: var(--muted); font-size: 0.94rem; }
   .starting.show { display: block; }
@@ -364,6 +408,7 @@
   .file .links a:hover { text-decoration: underline; text-underline-offset: 3px; }
   .file code { flex-basis: 100%; font-family: var(--mono); font-size: 0.74rem; color: var(--muted); overflow-wrap: anywhere; user-select: all; }
   .verify-box { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; align-items: start; }
+  .verify-box > div { min-width: 0; }
   .verify-box p { color: var(--muted); font-size: 0.98rem; max-width: 34em; }
   .verify-box a { color: var(--accent-text); font-weight: 600; }
   .verify-box a:hover { text-decoration: underline; text-underline-offset: 3px; }
@@ -409,6 +454,16 @@
     <div class="hero-bg" aria-hidden="true"></div>
     <div class="wrap">
       <p class="crumbs"><a href="../">Titanium downloads</a> <span aria-hidden="true">/</span> Titanium Monitor</p>
+      <nav class="app-nav" aria-label="Pages of Titanium Monitor">
+        <a href="./" aria-current="page">Overview</a>
+        <a href="security/">Apps and security</a>
+        <a href="network/">Network and countries</a>
+        <a href="ai-services/">AI services</a>
+        <a href="performance/">Performance and history</a>
+        <a href="storage/">Disk space</a>
+        <a href="privacy/">Requirements and privacy</a>
+        <a href="faq/">Questions and answers</a>
+      </nav>
       <div class="app-hero">
         <div>
           <p class="eyebrow">Titanium suite</p>
@@ -433,7 +488,7 @@
       <p class="eyebrow">What it does</p>
       <h2>What Titanium Monitor does</h2>
       <p class="lead">Titanium Monitor is for people who work on a Mac and want to know what happens on their computer without being technicians: which programs run and who signed them, where the Mac connects and, by an estimate, in which countries, which AI companies its apps send data to, what takes up the disk and what slows it down. It shows the figures and says in plain words what they mean. Before it quits an app or moves a file, it asks.</p>
-      <p class="lead">It is the Mac system monitor of Titanium, the suite of desktop apps by G&amp;G Technologies, which designs in San Marino tools for using artificial intelligence in line with European rules. Like the other apps of the suite it works on the computer: what it measures stays on the Mac, and the cases in which something leaves it are <a href="#details">listed below</a>. Monitor observes and explains: it blocks no connection and gives no verdict. In the suite, controlling what leaves the computer for AI services is the job of <a href="../titanium-fences/">Titanium Fences</a>.</p>
+      <p class="lead">It is the Mac system monitor of Titanium, the suite of desktop apps by G&amp;G Technologies, which designs in San Marino tools for using artificial intelligence in line with European rules. Like the other apps of the suite it works on the computer: what it measures stays on the Mac, and the cases in which something leaves it are <a href="privacy/">listed on their own page</a>. Monitor observes and explains: it blocks no connection and gives no verdict. In the suite, controlling what leaves the computer for AI services is the job of <a href="../titanium-fences/">Titanium Fences</a>.</p>
       <figure class="shot showcase">
         <a class="shot-dark" href="shots/overview-en-dark.webp" data-zoom="The overview: the things to check and one card for each section of the app."><img src="shots/overview-en-dark.webp" width="1600" height="793" decoding="async" alt="The overview: the things worth a look, each in one sentence, then one card per section with its state, a figure and a line, and the last event of the journal."></a>
         <a class="shot-light" href="shots/overview-en-light.webp" data-zoom="The overview: the things to check and one card for each section of the app."><img src="shots/overview-en-light.webp" width="1600" height="793" loading="lazy" decoding="async" alt="The overview: the things worth a look, each in one sentence, then one card per section with its state, a figure and a line, and the last event of the journal."></a>
@@ -444,91 +499,10 @@
   </section>
   <section class="section" id="screens">
     <div class="wrap">
-      <p class="eyebrow">Screens</p>
-      <h2>The sections of the app</h2>
-      <p class="lead">Six parts of the app, each beside its screenshot. The screenshots follow the language and the theme of this page; a click opens one at full size.</p>
+      <p class="eyebrow">Menu bar</p>
+      <h2>From the menu bar</h2>
       <div class="rows">
-        <div class="row">
-          <div class="row-text">
-            <h3>What runs on the Mac, and who signed it</h3>
-            <p>In the Apps section every app takes one row, with all its helper processes inside: a browser is a single row. For each one the table says who signed it (Apple, an identified developer, the Mac App Store) or why no verified signature vouches for it, and how much processor, memory, graphics, network and energy it uses.</p>
-            <ul class="plain">
-              <li>Select a row and the card beside it says what that process is, which app it belongs to and whether Apple checked it, with its open files and connections.</li>
-              <li>Explain asks Apple Intelligence, on the Mac, to describe the process in a few sentences; Search and VirusTotal help to find out more.</li>
-              <li>From here an app can be quit, force quit, suspended and resumed.</li>
-              <li>The card also shows the last 30 days of that app: how often it was among the most active, the energy it used and how much it wrote to disk.</li>
-            </ul>
-          </div>
-          <figure class="shot">
-            <a class="shot-dark" href="shots/processes-en-dark.webp" data-zoom="What runs on the Mac, and who signed it"><img src="shots/processes-en-dark.webp" width="1600" height="954" loading="lazy" decoding="async" alt="The processes grouped by app, with who signed each one, and the card of one process: who vouches for it, its explanation and its charts."></a>
-            <a class="shot-light" href="shots/processes-en-light.webp" data-zoom="What runs on the Mac, and who signed it"><img src="shots/processes-en-light.webp" width="1600" height="954" loading="lazy" decoding="async" alt="The processes grouped by app, with who signed each one, and the card of one process: who vouches for it, its explanation and its charts."></a>
-          </figure>
-        </div>
-        <div class="row row-flip">
-          <div class="row-text">
-            <h3>Where the Mac connects</h3>
-            <p>The Network section shows how much the Mac downloads and uploads over time, and where the traffic goes: the internet, the local network, a VPN, the Mac itself. Wi-Fi, Ethernet and the other connections appear under the names you know, and below them are the apps that use the network most.</p>
-            <ul class="plain">
-              <li>The system network monitoring is optional and off until you turn it on; macOS asks you to allow it in System Settings. With it on, a network extension counts for each app the servers it talks to and the bytes it sends and receives, with the window closed too.</li>
-              <li>The Network section then lists the sites the Mac reached and how often, and its summary shows which apps sent the most data and to servers in which countries.</li>
-              <li>The content of the connections is never read: the app records who opened them, where they went and how many bytes they moved.</li>
-            </ul>
-          </div>
-          <figure class="shot">
-            <a class="shot-dark" href="shots/network-en-dark.webp" data-zoom="Where the Mac connects"><img src="shots/network-en-dark.webp" width="1600" height="1453" loading="lazy" decoding="async" alt="The Network section: speed over time, where the traffic goes, the interfaces and the apps that use the network most."></a>
-            <a class="shot-light" href="shots/network-en-light.webp" data-zoom="Where the Mac connects"><img src="shots/network-en-light.webp" width="1600" height="1453" loading="lazy" decoding="async" alt="The Network section: speed over time, where the traffic goes, the interfaces and the apps that use the network most."></a>
-          </figure>
-        </div>
-        <div class="row">
-          <div class="row-text">
-            <h3>Where the Mac's data goes: the countries of the servers</h3>
-            <p>European Union, United States, China: the country that personal data reaches matters, because the GDPR sets conditions for transferring it outside the European Economic Area. Yet people who use a computer often do not know which countries their apps talk to.</p>
-            <p>With the system network monitoring on, the Map page of the Network section shows it: how much the Mac sent and received for each continent and each country, over the last hour, the last 24 hours or everything kept.</p>
-            <ul class="plain">
-              <li>Choose a country to see which apps and which sites exchanged data with it, and how the traffic went over time.</li>
-              <li>The totals are by continent or by area: the European Economic Area, the United States, mainland China and the other countries.</li>
-              <li>The country is an estimate, from a table of internet addresses inside the app: no outside service is asked. The table can place a server elsewhere, and a proxy, a VPN or iCloud Private Relay can hide where the traffic goes.</li>
-              <li>The country of a server does not settle by itself which law applies to the data: a company based in the United States with servers in Ireland may also be subject to United States law. The map shows where to look; it does not say whether a transfer complies with the rules.</li>
-              <li>Country data: <a href="https://db-ip.com">IP Geolocation by DB-IP</a> (CC BY 4.0). Outline of the land: Natural Earth.</li>
-            </ul>
-          </div>
-          <figure class="shot">
-            <a class="shot-dark" href="shots/map-en-dark.webp" data-zoom="Where the Mac's data goes: the countries of the servers"><img src="shots/map-en-dark.webp" width="1600" height="1334" loading="lazy" decoding="async" alt="The Map page: the traffic of each continent, a map with a circle for each country, the countries with the bytes sent and received, and the apps and sites of the country chosen."></a>
-            <a class="shot-light" href="shots/map-en-light.webp" data-zoom="Where the Mac's data goes: the countries of the servers"><img src="shots/map-en-light.webp" width="1600" height="1334" loading="lazy" decoding="async" alt="The Map page: the traffic of each continent, a map with a circle for each country, the countries with the bytes sent and received, and the apps and sites of the country chosen."></a>
-          </figure>
-        </div>
-        <div class="row row-flip">
-          <div class="row-text">
-            <h3>Which AI companies receive data from the apps</h3>
-            <p>An assistant, a coding tool or a page open in the browser can send data to an AI service, and the name of the app does not always say so. With the system network monitoring on, the AI page of the Network section shows it: for each app, the AI services it sent data to, how much at least, and the country of the company behind each service.</p>
-            <ul class="plain">
-              <li>A click on a service says who runs it, which company is at the head of its group, whether it is documented that it can pass requests on to other providers, and the source of this information. What was not verified is marked as such.</li>
-              <li>Copy report turns the page into text for an email or a document, for example for the person who handles data protection in a company.</li>
-              <li>The European AI Act applies to whoever offers AI systems in the Union, wherever they are based: the list helps you know which services to check.</li>
-              <li>The country is that of the main offices of the company, not of the servers, and comes from a list inside the app. It does not say where the data is kept or which law applies.</li>
-              <li>The page counts the services the app recognizes by the name of their servers: others may be missing, and so may AI built into other services. It does not see what was sent, and it is neither legal advice nor a judgement of compliance.</li>
-            </ul>
-          </div>
-          <figure class="shot">
-            <a class="shot-dark" href="shots/ai-en-dark.webp" data-zoom="Which AI companies receive data from the apps"><img src="shots/ai-en-dark.webp" width="1600" height="1874" loading="lazy" decoding="async" alt="The AI page: how much the apps sent to how many AI services, a bar with the total of each area, a map with a circle in the country of each company, and each app with its services."></a>
-            <a class="shot-light" href="shots/ai-en-light.webp" data-zoom="Which AI companies receive data from the apps"><img src="shots/ai-en-light.webp" width="1600" height="1874" loading="lazy" decoding="async" alt="The AI page: how much the apps sent to how many AI services, a bar with the total of each area, a map with a circle in the country of each company, and each app with its services."></a>
-          </figure>
-        </div>
-        <div class="row">
-          <div class="row-text">
-            <h3>What slows the Mac down</h3>
-            <p>When the Mac is slow, the app says why in plain words: an app keeping the processor busy, a stuck process, memory running low, a nearly full disk, heat slowing the Mac down. Each finding names the app involved, when there is one, and explains what it means.</p>
-            <ul class="plain">
-              <li>The Processor section shows the total load and the load of every core, then how busy the graphics are and which apps use them most.</li>
-              <li>The Memory section uses the same breakdown as macOS, and says how much memory was moved to the disk (swap) and how close the Mac is to running out of it.</li>
-            </ul>
-          </div>
-          <figure class="shot">
-            <a class="shot-dark" href="shots/cpu-en-dark.webp" data-zoom="What slows the Mac down"><img src="shots/cpu-en-dark.webp" width="1600" height="1897" loading="lazy" decoding="async" alt="The Processor section: total load split into user and system, every core, the apps that use the processor most, and the use of the graphics over time."></a>
-            <a class="shot-light" href="shots/cpu-en-light.webp" data-zoom="What slows the Mac down"><img src="shots/cpu-en-light.webp" width="1600" height="1897" loading="lazy" decoding="async" alt="The Processor section: total load split into user and system, every core, the apps that use the processor most, and the use of the graphics over time."></a>
-          </figure>
-        </div>
-        <div class="row row-flip row-tall">
+        <div class="row row-tall">
           <div class="row-text">
             <h3>The figures in the menu bar</h3>
             <p>The menu bar shows the figures you choose, each with its symbol: processor, memory, free space, disk activity, network speed. One click opens a popover with processor, graphics, memory and network on one line, the startup disk, who sends data and where, and the apps that use the Mac most.</p>
@@ -549,49 +523,41 @@
   </section>
   <section class="section" id="more">
     <div class="wrap">
-      <p class="eyebrow">More sections</p>
-      <h2>Security, disk space and history</h2>
-      <div class="topics">
+      <p class="eyebrow">More about the app</p>
+      <h2>The pages of Titanium Monitor</h2>
+      <div class="topics topics-text">
         <div class="topic">
-          <h3>Who can get into the Mac, and which code runs</h3>
-          <p>The Security section answers four questions: who can get in and who did, which code should not be there, how the defences are set, how the apps behave on the network. It also says what it cannot see. It gives no verdict: “nothing worth a look” does not prove that the Mac is safe.</p>
-          <ul class="plain">
-            <li>Programs with a broken signature, and programs with no verified signature that run from temporary folders or talk on the network.</li>
-            <li>New programs set to start automatically.</li>
-            <li>The sharing services of macOS that are on, and the connections accepted from the internet.</li>
-            <li>Each finding explains what it means and how it can happen.</li>
-          </ul>
+          <h3>Apps and security</h3>
+          <p>Which programs run and who signed them, what can start by itself and who can get into the Mac.</p>
+          <p><a href="security/">Apps and security <span aria-hidden="true">→</span></a></p>
         </div>
         <div class="topic">
-          <h3>What takes up the disk, and how to free it</h3>
-          <p>The Storage section measures how much each app and its data take, the home folder (except Desktop, Documents and Downloads) and what grows. It follows free space day by day for 90 days and, when it keeps falling, estimates when it would run out.</p>
-          <ul class="plain">
-            <li>Caches, logs and, for developers, the files Xcode rebuilds go to the Trash from a list you choose from, with the total before you confirm. Nothing is deleted: it can still be recovered from the Trash.</li>
-            <li>For developers, the build folders that Cargo, Swift Package Manager, npm, .NET, Gradle, Flutter and other tools leave in projects are listed with their size and how long they have been unchanged. Those of Cargo, Swift Package Manager and npm can go to the Trash, unless a program is at work in the project.</li>
-            <li>An app is uninstalled with its data; before you confirm, the app says what its installer put elsewhere.</li>
-            <li>Large files that can live elsewhere (disk images, the local AI models of Ollama) move to an external disk with a verified copy; the original goes to the Trash only after you confirm.</li>
-          </ul>
+          <h3>Network and countries</h3>
+          <p>Where the Mac connects, how much each app sends and, by an estimate, in which countries the servers are.</p>
+          <p><a href="network/">Network and countries <span aria-hidden="true">→</span></a></p>
         </div>
         <div class="topic">
-          <h3>What happened, and when</h3>
-          <p>The History section opens on today's report and keeps the journal of what happened. It records, minute by minute, what weighed on the Mac, battery and energy included, and one row a day for 90 days.</p>
-          <ul class="plain">
-            <li>A click on the chart shows that minute: the heaviest apps and what was going on.</li>
-            <li>The summaries of Network, Storage, Apps and Security answer ready-made questions from what the app measures: who uses the network, what drains the battery, how much space can be freed, who can get into the Mac.</li>
-            <li>Reports cover the last hour, today, yesterday and the last 7 and 30 days; the longer ones compare each figure with that Mac's usual days. A report can be copied as text.</li>
-          </ul>
-        </div>
-      </div>
-      <div class="topics topics-two">
-        <div class="topic">
-          <h3>Notifications, each one optional</h3>
-          <p>Every notification is off until you turn it on in Settings. They tell you when the Mac stays under strain, memory runs out or heat slows it down, naming the app responsible; when an app keeps the processor busy or its memory keeps growing; when Security finds a serious problem in code that is running; and, once a week, when caches and logs or, if you choose, build folders take a lot of space.</p>
+          <h3>AI services</h3>
+          <p>Which AI companies the apps send data to, how much at least, and the country of each company.</p>
+          <p><a href="ai-services/">AI services <span aria-hidden="true">→</span></a></p>
         </div>
         <div class="topic">
-          <h3>The app's data for an AI assistant</h3>
-          <p>With the MCP server, off until you turn it on, an AI assistant such as Claude can read what the app measures and answer questions about the Mac: its state and health, the heaviest apps, disk space, reports and the history. MCP is the protocol an assistant uses to read data from other programs. The server is read-only. The app recognizes each program that connects by its signature and gives it nothing until you approve it in Settings; security findings, sites by app and raw data stay off until you allow them.</p>
+          <h3>Performance and history</h3>
+          <p>What slows the Mac down, what happened and when, the notifications and the data for an AI assistant.</p>
+          <p><a href="performance/">Performance and history <span aria-hidden="true">→</span></a></p>
+        </div>
+        <div class="topic">
+          <h3>Disk space</h3>
+          <p>What takes up the disk, and how to free it through the Trash or an external disk.</p>
+          <p><a href="storage/">Disk space <span aria-hidden="true">→</span></a></p>
+        </div>
+        <div class="topic">
+          <h3>Requirements and privacy</h3>
+          <p>What the app needs, what it keeps on the Mac and what leaves it, and when.</p>
+          <p><a href="privacy/">Requirements and privacy <span aria-hidden="true">→</span></a></p>
         </div>
       </div>
+      <p class="more"><a href="faq/">Questions and answers <span aria-hidden="true">→</span></a></p>
     </div>
   </section>
   <section class="section" id="details">
@@ -615,6 +581,7 @@
           <li>Once a day the app asks this site which version is the latest, sending only its name and version; it can be turned off in Settings.</li>
           <li>If you turn on the MCP server, an assistant you approved receives what you allowed, and may pass it to the service of its model.</li>
         </ul>
+        <p class="more"><a href="privacy/">Requirements and privacy in full <span aria-hidden="true">→</span></a></p>
       </div>
     </div>
   </section>
@@ -766,6 +733,13 @@
     }
     return same[0] || null;
   }
+  // byChip(assets): true when a Mac has one file for Apple silicon and one for Intel, and none
+  // for both. The one for Apple silicon never opens on Intel, and Safari and Firefox do not say
+  // the processor: the pages then show the two together, each called by its chip.
+  function byChip(assets) {
+    var has = function (platform) { return assets.some(function (asset) { return asset.platform === platform; }); };
+    return has("macos-arm64") && has("macos-x64") && !has("macos-universal");
+  }
   // "macos-universal" -> "Universal"; "windows-x64-portable" -> "x64 · portable"
   function variant(platform) {
     var label = platformLabel(platform);
@@ -779,14 +753,17 @@
       text + (unsigned ? " · not code‑signed" : "") + (extra ? extra[0] : ""),
       text + (unsigned ? " · senza firma del codice" : "") + (extra ? extra[1] : ""));
   }
-  function button(asset, primary) {
+  function button(asset, primary, chips) {
     var link = el("a", primary ? "dl primary" : "dl");
     link.href = asset.url;
     link.innerHTML = ARROW;
     // The button says what it does and for which system; the variant goes in the small line.
+    // With a file for each chip of the Mac the button names the chip, always after "Mac": a PC
+    // has an Intel processor too.
     var os = SYSTEMS[systemOf(asset.platform)] || systemOf(asset.platform);
-    link.appendChild(both(el("span", "dl-label"), "Download for " + os, "Download per " + os));
-    link.appendChild(meta(asset, null, variant(asset.platform)));
+    var chip = chips && systemOf(asset.platform) === "macos" ? variant(asset.platform) : "";
+    link.appendChild(both(el("span", "dl-label"), "Download for " + (chip ? chip + " Mac" : os), "Download per " + (chip ? "Mac " + chip : os)));
+    link.appendChild(meta(asset, null, chip ? os : variant(asset.platform)));
     return link;
   }
   // Release notes are plain text: paragraphs apart by an empty line, "- " for a list.
@@ -852,15 +829,28 @@
     }
     var minimum = (best(assets, "macos") || {}).minimum_os;
     if (minimum) facts.appendChild(both(el("li"), "macOS " + minimum + " or later", "macOS " + minimum + " o successivo"));
-    // The download panel: the file for this computer first, then the others.
+    // The download panel: the file for this computer first, then the others. On a Mac with a
+    // file for each chip, both come first; when the browser does not say the chip, both stand
+    // out, and a line says how to find it.
     panel.textContent = "";
     var system = mine();
     var own = best(assets, system, cpu);
     var list = el("div", "downloads");
-    if (own) list.appendChild(button(own, true));
-    var rest = assets.filter(function (asset) { return asset !== own; });
-    if (own && rest.length) {
+    var chips = byChip(assets);
+    var two = chips && !!own && systemOf(own.platform) === "macos";
+    var first = assets.filter(function (asset) { return asset !== own && two && systemOf(asset.platform) === "macos"; });
+    if (own) first.unshift(own);
+    var rest = assets.filter(function (asset) { return first.indexOf(asset) < 0; });
+    first.forEach(function (asset) { list.appendChild(button(asset, asset === own || !cpu, chips)); });
+    if (two && !cpu) {
       panel.appendChild(list);
+      panel.appendChild(both(el("p", "small"),
+        "Which one: in the Apple menu, About This Mac, the line “Chip” means Apple silicon and the line “Processor” means Intel.",
+        "Quale scegliere: nel menu Apple, Informazioni su questo Mac, la voce «Chip» indica Apple silicon e la voce «Processore» indica Intel."));
+      list = el("div", "downloads");
+    }
+    if (own && rest.length) {
+      if (list.firstChild) panel.appendChild(list);
       panel.appendChild(both(el("p", "others"), "Other systems", "Altri sistemi"));
       list = el("div", "downloads");
     } else if (!own && system) {
@@ -869,7 +859,7 @@
         "La versione " + latest.version + " non è disponibile per " + (SYSTEMS[system] || system) + ". Questi sono i sistemi per cui è pubblicata."));
       list.style.marginTop = "14px";
     }
-    rest.forEach(function (asset, i) { list.appendChild(button(asset, !own && !system && i === 0 && rest.length === 1)); });
+    rest.forEach(function (asset, i) { list.appendChild(button(asset, !own && !system && i === 0 && rest.length === 1, chips)); });
     panel.appendChild(list);
     panel.appendChild(both(el("p", "small"),
       "Each file has its SHA-256 checksum in the list of versions below.",
@@ -890,10 +880,12 @@
     if (asked) {
       var wanted = best(assets, asked[1] || system, cpu);
       var starting = document.getElementById("starting");
+      // Asked for "macos", with a file for each chip and a browser that does not say it.
+      var unsure = !!wanted && chips && !cpu && wanted.platform === "macos-arm64" && asked[1] !== wanted.platform;
       if (wanted) {
         both(starting,
-          "The download of " + NAME + " " + latest.version + " for " + platformLabel(wanted.platform) + " is starting. If it does not, use the button above.",
-          "Il download di " + NAME + " " + latest.version + " per " + platformLabel(wanted.platform) + " sta per iniziare. Se non parte, si usa il pulsante qui sopra.");
+          "The download of " + NAME + " " + latest.version + " for " + platformLabel(wanted.platform) + " is starting. " + (unsure ? "On an Intel Mac, use its button above." : "If it does not, use the button above."),
+          "Il download di " + NAME + " " + latest.version + " per " + platformLabel(wanted.platform) + " sta per iniziare. " + (unsure ? "Su un Mac Intel si usa il suo pulsante qui sopra." : "Se non parte, si usa il pulsante qui sopra."));
         starting.classList.add("show");
         setTimeout(function () { location.href = wanted.url; }, 600);
       } else {

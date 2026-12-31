@@ -86,4 +86,220 @@
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
+  <url>
+    <loc>https://ggtechnologies.sm/gg-releases/titanium-monitor/ai-services/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ggtechnologies.sm/gg-releases/titanium-monitor/ai-services/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://ggtechnologies.sm/gg-releases/it/titanium-monitor/ai-services/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ggtechnologies.sm/gg-releases/titanium-monitor/ai-services/"/>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://ggtechnologies.sm/gg-releases/it/titanium-monitor/ai-services/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ggtechnologies.sm/gg-releases/titanium-monitor/ai-services/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://ggtechnologies.sm/gg-releases/it/titanium-monitor/ai-services/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ggtechnologies.sm/gg-releases/titanium-monitor/ai-services/"/>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://ggtechnologies.sm/gg-releases/titanium-monitor/faq/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ggtechnologies.sm/gg-releases/titanium-monitor/faq/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://ggtechnologies.sm/gg-releases/it/titanium-monitor/faq/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ggtechnologies.sm/gg-releases/titanium-monitor/faq/"/>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://ggtechnologies.sm/gg-releases/it/titanium-monitor/faq/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ggtechnologies.sm/gg-releases/titanium-monitor/faq/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://ggtechnologies.sm/gg-releases/it/titanium-monitor/faq/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ggtechnologies.sm/gg-releases/titanium-monitor/faq/"/>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://ggtechnologies.sm/gg-releases/titanium-monitor/network/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ggtechnologies.sm/gg-releases/titanium-monitor/network/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://ggtechnologies.sm/gg-releases/it/titanium-monitor/network/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ggtechnologies.sm/gg-releases/titanium-monitor/network/"/>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://ggtechnologies.sm/gg-releases/it/titanium-monitor/network/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ggtechnologies.sm/gg-releases/titanium-monitor/network/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://ggtechnologies.sm/gg-releases/it/titanium-monitor/network/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ggtechnologies.sm/gg-releases/titanium-monitor/network/"/>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://ggtechnologies.sm/gg-releases/titanium-monitor/performance/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ggtechnologies.sm/gg-releases/titanium-monitor/performance/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://ggtechnologies.sm/gg-releases/it/titanium-monitor/performance/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ggtechnologies.sm/gg-releases/titanium-monitor/performance/"/>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://ggtechnologies.sm/gg-releases/it/titanium-monitor/performance/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ggtechnologies.sm/gg-releases/titanium-monitor/performance/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://ggtechnologies.sm/gg-releases/it/titanium-monitor/performance/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ggtechnologies.sm/gg-releases/titanium-monitor/performance/"/>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://ggtechnologies.sm/gg-releases/titanium-monitor/privacy/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ggtechnologies.sm/gg-releases/titanium-monitor/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://ggtechnologies.sm/gg-releases/it/titanium-monitor/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ggtechnologies.sm/gg-releases/titanium-monitor/privacy/"/>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://ggtechnologies.sm/gg-releases/it/titanium-monitor/privacy/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ggtechnologies.sm/gg-releases/titanium-monitor/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://ggtechnologies.sm/gg-releases/it/titanium-monitor/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ggtechnologies.sm/gg-releases/titanium-monitor/privacy/"/>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://ggtechnologies.sm/gg-releases/titanium-monitor/security/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ggtechnologies.sm/gg-releases/titanium-monitor/security/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://ggtechnologies.sm/gg-releases/it/titanium-monitor/security/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ggtechnologies.sm/gg-releases/titanium-monitor/security/"/>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://ggtechnologies.sm/gg-releases/it/titanium-monitor/security/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ggtechnologies.sm/gg-releases/titanium-monitor/security/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://ggtechnologies.sm/gg-releases/it/titanium-monitor/security/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ggtechnologies.sm/gg-releases/titanium-monitor/security/"/>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://ggtechnologies.sm/gg-releases/titanium-monitor/storage/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ggtechnologies.sm/gg-releases/titanium-monitor/storage/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://ggtechnologies.sm/gg-releases/it/titanium-monitor/storage/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ggtechnologies.sm/gg-releases/titanium-monitor/storage/"/>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://ggtechnologies.sm/gg-releases/it/titanium-monitor/storage/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ggtechnologies.sm/gg-releases/titanium-monitor/storage/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://ggtechnologies.sm/gg-releases/it/titanium-monitor/storage/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ggtechnologies.sm/gg-releases/titanium-monitor/storage/"/>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://ggtechnologies.sm/gg-releases/titanium-profiles/faq/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ggtechnologies.sm/gg-releases/titanium-profiles/faq/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://ggtechnologies.sm/gg-releases/it/titanium-profiles/faq/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ggtechnologies.sm/gg-releases/titanium-profiles/faq/"/>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://ggtechnologies.sm/gg-releases/it/titanium-profiles/faq/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ggtechnologies.sm/gg-releases/titanium-profiles/faq/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://ggtechnologies.sm/gg-releases/it/titanium-profiles/faq/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ggtechnologies.sm/gg-releases/titanium-profiles/faq/"/>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://ggtechnologies.sm/gg-releases/titanium-profiles/features/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ggtechnologies.sm/gg-releases/titanium-profiles/features/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://ggtechnologies.sm/gg-releases/it/titanium-profiles/features/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ggtechnologies.sm/gg-releases/titanium-profiles/features/"/>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://ggtechnologies.sm/gg-releases/it/titanium-profiles/features/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ggtechnologies.sm/gg-releases/titanium-profiles/features/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://ggtechnologies.sm/gg-releases/it/titanium-profiles/features/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ggtechnologies.sm/gg-releases/titanium-profiles/features/"/>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://ggtechnologies.sm/gg-releases/titanium-profiles/privacy/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ggtechnologies.sm/gg-releases/titanium-profiles/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://ggtechnologies.sm/gg-releases/it/titanium-profiles/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ggtechnologies.sm/gg-releases/titanium-profiles/privacy/"/>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://ggtechnologies.sm/gg-releases/it/titanium-profiles/privacy/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ggtechnologies.sm/gg-releases/titanium-profiles/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://ggtechnologies.sm/gg-releases/it/titanium-profiles/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ggtechnologies.sm/gg-releases/titanium-profiles/privacy/"/>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://ggtechnologies.sm/gg-releases/titanium-profiles/pro/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ggtechnologies.sm/gg-releases/titanium-profiles/pro/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://ggtechnologies.sm/gg-releases/it/titanium-profiles/pro/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ggtechnologies.sm/gg-releases/titanium-profiles/pro/"/>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://ggtechnologies.sm/gg-releases/it/titanium-profiles/pro/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ggtechnologies.sm/gg-releases/titanium-profiles/pro/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://ggtechnologies.sm/gg-releases/it/titanium-profiles/pro/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ggtechnologies.sm/gg-releases/titanium-profiles/pro/"/>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://ggtechnologies.sm/gg-releases/titanium-profiles/use-of-ai/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ggtechnologies.sm/gg-releases/titanium-profiles/use-of-ai/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://ggtechnologies.sm/gg-releases/it/titanium-profiles/use-of-ai/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ggtechnologies.sm/gg-releases/titanium-profiles/use-of-ai/"/>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://ggtechnologies.sm/gg-releases/it/titanium-profiles/use-of-ai/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ggtechnologies.sm/gg-releases/titanium-profiles/use-of-ai/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://ggtechnologies.sm/gg-releases/it/titanium-profiles/use-of-ai/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ggtechnologies.sm/gg-releases/titanium-profiles/use-of-ai/"/>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
 </urlset>
