@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "app": "titanium-monitor",
+  "name": "Titanium Monitor",
+  "version": "0.16.0",
+  "build": "204",
+  "published": "2027-01-02T13:25:35Z",
+  "tag": "titanium-monitor-v0.16.0",
+  "team": "VL2V35Z2H7",
+  "notes": "- New notification, off by default: a program fills the memory. When a single program holds at least half of the memory of the Mac and is still growing, a notification says so within seconds, with the windows closed too. Suspend stops the program where it is; Show opens its page, where you can resume it or quit it. Turn it on in Settings, Notifications.\n- New Memory pane in Settings: choose the threshold (from 30 to 90% of the memory), how sensitive the notification is to growth, and the programs to leave out, such as a virtual machine. A preview says which programs would have been reported in the last days.\n- Automatic suspension, off by default: Titanium Monitor can suspend on its own a program that fills the memory, and, with a second switch, resume it when there is memory again. It applies to tests, scripts and command line tools, never to apps. Overview, Memory and Apps show what is suspended, with the buttons to resume it, never suspend it again or quit it.\n- A suspended program keeps the memory it already has: this makes it less likely that the Mac freezes, it does not rule it out.\n- For developers: the summary of Apps lists the build programs still running after the tool that started them has ended (Cargo, Swift Package Manager, CMake, Meson, Zig, .NET), with a button to quit them. It can be a test left behind, or a server left running on purpose.\n- AI page of Network: the list of companies was read again in January 2027. OpenRouter now belongs to Stripe. No service changed country.\n- The Settings window is wider.\n- Fixed: in Overview, the last event of the journal, if it is still in progress, says how long it has lasted until now.",
+  "page": "https://github.com/G-G-Technologies-Srl/gg-releases/releases/tag/titanium-monitor-v0.16.0",
+  "assets": [
+    {
+      "platform": "macos-universal",
+      "kind": "zip",
+      "signed": true,
+      "minimum_os": "26.0",
+      "file": "TitaniumMonitor-0.16.0.zip",
+      "url": "https://github.com/G-G-Technologies-Srl/gg-releases/releases/download/titanium-monitor-v0.16.0/TitaniumMonitor-0.16.0.zip",
+      "size": 21023549,
+      "sha256": "7fde5bfd10eebc6ef189f1661e625a9bcf36affa8ace7dbd1a8bcb5242f4a96b"
+    }
+  ]
+}
